@@ -150,6 +150,15 @@
     padding:0 0 22px;
   }
   .step:last-child{padding-bottom:0}
+  .step:not(:last-child)::before{
+    content:"";
+    position:absolute;
+    left:13px;
+    top:20px;
+    bottom:0;
+    width:1.5px;
+    background:var(--line);
+  }
   .step .num{
     flex:0 0 auto;
     width:28px;height:28px;
@@ -161,15 +170,6 @@
     display:flex;align-items:center;justify-content:center;
     letter-spacing:0;
     position:relative;z-index:1;
-  }
-  .step:not(:last-child) .num::after{
-    content:"";
-    position:absolute;
-    top:28px;left:50%;
-    width:1.5px;
-    height:calc(100% + 22px - 28px);
-    transform:translateX(-50%);
-    background:linear-gradient(180deg,var(--line),#f0f2f5);
   }
   .step .body{padding-top:2px}
   .step b{display:block;font-size:15.5px;font-weight:750;letter-spacing:-0.02em;line-height:1.45}
