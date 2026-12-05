@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04",
-  "updatedLabel": "2026년 12월 4일",
+  "updatedAt": "2026-12-05",
+  "updatedLabel": "2026년 12월 5일",
   "events": [
     {
       "id": "seoul-influencer-vote",
@@ -42,17 +42,30 @@
       "note": ""
     },
     {
-      "id": "fsis-quiz-3",
-      "category": "quiz",
-      "title": "2026 제3차 FSIS 퀴즈 이벤트",
-      "host": "국립수산물품질관리원",
+      "id": "inje-quiz",
+      "category": "vote",
+      "title": "겨울에 가고 싶은 인제 여행지 TOP3",
+      "host": "인제군",
       "deadline": "2026-12-09T23:59:00+09:00",
       "deadlineLabel": "12월 9일(수)까지",
-      "prize": "모바일 기프티콘 50명",
-      "summary": "수산물 안전 상식 3문항. 세 문제를 모두 맞혀야 추첨 대상에 들어요.",
-      "how": "기관 홈페이지에서 바로 응모 · 보안문자 입력 있음",
-      "url": "https://fsis.go.kr/front/contents/QustnrRespondInfoManageRegist.do?qestnrId=QMANAGE_000000000351",
-      "note": ""
+      "prize": "네이버페이 1만원권 146명",
+      "summary": "겨울에 가 보고 싶은 인제 여행지 세 곳을 고르면 끝. 인제군 SNS를 하나 이상 구독해야 합니다.",
+      "how": "네이버폼 · SNS(블로그·인스타·유튜브 등) 구독 인증",
+      "url": "https://form.naver.com/response/GFA9sIwBrTp",
+      "note": "구독하지 않은 채널은 닉네임 칸에 X를 적습니다. 발표 12월 11일(금)."
+    },
+    {
+      "id": "ggac-sns-survey",
+      "category": "survey",
+      "title": "2026년도 경기아트센터 SNS 채널 이용자 만족도 조사",
+      "host": "경기아트센터",
+      "deadline": "2026-12-09T23:59:00+09:00",
+      "deadlineLabel": "12월 9일(수)까지",
+      "prize": "메가커피 아이스 아메리카노 195명 · 굽네치킨 2만원 5명",
+      "summary": "SNS 채널 운영에 대한 4페이지 설문. 의견을 잘 쓰면 치킨 세트 대상이 됩니다.",
+      "how": "네이버폼 4페이지 · 로그인 없이",
+      "url": "https://form.naver.com/response/K03kpNT3INE",
+      "note": "답변 우수자 5명에게는 치킨 세트를 따로 줍니다. 발표 12월 23일(수)."
     },
     {
       "id": "koroad-survey",
@@ -68,30 +81,30 @@
       "note": "마지막에 개선 의견을 적으면 3만원권 대상이 됩니다."
     },
     {
-      "id": "mmk-survey",
+      "id": "nfa-sns-survey",
       "category": "survey",
-      "title": "2026 하반기 SNS 만족도 설문조사",
-      "host": "국립해양박물관",
+      "title": "2026년 소방청 공식 SNS 채널 만족도 조사",
+      "host": "소방청",
       "deadline": "2026-12-13T23:59:00+09:00",
       "deadlineLabel": "12월 13일(일)까지",
-      "prize": "커피 쿠폰 100명",
-      "summary": "박물관 SNS 운영에 대한 짧은 설문. 인스타그램 팔로우하고 폼을 작성하면 됩니다.",
-      "how": "구글폼 15문항 내외 · 로그인 없이",
-      "url": "https://forms.gle/wwjdE9z1ZcY5gEdUA",
-      "note": ""
+      "prize": "메가커피 500명 · GS25 3,000원권 64명 · 올리브영 5,000원권 26명 (총 590명)",
+      "summary": "올해 소방청 SNS 콘텐츠를 어떻게 봤는지 묻는 설문. 마지막에 경품 응모를 고를 수 있어요.",
+      "how": "구글폼 · 로그인 없이",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfd1C9H_M4OdW8VG-vbbU8x9KqAgVFf-rjcPQkXvwAv7NmZwg/viewform",
+      "note": "경품 발송 12월 21일(월). 같은 번호로 여러 번 응모하면 1건만 인정됩니다."
     },
     {
-      "id": "daegu-opera-survey",
+      "id": "nongji-bank-survey",
       "category": "survey",
-      "title": "2026 SNS 만족도 조사",
-      "host": "대구오페라하우스",
+      "title": "농지은행 인지도·홍보 만족도 조사",
+      "host": "한국농어촌공사 농지은행",
       "deadline": "2026-12-13T23:59:00+09:00",
       "deadlineLabel": "12월 13일(일)까지",
-      "prize": "배달의민족 1만원 10명 · 커피 30명",
-      "summary": "SNS 채널 이용 만족도 17문항. 3분이면 끝납니다.",
-      "how": "네이버폼 17문항 · 로그인 없이",
-      "url": "https://form.naver.com/response/FJiuGBYjWI0",
-      "note": ""
+      "prize": "모바일 쿠폰 1만원 이내 · 최대 300명",
+      "summary": "농지은행 홍보를 봤는지, 어떤 매체로 접했는지 묻는 2페이지 설문. 3분이면 끝납니다.",
+      "how": "네이버폼 2페이지 · 로그인 없이",
+      "url": "https://form.naver.com/response/7vukTIu6qqA",
+      "note": "불성실 응답은 추첨에서 제외됩니다. 경품은 휴대전화 번호로 발송."
     },
     {
       "id": "gknu-medical-quiz",
@@ -133,6 +146,19 @@
       "note": "당첨 발표는 12월 24일 오전 11시, 페이지에 직접 게시됩니다."
     },
     {
+      "id": "mogef-survey",
+      "category": "survey",
+      "title": "2026년도 성평등가족부 대표 누리집 이용 만족도 조사",
+      "host": "성평등가족부",
+      "deadline": "2026-12-20T23:59:00+09:00",
+      "deadlineLabel": "12월 20일(일)까지",
+      "prize": "커피·제과상품권 1만원권 상당 300명",
+      "summary": "대표 누리집을 써 본 경험을 묻는 13문항 안팎 설문. 방문 빈도와 개선 의견 한 줄이면 끝납니다.",
+      "how": "구글폼 · 로그인 없이",
+      "url": "https://forms.gle/qBqAYrDdLrEm7ANK9",
+      "note": "당첨 발표 12월 24일(목). 경품은 입력한 휴대전화 번호로 발송됩니다."
+    },
+    {
       "id": "gg-newsletter-quiz",
       "category": "quiz",
       "title": "경기도 뉴스레터 초성 암호 퀴즈",
@@ -144,19 +170,6 @@
       "how": "경기도 뉴스레터 이벤트 페이지에서 응모 · 매주 화요일 새 퀴즈",
       "url": "https://www.gg.go.kr/myggd_hot/user/event26.do/",
       "note": "구독과 퀴즈 참여를 모두 해야 응모가 됩니다."
-    },
-    {
-      "id": "nps-initial-quiz",
-      "category": "quiz",
-      "title": "웹진 초성퀴즈 「ㅊㅁㅇㅅ ㅈㅅㄱㄹㅅㅂㅅ」",
-      "host": "국민연금공단",
-      "deadline": "2026-12-25T23:30:00+09:00",
-      "deadlineLabel": "12월 25일(금) 23:30",
-      "prize": "커피 기프티콘 5,000원 15명",
-      "summary": "웹진 206호를 읽고 초성에 맞는 서비스 이름을 찾아요. 정답은 웹진 곳곳에 있습니다.",
-      "how": "웹진 페이지에서 바로 응모",
-      "url": "https://www.npswebzine.kr/html/vol206/event-02.php",
-      "note": ""
     },
     {
       "id": "nps-ox-quiz",
@@ -183,19 +196,6 @@
       "how": "웹진 페이지에서 바로 응모",
       "url": "https://www.npswebzine.kr/html/vol206/event-04.php",
       "note": ""
-    },
-    {
-      "id": "paju-survey",
-      "category": "survey",
-      "title": "파주출판문화정보산업단지 기본계획 설문",
-      "host": "파주시",
-      "deadline": "2026-12-31T23:59:00+09:00",
-      "deadlineLabel": "12월 31일(목)까지",
-      "prize": "커피쿠폰 선착순 650명",
-      "summary": "출판단지 기본계획을 세우기 위한 주민 의견 조사. 5분 정도 걸립니다.",
-      "how": "구글폼 · 로그인 없이",
-      "url": "https://forms.gle/dHzG9Rn2CEpEG6dP7",
-      "note": "커피쿠폰은 추첨이 아니라 선착순입니다."
     }
   ]
 }
