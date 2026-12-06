@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05",
-  "updatedLabel": "2026년 12월 5일",
+  "updatedAt": "2026-12-06",
+  "updatedLabel": "2026년 12월 6일",
   "events": [
     {
       "id": "seoul-influencer-vote",
@@ -13,19 +13,6 @@
       "summary": "「24시간 활력경제」 편 후보 영상을 보고, 마음에 드는 인플루언서에게 한 표 던지면 됩니다.",
       "how": "캠페인 페이지에서 투표하고 이름·연락처 입력 · 로그인 없이",
       "url": "https://campaign.daum-kg.net/seoulconawards/",
-      "note": ""
-    },
-    {
-      "id": "mois-homepage-survey",
-      "category": "survey",
-      "title": "행정안전부 대표 홈페이지 이용자 만족도 조사",
-      "host": "행정안전부",
-      "deadline": "2026-12-06T23:59:00+09:00",
-      "deadlineLabel": "12월 6일(일)까지",
-      "prize": "커피 1만원권 200명",
-      "summary": "홈페이지를 써 본 경험을 묻는 짧은 설문. 주말 안에 마무리해야 합니다.",
-      "how": "구글폼 · 로그인 없이",
-      "url": "https://forms.gle/QM2DMnSUJUhMJkjm9",
       "note": ""
     },
     {
@@ -68,6 +55,45 @@
       "note": "답변 우수자 5명에게는 치킨 세트를 따로 줍니다. 발표 12월 23일(수)."
     },
     {
+      "id": "ktocontentlab-survey",
+      "category": "survey",
+      "title": "2026 한국관광 콘텐츠랩 이용행태·만족도 조사",
+      "host": "한국관광공사",
+      "deadline": "2026-12-09T23:59:00+09:00",
+      "deadlineLabel": "12월 9일(수)까지",
+      "prize": "네이버페이 1만원 30명 · 아이스 아메리카노 1,270명 (총 1,300명)",
+      "summary": "한국관광 콘텐츠랩을 어떻게 쓰는지, 어떤 자료가 도움이 됐는지 묻는 조사. 당첨 인원이 1,300명이라 이번 주 중 가장 넉넉합니다.",
+      "how": "조사 페이지에서 응답 · 약 5~10분 · 로그인 없이",
+      "url": "https://ms.esurvey.kr/?ACCESS_KEY=c27664990a1843868383",
+      "note": "1인 1회, 끝까지 응답한 사람만 추첨. 발표 12월 15일(화) 개별 문자."
+    },
+    {
+      "id": "kdca-health-talk",
+      "category": "survey",
+      "title": "「건강 궁금증 톡(Talk)」 국민 제안 이벤트",
+      "host": "질병관리청 국가건강정보포털",
+      "deadline": "2026-12-09T18:00:00+09:00",
+      "deadlineLabel": "12월 9일(수) 18:00",
+      "prize": "모바일 커피 쿠폰 2만원권 50명",
+      "summary": "평소 궁금했던 건강·질병 정보와 더 알고 싶은 내용을 적어 내면 끝. 구체적으로 쓸수록 당첨 확률이 높습니다.",
+      "how": "네이버폼 3페이지 · 이메일만 입력 · 로그인 없이",
+      "url": "https://form.naver.com/response/A9ez79gXKd2",
+      "note": "당첨 안내는 입력한 이메일로, 발표 12월 16일(수). 마감이 오후 6시라 평일 퇴근 뒤에는 이미 끝나 있습니다."
+    },
+    {
+      "id": "tongyeong-seafood-vote",
+      "category": "vote",
+      "title": "통영 대표 명품 수산물 선정 설문",
+      "host": "통영시",
+      "deadline": "2026-12-10T23:59:00+09:00",
+      "deadlineLabel": "12월 10일(목)까지",
+      "prize": "스타벅스 5,000원 교환권 100명",
+      "summary": "통영을 대표할 명품 수산물을 직접 골라 주는 설문. 수산물 소비 습관을 고르고 선호 품목을 3개까지 선택하면 3분이면 끝납니다.",
+      "how": "네이버폼 · 약 3분 · 로그인 없이",
+      "url": "https://form.naver.com/response/JNGZ0eABOxH",
+      "note": "통영에 살지 않아도 참여됩니다(거주지 '그 외 지역'). 폼 종료가 12월 11일(목) 09:00으로 적혀 있어 10일 안에 내는 편이 안전. 발표 12월 23일(수)."
+    },
+    {
       "id": "koroad-survey",
       "category": "survey",
       "title": "안전운전통합민원 고객만족도 설문조사",
@@ -107,6 +133,45 @@
       "note": "불성실 응답은 추첨에서 제외됩니다. 경품은 휴대전화 번호로 발송."
     },
     {
+      "id": "opm-channel-survey",
+      "category": "survey",
+      "title": "2026 소통채널 만족도 조사",
+      "host": "국무조정실 · 국무총리비서실",
+      "deadline": "2026-12-13T23:59:00+09:00",
+      "deadlineLabel": "12월 13일(일)까지",
+      "prize": "네이버페이 포인트 1만원 550명",
+      "summary": "총리실 홈페이지와 SNS를 어떻게 보고 있는지 묻는 10페이지 설문. 선택형 위주라 10분이면 끝납니다.",
+      "how": "네이버폼 10페이지 · 약 10분 · 로그인 없이",
+      "url": "https://form.naver.com/response/AOMyFsxvyFC",
+      "note": "1인 1회만 인정되고 중복 응모는 추첨에서 제외됩니다. 발표 12월 15일(화), 입력한 연락처로 발송."
+    },
+    {
+      "id": "mcst-sns-survey",
+      "category": "survey",
+      "title": "대한민국 정부 SNS 디지털 소통 온라인 조사",
+      "host": "문화체육관광부 국민소통실",
+      "deadline": "2026-12-13T23:59:00+09:00",
+      "deadlineLabel": "12월 13일(일)까지",
+      "prize": "디지털 온누리상품권 3만원 50명 · 커피 교환권 450명 (총 500명)",
+      "summary": "정부 공식 SNS 콘텐츠를 보고 인식과 의견을 답하는 3분 설문. 구글폼이라 회원가입 없이 바로 됩니다.",
+      "how": "구글폼 · 약 3분 · 로그인 없이",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q/viewform",
+      "note": "발표 12월 17일(목) 인스타 스토리·'대한민국 정부' 블로그, 경품 발송 12월 23일(수)."
+    },
+    {
+      "id": "gwangsan-sns-survey",
+      "category": "survey",
+      "title": "2026년 광산구 SNS 채널 만족도 조사",
+      "host": "전남광주 광산구",
+      "deadline": "2026-12-13T23:59:00+09:00",
+      "deadlineLabel": "12월 13일(일)까지",
+      "prize": "배달앱 모바일쿠폰 1만원 100명",
+      "summary": "광산구 SNS 채널을 얼마나 보고 만족했는지, 어떤 콘텐츠를 원하는지 묻는 설문. 채널을 구독하지 않았어도 참여됩니다.",
+      "how": "네이버폼 · 약 5분 · 로그인 없이",
+      "url": "https://form.naver.com/response/FaJ2txDa0Ob",
+      "note": "1인 1회. 발표 12월 15일(화) 블로그·카카오톡채널 게시와 개별 문자."
+    },
+    {
       "id": "gknu-medical-quiz",
       "category": "quiz",
       "title": "의과대학 신설 기념 퀴즈 「경북에 의대가?」",
@@ -118,19 +183,6 @@
       "how": "이벤트 페이지에서 정답 확인 후 이름·연락처 입력 · 로그인 없이",
       "url": "https://onlinepage.co.kr/2026_gknu_medical/",
       "note": "당첨 발표 12월 22일(화). 인스타 팔로우·유튜브 구독하면 당첨 확률 UP."
-    },
-    {
-      "id": "food-trace-quiz",
-      "category": "quiz",
-      "title": "식품이력 퀴즈 「이력제품 찾아보자!」",
-      "host": "식품안전정보원",
-      "deadline": "2026-12-14T23:30:00+09:00",
-      "deadlineLabel": "12월 14일(월) 23:30",
-      "prize": "아이스 아메리카노 쿠폰 100명",
-      "summary": "체중조절용조제식 제품의 이력추적관리번호를 골라 제출하면 끝. 이름과 연락처만 적으면 됩니다.",
-      "how": "네이버폼 · 4문항 · 로그인 없이",
-      "url": "https://form.naver.com/response/HrPu3fyxJx1",
-      "note": ""
     },
     {
       "id": "sse-campaign",
@@ -157,45 +209,6 @@
       "how": "구글폼 · 로그인 없이",
       "url": "https://forms.gle/qBqAYrDdLrEm7ANK9",
       "note": "당첨 발표 12월 24일(목). 경품은 입력한 휴대전화 번호로 발송됩니다."
-    },
-    {
-      "id": "gg-newsletter-quiz",
-      "category": "quiz",
-      "title": "경기도 뉴스레터 초성 암호 퀴즈",
-      "host": "경기도",
-      "deadline": "2026-12-21T23:59:00+09:00",
-      "deadlineLabel": "12월 21일(월)까지",
-      "prize": "네이버페이 5,000원 · 매주 50명(총 200명)",
-      "summary": "뉴스레터 '나의 경기도 핫'을 구독하고, 지난호에 숨은 글자를 모아 초성 암호를 풀어요.",
-      "how": "경기도 뉴스레터 이벤트 페이지에서 응모 · 매주 화요일 새 퀴즈",
-      "url": "https://www.gg.go.kr/myggd_hot/user/event26.do/",
-      "note": "구독과 퀴즈 참여를 모두 해야 응모가 됩니다."
-    },
-    {
-      "id": "nps-ox-quiz",
-      "category": "quiz",
-      "title": "웹진 OX 퀴즈 「국민연금을 맞혀라!」",
-      "host": "국민연금공단",
-      "deadline": "2026-12-25T23:30:00+09:00",
-      "deadlineLabel": "12월 25일(금) 23:30",
-      "prize": "편의점 기프티콘 15명",
-      "summary": "2027년부터 달라지는 연금 제도 3문항 OX. 답은 웹진 본문에서 확인할 수 있어요.",
-      "how": "웹진 페이지에서 바로 응모",
-      "url": "https://www.npswebzine.kr/html/vol206/event-03.php",
-      "note": "같은 웹진 이벤트 4종은 중복 당첨이 안 됩니다."
-    },
-    {
-      "id": "nps-reader-voice",
-      "category": "vote",
-      "title": "웹진 독자 목소리 (리뷰 이벤트)",
-      "host": "국민연금공단",
-      "deadline": "2026-12-25T23:30:00+09:00",
-      "deadlineLabel": "12월 25일(금) 23:30",
-      "prize": "베이커리 기프티콘 2만원 10명",
-      "summary": "웹진 206호를 읽은 소감이나 연금 제도에 바라는 점을 한두 줄 적으면 됩니다.",
-      "how": "웹진 페이지에서 바로 응모",
-      "url": "https://www.npswebzine.kr/html/vol206/event-04.php",
-      "note": ""
     }
   ]
 }
