@@ -1,20 +1,7 @@
 {
-  "updatedAt": "2026-12-06",
-  "updatedLabel": "2026년 12월 6일",
+  "updatedAt": "2026-12-08",
+  "updatedLabel": "2026년 12월 8일 업데이트",
   "events": [
-    {
-      "id": "seoul-influencer-vote",
-      "category": "vote",
-      "title": "2026 서울 인플루언서 어워즈 온라인 투표",
-      "host": "서울특별시 · 다음",
-      "deadline": "2026-12-06T23:59:00+09:00",
-      "deadlineLabel": "12월 6일(일)까지",
-      "prize": "투썸플레이스 아메리카노 500명",
-      "summary": "「24시간 활력경제」 편 후보 영상을 보고, 마음에 드는 인플루언서에게 한 표 던지면 됩니다.",
-      "how": "캠페인 페이지에서 투표하고 이름·연락처 입력 · 로그인 없이",
-      "url": "https://campaign.daum-kg.net/seoulconawards/",
-      "note": ""
-    },
     {
       "id": "mnd-thanks-comment",
       "category": "vote",
@@ -107,6 +94,19 @@
       "note": "마지막에 개선 의견을 적으면 3만원권 대상이 됩니다."
     },
     {
+      "id": "consumer24-survey",
+      "category": "survey",
+      "title": "2026년 소비자24 만족도 조사",
+      "host": "공정거래위원회",
+      "deadline": "2026-12-12T23:59:00+09:00",
+      "deadlineLabel": "12월 12일(토)까지",
+      "prize": "투썸플레이스 커피 쿠폰 100명",
+      "summary": "상품 비교정보, 리콜뉴스 등을 제공하는 소비자24 이용 경험을 묻는 18문항 설문입니다.",
+      "how": "설문 페이지에서 바로 응모 · 18문항 · 로그인 없이",
+      "url": "https://www.consumer.go.kr/user/survey/consumer/664/726/surveyDataForm.do",
+      "note": "당첨 발표 12월 15일(화), 입력한 휴대전화 번호로 발송됩니다."
+    },
+    {
       "id": "nfa-sns-survey",
       "category": "survey",
       "title": "2026년 소방청 공식 SNS 채널 만족도 조사",
@@ -183,6 +183,19 @@
       "how": "이벤트 페이지에서 정답 확인 후 이름·연락처 입력 · 로그인 없이",
       "url": "https://onlinepage.co.kr/2026_gknu_medical/",
       "note": "당첨 발표 12월 22일(화). 인스타 팔로우·유튜브 구독하면 당첨 확률 UP."
+    },
+    {
+      "id": "goodprice-survey",
+      "category": "survey",
+      "title": "착한가격업소 및 홈페이지 이용자 만족도 설문조사",
+      "host": "행정안전부",
+      "deadline": "2026-12-16T23:59:00+09:00",
+      "deadlineLabel": "12월 16일(수)까지",
+      "prize": "편의점 모바일 상품권 5천원 100명 · 우수 의견 아이스크림 1만원 3명",
+      "summary": "물가안정 모범업소 '착한가격업소'와 누리집 이용 경험을 묻는 설문. 5분이면 끝납니다.",
+      "how": "구글폼 · 약 5분 · 로그인 없이",
+      "url": "https://forms.gle/ZUA4nJT8RPz4Vvo28",
+      "note": "12월 중 홈페이지 공지사항 게시 및 입력한 번호로 발송."
     },
     {
       "id": "sse-campaign",
