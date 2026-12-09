@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0f1216">
-<title>Muse AI 한국에서 쓰는 법 · 10억 토큰 가이드 · 삽질하는두더지</title>
-<meta name="description" content="제미나이 원격 브라우저로 Muse AI에 가입하고 초대코드 80TEBA로 10억 토큰을 받는 방법을 순서대로 정리했습니다.">
+<title>메타 뮤즈(Meta Muse) 실사 영상 프롬프트 &amp; 10억 토큰 · 삽질하는두더지</title>
+<meta name="description" content="메타 뮤즈로 10초·16:9·24fps 실사 패션 필름을 뽑는 한국어 7컷 영상 생성 프롬프트 원문과, 초대코드 80TEBA로 10억 토큰 받는 방법을 한 장에 정리했습니다.">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Muse AI 한국에서 쓰는 법">
-<meta property="og:description" content="제미나이 원격 브라우저로 가입하고 초대코드 80TEBA로 10억 토큰 받기.">
+<meta property="og:title" content="메타 뮤즈 실사 영상 프롬프트 &amp; 10억 토큰">
+<meta property="og:description" content="10초·16:9·24fps 7컷 실사 영상 프롬프트 원문 복사 + 초대코드 80TEBA로 10억 토큰 받기.">
 <meta property="og:url" content="https://hongyeongchan50-collab.github.io/public-events/muse-guide/">
 <meta property="og:site_name" content="삽질하는두더지">
 <meta name="twitter:card" content="summary">
@@ -159,6 +159,76 @@
   }
 
   ul,ol{margin:0;padding:0;list-style:none}
+
+  /* 프롬프트 카드 */
+  .prompt-card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    overflow:hidden;
+  }
+  .prompt-head{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    padding:14px 15px;
+    border-bottom:1px solid var(--line);
+  }
+  .prompt-head .t{min-width:0}
+  .prompt-head b{display:block;font-size:15px;font-weight:800;letter-spacing:-0.025em;line-height:1.4}
+  .prompt-head span{display:block;margin-top:2px;color:var(--sub);font-size:12.5px;line-height:1.45}
+  .copy-btn{
+    flex:0 0 auto;
+    padding:8px 13px;
+    border:1px solid var(--line);
+    border-radius:999px;
+    background:#fbfcfd;
+    color:var(--ink);
+    font-family:inherit;
+    font-size:12.5px;
+    font-weight:800;
+    letter-spacing:-0.02em;
+    white-space:nowrap;
+    cursor:pointer;
+    -webkit-tap-highlight-color:transparent;
+    transition:background .15s ease, border-color .15s ease, color .15s ease;
+  }
+  .copy-btn:active{background:#f0f3f6}
+  .copy-btn.copied{border-color:var(--green);color:var(--green);background:var(--green-soft)}
+  .prompt-body{
+    margin:0;
+    padding:16px 15px 18px;
+    white-space:pre-wrap;
+    overflow-wrap:anywhere;
+    word-break:keep-all;
+    font-family:inherit;
+    font-size:13px;
+    line-height:1.78;
+    letter-spacing:-0.015em;
+    color:var(--ink-soft);
+    background:transparent;
+  }
+  .prompt-foot{padding:0 15px 15px}
+  .prompt-copy{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:6px;
+    width:100%;
+    padding:14px 16px;
+    border:1px solid var(--line);
+    border-radius:14px;
+    background:#fbfcfd;
+    color:var(--ink);
+    font-family:inherit;
+    font-size:14.5px;
+    font-weight:800;
+    letter-spacing:-0.02em;
+    cursor:pointer;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .prompt-copy.copied{border-color:var(--green);color:var(--green);background:var(--green-soft)}
 
   /* 준비물 */
   .prep{display:grid;gap:10px}
@@ -343,6 +413,7 @@
     .mid{background:#f2f4f7;color:#0b0d10}
     .mid small{color:#5d6873}
     footer .back{background:#141a20}
+    .copy-btn,.prompt-copy{background:#181f26}
   }
 </style>
 </head>
@@ -350,9 +421,9 @@
 <main>
   <header class="hero">
     <div class="inner">
-      <span class="badge">한국 우회 가입 · 가입 후 48시간 이내 코드 입력</span>
-      <h1><span class="big">Muse AI</span><br><span class="dim">한국에서 쓰는 법</span></h1>
-      <p class="sub">제미나이 원격 브라우저로 가입하고 10억 토큰 받기</p>
+      <span class="badge">한국 플레이스토어 출시 · 가입 후 48시간 이내 코드 입력</span>
+      <h1><span class="big">메타 뮤즈</span><br><span class="dim">실사 영상 프롬프트 &amp; 10억 토큰</span></h1>
+      <p class="sub">Meta Muse · 10초·16:9·24fps 7컷 실사 패션 필름 프롬프트 원문</p>
 
       <button class="code-box" id="heroCode" type="button" aria-label="초대코드 80TEBA 복사">
         <span class="left">
@@ -363,26 +434,59 @@
       </button>
       <p class="code-note">가입 후 48시간 이내 설정 → 일반에 입력 시 10억 토큰 지급</p>
 
-      <a class="cta" href="https://muse.ai/join" target="_blank" rel="noopener noreferrer">🚀 Muse.ai 바로 열기 <span class="arrow">→</span></a>
-      <p class="hero-meta">2026년 12월, 직접 가입하면서 확인한 순서</p>
+      <a class="cta" href="https://muse.ai/join" target="_blank" rel="noopener noreferrer">🚀 muse.ai 바로 열기 <span class="arrow">→</span></a>
+      <p class="hero-meta">2026년 12월 기준 · 프롬프트 원문 그대로</p>
     </div>
   </header>
 
   <div class="wrap">
     <section>
-      <h2><span class="bar"></span>미리 준비할 것</h2>
+      <h2><span class="bar"></span>한국어 영상 생성 프롬프트</h2>
+      <div class="prompt-card">
+        <div class="prompt-head">
+          <div class="t">
+            <b>10초 · 16:9 · 24fps 실사 패션 필름</b>
+            <span>인물·배경·7컷 타임라인·금지 사항</span>
+          </div>
+          <button class="copy-btn" id="promptCopyTop" type="button" data-target="promptText" aria-label="영상 프롬프트 전체 복사"><span data-hint>복사</span></button>
+        </div>
+        <pre class="prompt-body" id="promptText">10초, 16:9 가로, 24fps, 고화질 실사 영화감 패션 필름.
+
+1. 인물 및 비주얼
+젊고 단아한 동양인 여성. 깨끗하고 투명한 쿨톤 상아빛 피부에 볼·코끝·입술은 은은한 옅은 핑크 혈색. 허리까지 내려오는 부드러운 밤색 긴 머리(자연스러운 층). 검은색 얇은 끈 원피스에 가는 목걸이, 어깨와 쇄골이 드러나게 팔꿈치·팔 안쪽까지 자연스럽게 흘러내린 루즈한 연회갈색 니트 가디건. 꾸며낸 포즈 없이 나른하고 우아하며 자유롭고 로맨틱한 분위기.
+
+2. 배경 및 색감 (피부톤 분리 필수)
+해 진 직후 블루아워 산속. 채도 낮은 회푸른 하늘과 겹겹이 멀어지는 어두운 산 능선. 한쪽에는 낡은 회백색 벽과 색 바랜 벽돌색 옛 아치문(문 안쪽은 어두움), 멀리 어두운 나무와 산맥.
+전체 환경은 회푸른색·안개 회색·짙은 청회색의 차분한 톤이지만, 인물 피부색은 배경의 차가운 블루 톤에 절대 물들지 않게 분리한다. 얼굴과 목·어깨에 부드럽고 균일한 자연 보정광을 비춰 따뜻한 상아빛 흰 피부와 옅은 혈색, 실제 피부결과 모공·자연스러운 하이라이트를 그대로 살린다.
+
+3. 7개 컷 타임라인 (지정 시간마다 하드컷)
+SHOT 1 (0.00~3.34초) 아치문 앞 회상: 정면 미디엄 샷에서 측면 미디엄 샷으로 이동(오른쪽 치우친 중앙 구도, 골반까지). 옛 벽돌 아치문 앞, 왼쪽 좁은 어두운 문틈·오른쪽 원경 산. 고개 숙인 채 흩날리는 머리카락 사이로 천천히 카메라를 응시하다가 무게중심을 옮기며 오른쪽으로 어깨를 돌리고, 다시 스치듯 돌아보며 바람 따라 턱을 살짝 든다.
+SHOT 2 (3.34~4.65초) 산 배경 옆얼굴: 허리 위 미디엄 샷에서 가슴 위 클로즈업으로 1.3초간 부드럽게 줌인. 왼쪽 1/3에 인물 얼굴, 오른쪽에 넓은 회푸른 하늘과 산 능선. 눈이 마주치는 순간 컷.
+SHOT 3 (4.65~5.73초) 산을 향한 뒷모습: 등지고 서서 원경 산을 바라보는 와이드 미디엄 샷(머리~허벅지 상단). 두 팔을 양옆으로 펼친 상태에서 관성대로 대각선 위로 가볍게 들어 올리고, 바람에 가디건이 팔 사이로 펼쳐지며 긴 머리가 등을 스친다. 팔을 내리며 몸을 돌리기 시작할 때 컷.
+SHOT 4 (5.73~6.74초) 머리 넘기기: 아치문 앞 가슴 위 클로즈업. 한 손이 머리 옆으로 올라가 손가락으로 긴 머리를 자연스럽게 쓸어 넘긴다. 시선은 왼쪽 아래, 카메라는 살짝 옆으로 이동해 벽돌 아치문이 머리 뒤 아치 구도를 만든다. 손이 내려오는 순간 컷.
+SHOT 5 (6.74~7.67초) 바람과 시선: 산 배경 정면 바스트 샷. 처음엔 눈을 내리깔고 있다가 부드러운 바람에 잔머리가 눈과 콧등을 불규칙하게 스치자 천천히 턱을 들고 오른쪽으로 고개를 돌린다.
+SHOT 6 (7.67~8.92초) 고개 숙인 미소: 더 가까운 정면 바스트 샷. 얼굴에 몇 가닥 흩어진 머리, 고개를 살짝 오른쪽으로 기울이며 입꼬리가 먼저 올라간 뒤 고개를 숙이며 부드럽게 미소 짓는다. 동시에 카메라가 허벅지 상단 풀샷(양손, 팔에 걸친 가디건, 검은 원피스 밑단, 양옆 산 배경)까지 부드럽게 뒤로 빠진다.
+SHOT 7 (8.92~10.00초) 돌아서며 회상 엔딩: 왼쪽을 향한 측면 허벅지 샷에서 한 발 내디디며 자연스럽게 뒤로 돌아선다. 카메라가 따라가며 등 측면 반신 샷으로 좁혀지고, 오른쪽으로 고개를 살짝 돌려 옅은 미소가 담긴 반측면 얼굴과 한 박자 늦게 어깨 위로 흩날리는 머리끝을 남기며 끝난다.
+
+4. 금지 사항
+청회색·보라빛·회록색·창백한 피부, 전체 블루 필터, 과한 피부 보정(밀랍·플라스틱 질감), 뻣뻣한 포즈, 손가락·팔 왜곡, 의상·외모 불일치, 자막, 워터마크, 만화풍 절대 금지.</pre>
+        <div class="prompt-foot">
+          <button class="prompt-copy" id="promptCopyBottom" type="button" data-target="promptText" aria-label="영상 프롬프트 전체 복사"><span data-hint>📋 프롬프트 전체 복사</span></button>
+        </div>
+      </div>
+      <p class="note"><b>사용법</b> 뮤즈 영상 입력창에 위 프롬프트를 그대로 붙여넣고 생성하면 됩니다. 컷마다 시간이 적혀 있어서, 조건에 맞는 10초 영상으로 뽑힙니다.</p>
+    </section>
+
+    <a class="mid" href="https://muse.ai/join" target="_blank" rel="noopener noreferrer">👉 muse.ai 열기<small>muse.ai/join</small></a>
+    <button class="mid-copy" id="midCopy" type="button" aria-label="초대코드 80TEBA 복사"><span data-hint>📋 초대코드 80TEBA 복사</span></button>
+
+    <section>
+      <h2><span class="bar"></span>가입하고 10억 토큰 받기</h2>
       <ul class="prep">
         <li>
           <span class="check">✓</span>
           <div>
-            <b>Gemini 계정</b>
-            <span>무료 계정으로 됩니다. 태스크 모드를 쓸 수 있어야 합니다.</span>
-          </div>
-        </li>
-        <li>
-          <span class="check">✓</span>
-          <div>
-            <b>Muse 가입 이력이 없는 이메일</b>
+            <b>뮤즈 가입 이력이 없는 이메일</b>
             <span>기존 국내 Meta 계정으로 묶인 이메일은 빼고 새로 쓸 주소를 준비합니다.</span>
           </div>
         </li>
@@ -394,70 +498,43 @@
           </div>
         </li>
       </ul>
-    </section>
 
-    <section>
-      <h2><span class="bar"></span>가입 및 설정 순서</h2>
-      <ol class="steps">
+      <ol class="steps" style="margin-top:18px">
         <li class="step">
           <span class="num">1</span>
           <div class="body">
-            <b>제미나이 사이트에서 태스크 모드 열기</b>
-            <p><a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer" style="border-bottom:1px solid #cfd6dd">gemini.google.com</a>에 접속한 뒤 <b>태스크(Task)</b> 모드로 들어갑니다.</p>
+            <b>muse.ai 접속</b>
+            <p>브라우저로 <a href="https://muse.ai/join" target="_blank" rel="noopener noreferrer" style="border-bottom:1px solid #cfd6dd">muse.ai</a>에 들어가거나, 한국 플레이스토어에 올라온 뮤즈 앱을 설치합니다.</p>
+            <div class="chips">
+              <span class="chip">muse.ai</span>
+              <span class="chip">플레이스토어 뮤즈 앱</span>
+            </div>
           </div>
         </li>
         <li class="step">
           <span class="num">2</span>
           <div class="body">
-            <b>원격 브라우저 열어달라고 입력</b>
-            <p><b>“원격 브라우저로 google.com 열어줘”</b>라고 그대로 칩니다. 권한 제한이 걸리면 다른 사이트로 한 번 더 시도합니다.</p>
+            <b>이메일 가입 → 6자리 코드</b>
+            <p>가입 이력 없는 이메일을 넣고, 그 메일로 온 <b>6자리 코드</b>를 입력합니다.</p>
           </div>
         </li>
         <li class="step">
           <span class="num">3</span>
           <div class="body">
-            <b>제어권 가져오기</b>
-            <p>제미나이 안에 원격 브라우저 화면이 뜨면 <b>제어권 가져오기</b>를 누릅니다. 이제 내가 직접 클릭하고 입력할 수 있습니다.</p>
-          </div>
-        </li>
-        <li class="step">
-          <span class="num">4</span>
-          <div class="body">
-            <b>주소창에 muse.ai 입력</b>
-            <p>원격 브라우저 주소창에 <b>muse.ai</b>를 칩니다. 안 되면 <b>https://muse.ai/join</b>을 붙여넣습니다.</p>
-            <div class="chips">
-              <span class="chip">muse.ai</span>
-              <span class="chip">https://muse.ai/join</span>
-            </div>
-          </div>
-        </li>
-        <li class="step">
-          <span class="num">5</span>
-          <div class="body">
-            <b>이메일 가입 → 6자리 코드 → 나이 인증</b>
-            <p>가입 이력 없는 이메일을 넣고, 그 메일로 온 <b>6자리 코드</b>를 입력합니다. 이어서 <b>Visa/Mastercard</b>로 나이 인증을 마칩니다.</p>
-          </div>
-        </li>
-        <li class="step">
-          <span class="num">6</span>
-          <div class="body">
-            <b>가입 끝나면 일반 브라우저로 접속</b>
-            <p>가입만 마치면 원격 브라우저를 거치지 않고 <b>평소 쓰는 브라우저에서 바로</b> 로그인해 쓸 수 있습니다.</p>
+            <b>나이 인증</b>
+            <p><b>Visa/Mastercard</b>로 나이 인증을 마칩니다. 결제는 되지 않는 확인 단계입니다.</p>
           </div>
         </li>
         <li class="step fin">
-          <span class="num">7</span>
+          <span class="num">4</span>
           <div class="body">
             <b>설정 → 일반에서 초대코드 입력</b>
             <p>로그인 후 <b>설정 → 일반</b>에 들어가 초대코드 <b>80TEBA</b>를 넣으면 <b>토큰 10억 개</b>가 들어옵니다.</p>
           </div>
         </li>
       </ol>
-      <p class="note"><b>포인트</b> 가입 직후 코드를 넣지 않으면 10억 토큰은 사라집니다. 가입하고 48시간 안에 7번까지 끝내세요.</p>
+      <p class="note"><b>포인트</b> 가입 직후 코드를 넣지 않으면 10억 토큰은 사라집니다. 가입하고 48시간 안에 4번까지 끝내세요.</p>
     </section>
-
-    <a class="mid" href="https://muse.ai/join" target="_blank" rel="noopener noreferrer">👉 Muse.ai 열기<small>muse.ai/join</small></a>
-    <button class="mid-copy" id="midCopy" type="button" aria-label="초대코드 80TEBA 복사"><span data-hint>📋 초대코드 80TEBA 복사</span></button>
 
     <section>
       <h2><span class="bar"></span>주의할 점</h2>
@@ -498,21 +575,21 @@
     }
   }
 
-  function copyCode() {
+  function copyText(text) {
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      return navigator.clipboard.writeText(CODE).then(function () { return true; }, function () {
-        return legacyCopy(CODE);
+      return navigator.clipboard.writeText(text).then(function () { return true; }, function () {
+        return legacyCopy(text);
       });
     }
-    return Promise.resolve(legacyCopy(CODE));
+    return Promise.resolve(legacyCopy(text));
   }
 
-  function flash(btn, hint, copiedText, idleText) {
+  function flash(btn, hint, copiedText, idleText, text, failText) {
     if (btn.dataset.busy === "1") return;
     btn.dataset.busy = "1";
-    copyCode().then(function (ok) {
+    copyText(text).then(function (ok) {
       btn.classList.toggle("copied", ok);
-      hint.textContent = ok ? copiedText : "복사 실패 · 길게 눌러 복사";
+      hint.textContent = ok ? copiedText : failText;
       window.setTimeout(function () {
         btn.classList.remove("copied");
         hint.textContent = idleText;
@@ -521,11 +598,16 @@
     });
   }
 
+  function promptSource(id) {
+    var el = document.getElementById(id);
+    return el ? el.textContent.trim() : "";
+  }
+
   var hero = document.getElementById("heroCode");
   if (hero) {
     var heroHint = hero.querySelector("[data-hint]");
     hero.addEventListener("click", function () {
-      flash(hero, heroHint, "복사됨!", "눌러서 복사");
+      flash(hero, heroHint, "복사됨!", "눌러서 복사", CODE, "복사 실패 · 길게 눌러 복사");
     });
   }
 
@@ -533,7 +615,23 @@
   if (mid) {
     var midHint = mid.querySelector("[data-hint]");
     mid.addEventListener("click", function () {
-      flash(mid, midHint, "✅ 복사됨!", "📋 초대코드 80TEBA 복사");
+      flash(mid, midHint, "✅ 복사됨!", "📋 초대코드 80TEBA 복사", CODE, "복사 실패 · 길게 눌러 복사");
+    });
+  }
+
+  var top = document.getElementById("promptCopyTop");
+  if (top) {
+    var topHint = top.querySelector("[data-hint]");
+    top.addEventListener("click", function () {
+      flash(top, topHint, "복사됨", "복사", promptSource(top.dataset.target), "복사 실패");
+    });
+  }
+
+  var bottom = document.getElementById("promptCopyBottom");
+  if (bottom) {
+    var bottomHint = bottom.querySelector("[data-hint]");
+    bottom.addEventListener("click", function () {
+      flash(bottom, bottomHint, "✅ 프롬프트 복사됨!", "📋 프롬프트 전체 복사", promptSource(bottom.dataset.target), "복사 실패 · 길게 눌러 복사");
     });
   }
 })();
