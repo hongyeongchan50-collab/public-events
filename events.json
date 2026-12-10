@@ -1,46 +1,7 @@
 {
-  "updatedAt": "2026-12-09",
-  "updatedLabel": "2026년 12월 9일 업데이트",
+  "updatedAt": "2026-12-10",
+  "updatedLabel": "2026년 12월 10일 업데이트",
   "events": [
-    {
-      "id": "inje-quiz",
-      "category": "vote",
-      "title": "겨울에 가고 싶은 인제 여행지 TOP3",
-      "host": "인제군",
-      "deadline": "2026-12-09T23:59:00+09:00",
-      "deadlineLabel": "12월 9일(수)까지",
-      "prize": "네이버페이 1만원권 146명",
-      "summary": "겨울에 가 보고 싶은 인제 여행지 세 곳을 고르면 끝. 인제군 SNS를 하나 이상 구독해야 합니다.",
-      "how": "네이버폼 · SNS(블로그·인스타·유튜브 등) 구독 인증",
-      "url": "https://form.naver.com/response/GFA9sIwBrTp",
-      "note": "구독하지 않은 채널은 닉네임 칸에 X를 적습니다. 발표 12월 11일(금)."
-    },
-    {
-      "id": "ggac-sns-survey",
-      "category": "survey",
-      "title": "2026년도 경기아트센터 SNS 채널 이용자 만족도 조사",
-      "host": "경기아트센터",
-      "deadline": "2026-12-09T23:59:00+09:00",
-      "deadlineLabel": "12월 9일(수)까지",
-      "prize": "메가커피 아이스 아메리카노 195명 · 굽네치킨 2만원 5명",
-      "summary": "SNS 채널 운영에 대한 4페이지 설문. 의견을 잘 쓰면 치킨 세트 대상이 됩니다.",
-      "how": "네이버폼 4페이지 · 로그인 없이",
-      "url": "https://form.naver.com/response/K03kpNT3INE",
-      "note": "답변 우수자 5명에게는 치킨 세트를 따로 줍니다. 발표 12월 23일(수)."
-    },
-    {
-      "id": "ktocontentlab-survey",
-      "category": "survey",
-      "title": "2026 한국관광 콘텐츠랩 이용행태·만족도 조사",
-      "host": "한국관광공사",
-      "deadline": "2026-12-09T23:59:00+09:00",
-      "deadlineLabel": "12월 9일(수)까지",
-      "prize": "네이버페이 1만원 30명 · 아이스 아메리카노 1,270명 (총 1,300명)",
-      "summary": "한국관광 콘텐츠랩을 어떻게 쓰는지, 어떤 자료가 도움이 됐는지 묻는 조사. 당첨 인원이 1,300명이라 이번 주 중 가장 넉넉합니다.",
-      "how": "조사 페이지에서 응답 · 약 5~10분 · 로그인 없이",
-      "url": "https://ms.esurvey.kr/?ACCESS_KEY=c27664990a1843868383",
-      "note": "1인 1회, 끝까지 응답한 사람만 추첨. 발표 12월 15일(화) 개별 문자."
-    },
     {
       "id": "tongyeong-seafood-vote",
       "category": "vote",
@@ -172,6 +133,19 @@
       "note": "당첨 발표 12월 22일(화). 인스타 팔로우·유튜브 구독하면 당첨 확률 UP."
     },
     {
+      "id": "tfood-history-quiz",
+      "category": "quiz",
+      "title": "식품이력 퀴즈 「이력제품 찾아보자!」",
+      "host": "식품안전정보원",
+      "deadline": "2026-12-14T23:59:00+09:00",
+      "deadlineLabel": "12월 14일(월)까지",
+      "prize": "아이스 아메리카노 모바일 쿠폰 100명",
+      "summary": "체중조절용조제식 제품의 식품이력관리번호를 맞히는 1문항 퀴즈. 힌트 QR 링크만 보면 바로 맞힐 수 있습니다.",
+      "how": "네이버폼 · 로그인 없이 정답·연락처 제출",
+      "url": "https://naver.me/F93CBfZg",
+      "note": "발표 12월 18일(금) 개별 연락."
+    },
+    {
       "id": "gyeyang-tour-survey",
       "category": "quiz",
       "title": "함께 만드는 계양 관광 — 관광 활성화 설문·퀴즈 이벤트",
@@ -196,6 +170,19 @@
       "how": "구글폼 · 약 5분 · 로그인 없이",
       "url": "https://forms.gle/ZUA4nJT8RPz4Vvo28",
       "note": "12월 중 홈페이지 공지사항 게시 및 입력한 번호로 발송."
+    },
+    {
+      "id": "nculture-survey",
+      "category": "survey",
+      "title": "2026 지역N문화 만족도 조사 이벤트",
+      "host": "한국문화원연합회",
+      "deadline": "2026-12-16T23:59:00+09:00",
+      "deadlineLabel": "12월 16일(수)까지",
+      "prize": "카카오톡 선물하기 3만원권 10명 · 이디야 아메리카노 100명",
+      "summary": "지역N문화 포털에서 재미있게 본 이야기와 개선점을 남기는 간단 설문.",
+      "how": "구글폼 · 로그인 없이 응답 후 제출",
+      "url": "https://forms.gle/muEPYC9Xp81wTVfB8",
+      "note": "발표 12월 18일(금) 지역N문화 공지사항 게시."
     },
     {
       "id": "junggu-sunsin-speech",
