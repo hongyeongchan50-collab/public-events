@@ -4,9 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>뮤즈 영상 편집 스킬 (ffmpeg-skill)</title>
-  <meta name="description" content="결제·API 키 없이 내 PC에서 바로 쓰는 무료 영상 편집 스킬 41종" />
+  <meta name="description" content="결제·API 키 없이 내 PC에서 바로 쓰는 무료 영상 편집 스킬" />
   <meta property="og:title" content="🎬 뮤즈 영상 편집 스킬 (ffmpeg-skill)" />
-  <meta property="og:description" content="설치 명령어, 뮤즈 복붙 프롬프트, 초대코드 80TEBA까지 한 번에 정리" />
+  <meta property="og:description" content="설치 명령어, 뮤즈 복붙 프롬프트, 주요 기능 12가지, 초대코드 80TEBA까지 한 번에 정리" />
   <meta property="og:image" content="https://hongyeongchan50-collab.github.io/public-events/ffmpeg-skill/og-image.png" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
@@ -30,7 +30,7 @@
       padding: 20px 16px 48px;
     }
     .wrap {
-      max-width: 540px;
+      max-width: 560px;
       margin: 0 auto;
       display: flex;
       flex-direction: column;
@@ -65,7 +65,7 @@
       color: var(--muted);
     }
     .sec-title {
-      font-size: 15px;
+      font-size: 16px;
       font-weight: 800;
       margin-bottom: 12px;
       color: var(--ink);
@@ -78,7 +78,7 @@
       background: #F8FAFC;
       border: 1px solid var(--line);
       border-radius: 14px;
-      padding: 12px 14px;
+      padding: 13px 14px;
       margin-bottom: 10px;
     }
     .copy-box:last-of-type { margin-bottom: 0; }
@@ -87,6 +87,7 @@
       font-weight: 600;
       color: var(--ink);
       word-break: break-word;
+      line-height: 1.45;
     }
     .copy-text.mono {
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -94,10 +95,10 @@
     }
     .copy-label {
       display: block;
-      font-size: 11px;
+      font-size: 11.5px;
       font-weight: 700;
-      color: var(--muted);
-      margin-bottom: 3px;
+      color: var(--blue);
+      margin-bottom: 4px;
     }
     .btn-copy {
       flex-shrink: 0;
@@ -124,26 +125,36 @@
       padding: 14px;
       border-radius: 14px;
     }
+    .cat {
+      margin-bottom: 16px;
+    }
+    .cat:last-child { margin-bottom: 0; }
+    .cat-head {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
     .grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 10px;
+      gap: 8px;
     }
     .feat {
       background: #F8FAFC;
       border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 14px 13px;
+      border-radius: 12px;
+      padding: 12px;
     }
     .feat strong {
       display: block;
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 700;
-      margin-bottom: 4px;
+      margin-bottom: 2px;
     }
     .feat span {
       display: block;
-      font-size: 12.5px;
+      font-size: 12px;
       color: var(--muted);
       line-height: 1.4;
     }
@@ -177,7 +188,7 @@
       opacity: 1;
       transform: translateX(-50%) translateY(0);
     }
-    @media (max-width: 400px) {
+    @media (max-width: 420px) {
       .grid { grid-template-columns: 1fr; }
     }
   </style>
@@ -185,17 +196,25 @@
 <body>
   <div class="wrap">
     <div class="card">
-      <span class="pill">무료 · 결제/API 키 없음</span>
+      <span class="pill">무료 · 결제/API 키 없음 · 로컬 41종 도구</span>
       <h1>🎬 뮤즈 영상 편집 스킬<br>ffmpeg-skill</h1>
-      <p class="sub">내 PC에서 41가지 영상 편집을 공짜로 바로 돌려주는 오픈소스 스킬이에요.</p>
+      <p class="sub">내가 만든 영상을 클라우드에 올리지 않고 내 PC에서 자르고, 자막 굽고, 릴스 규격까지 한 번에 다듬어 주는 무료 스킬이에요.</p>
     </div>
 
     <div class="card">
-      <div class="sec-title">바로 복사해서 쓰기</div>
+      <div class="sec-title">설치 &amp; 실행 (그대로 복사해서 쓰세요)</div>
 
       <div class="copy-box">
         <div>
-          <span class="copy-label">1. 설치 명령어 (PC)</span>
+          <span class="copy-label">방법 1 · 뮤즈한테 복붙해서 설치까지 맡기기 (추천)</span>
+          <span class="copy-text">kajisho5/ffmpeg-skill 이거 내 PC에 설치해 주고, 필요한 ffmpeg이랑 파이썬 없으면 같이 안내해 줘. 설치 끝나면 영상 편집도 바로 도와줘.</span>
+        </div>
+        <button class="btn-copy" onclick="copyText('kajisho5/ffmpeg-skill 이거 내 PC에 설치해 주고, 필요한 ffmpeg이랑 파이썬 없으면 같이 안내해 줘. 설치 끝나면 영상 편집도 바로 도와줘.')">복사</button>
+      </div>
+
+      <div class="copy-box">
+        <div>
+          <span class="copy-label">방법 2 · 터미널에 직접 한 줄 설치</span>
           <span class="copy-text mono">npx ffmpeg-skill</span>
         </div>
         <button class="btn-copy" onclick="copyText('npx ffmpeg-skill')">복사</button>
@@ -203,33 +222,81 @@
 
       <div class="copy-box">
         <div>
-          <span class="copy-label">2. 뮤즈한테 이렇게 시키면 됨</span>
-          <span class="copy-text">ffmpeg-skill 설치하고 이 영상 침묵 구간 잘라서 9:16 릴스로 맞춰줘</span>
+          <span class="copy-label">설치 후 뮤즈한테 시키는 예시</span>
+          <span class="copy-text">현재 폴더 영상에서 숨 쉬는 침묵 구간 잘라내고, 9:16 릴스 규격에 맞춰서 자막까지 입혀줘.</span>
         </div>
-        <button class="btn-copy" onclick="copyText('ffmpeg-skill 설치하고 이 영상 침묵 구간 잘라서 9:16 릴스로 맞춰줘')">복사</button>
+        <button class="btn-copy" onclick="copyText('현재 폴더 영상에서 숨 쉬는 침묵 구간 잘라내고, 9:16 릴스 규격에 맞춰서 자막까지 입혀줘.')">복사</button>
       </div>
 
-      <a class="btn-primary" href="https://github.com/kajisho5/ffmpeg-skill" target="_blank" rel="noopener">깃허브에서 바로 보기 →</a>
+      <a class="btn-primary" href="https://github.com/kajisho5/ffmpeg-skill" target="_blank" rel="noopener">깃허브 원본 페이지 열기 →</a>
     </div>
 
     <div class="card">
-      <div class="sec-title">이 스킬로 되는 핵심 4가지</div>
-      <div class="grid">
-        <div class="feat">
-          <strong>✂️ 침묵 자동 컷</strong>
-          <span>숨 쉬는 빈 구간만 알아서 잘라줌</span>
+      <div class="sec-title">이 스킬로 할 수 있는 것 12가지</div>
+
+      <div class="cat">
+        <div class="cat-head">✂️ 컷·화면 편집</div>
+        <div class="grid">
+          <div class="feat">
+            <strong>침묵 구간 자동 컷</strong>
+            <span>말 없는 빈 구간만 골라 점프컷</span>
+          </div>
+          <div class="feat">
+            <strong>구간 자르기·이어붙이기</strong>
+            <span>원하는 시간대만 컷하고 클립 연결</span>
+          </div>
+          <div class="feat">
+            <strong>9:16 세로 변환</strong>
+            <span>가로 영상을 릴스·쇼츠 비율로 전환</span>
+          </div>
+          <div class="feat">
+            <strong>흔들림 보정·블러</strong>
+            <span>손떨림 보정 및 얼굴·로고 모자이크</span>
+          </div>
         </div>
-        <div class="feat">
-          <strong>📱 9:16 세로 변환</strong>
-          <span>가로 영상을 릴스·쇼츠 비율로</span>
+      </div>
+
+      <div class="cat">
+        <div class="cat-head">🎙️ 자막·오디오</div>
+        <div class="grid">
+          <div class="feat">
+            <strong>자막(SRT) 바로 굽기</strong>
+            <span>자막 파일을 영상 위에 깔끔하게 입힘</span>
+          </div>
+          <div class="feat">
+            <strong>TTS + 배경음악 믹싱</strong>
+            <span>목소리 나올 땐 브금 볼륨 자동 낮춤</span>
+          </div>
+          <div class="feat">
+            <strong>음량·노이즈 정리</strong>
+            <span>목소리 선명하게 다듬고 볼륨 통일</span>
+          </div>
+          <div class="feat">
+            <strong>영상·소리 싱크 맞추기</strong>
+            <span>따로 녹음한 음성과 화면 딱 맞춤</span>
+          </div>
         </div>
-        <div class="feat">
-          <strong>💬 자막 굽기</strong>
-          <span>자막 파일 넣으면 영상에 바로 입힘</span>
-        </div>
-        <div class="feat">
-          <strong>🚀 릴스 규격 저장</strong>
-          <span>인스타·유튜브 규격 맞춰 내보내기</span>
+      </div>
+
+      <div class="cat">
+        <div class="cat-head">🚀 마무리·내보내기</div>
+        <div class="grid">
+          <div class="feat">
+            <strong>릴스·틱톡 규격 저장</strong>
+            <span>플랫폼별 권장 해상도·용량으로 출력</span>
+          </div>
+          <div class="feat">
+            <strong>색감 변환 (HDR→SDR)</strong>
+            <span>아이폰 HDR 색감 날아감 방지 보정</span>
+          </div>
+          <div class="feat">
+            <strong>배속·프레임 정지</strong>
+            <span>구간별 속도 조절 및 엔딩 정지 화면</span>
+          </div>
+          <div class="feat">
+            <strong>폴더 일괄 처리</strong>
+            <span>여러 영상을 한 번에 같은 규칙으로 편집</span>
+          </div>
         </div>
       </div>
     </div>
