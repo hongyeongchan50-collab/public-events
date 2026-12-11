@@ -253,7 +253,8 @@
     .then(function(r){ return r.json(); })
     .then(function(data){
       state.events = data.events || [];
-      document.getElementById('stat-updated').textContent = (data.updatedLabel || '') + ' 업데이트';
+      var lbl = data.updatedLabel || data.updatedAt || '';
+      document.getElementById('stat-updated').textContent = /업데이트\s*$/.test(lbl) ? lbl : lbl + ' 업데이트';
       setCounts();
       render();
     })
