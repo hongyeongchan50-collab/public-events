@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f1216">
+<title>메타 뮤즈 실전 스킬 20선 (복붙 가이드) · 삽질하는두더지</title>
+<meta name="description" content="메타 뮤즈 스킬 3,461개 중 한국 직장인·블로거·숏폼 크리에이터가 바로 쓰는 20개만 골랐습니다. 설치 없이 SKILL.md 원문을 복붙하는 3단계까지 한 장에 정리.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="메타 뮤즈 실전 스킬 20선 (복붙 가이드)">
+<meta property="og:description" content="3,461개 스킬 중 쓸 만한 20개 — 글·영상·문서·일상. 설치 없이 복붙 3단계로 바로 씁니다.">
+<meta property="og:url" content="https://hongyeongchan50-collab.github.io/public-events/muse-skills/">
+<meta property="og:site_name" content="삽질하는두더지">
+<meta name="twitter:card" content="summary">
+<style>
+  :root{
+    --ink:#0f1216;
+    --sub:#5d6873;
+    --line:#e4e8ec;
+    --bg:#f5f6f8;
+    --card:#ffffff;
+    --green:#0f7a56;
+    --green-soft:#e9f6f0;
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕","Noto Sans KR",sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    letter-spacing:-0.012em;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:560px;margin:0 auto;padding:0 18px 46px}
+
+  /* ── 히어로 ── */
+  .hero{
+    margin:0;
+    padding:38px 18px 32px;
+    background:radial-gradient(120% 90% at 50% 0%, #262d36 0%, #0f1216 62%);
+    color:#fff;
+    overflow:hidden;
+  }
+  .inner{max-width:560px;margin:0 auto}
+  .badge{
+    display:inline-block;
+    padding:6px 12px;
+    border-radius:999px;
+    background:rgba(255,255,255,.09);
+    border:1px solid rgba(255,255,255,.16);
+    color:#dfe6ee;
+    font-size:12.5px;
+    font-weight:650;
+  }
+  h1{
+    margin:16px 0 0;
+    font-size:clamp(27px,7.4vw,34px);
+    line-height:1.24;
+    font-weight:800;
+    letter-spacing:-0.045em;
+  }
+  h1 .dim{color:#9aa4b0;font-size:.82em;display:block;margin-top:4px}
+  .sub{margin:10px 0 0;color:#a9b3bf;font-size:14.5px;font-weight:500;line-height:1.55}
+  .stats{
+    display:flex;
+    gap:8px;
+    margin:20px 0 0;
+    flex-wrap:wrap;
+  }
+  .stat{
+    flex:1 1 0;
+    min-width:96px;
+    padding:11px 12px;
+    border-radius:13px;
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.12);
+  }
+  .stat b{display:block;font-size:19px;font-weight:800;letter-spacing:-0.03em;line-height:1.2}
+  .stat span{display:block;margin-top:2px;color:#93a0ad;font-size:11.5px;font-weight:600}
+  .cta{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    margin-top:20px;
+    padding:16px 18px;
+    border-radius:14px;
+    background:#fff;
+    color:#0f1216;
+    font-size:15.5px;
+    font-weight:800;
+    letter-spacing:-0.025em;
+    box-shadow:0 10px 26px rgba(0,0,0,.34);
+  }
+  .cta:active{transform:translateY(1px)}
+  .hero-meta{margin:11px 0 0;text-align:center;color:#8994a1;font-size:12.5px}
+
+  section{margin-top:30px}
+  h2{
+    margin:0 0 12px;
+    font-size:17px;
+    font-weight:800;
+    letter-spacing:-0.035em;
+    display:flex;
+    align-items:center;
+    gap:8px;
+  }
+  h2 .bar{display:inline-block;width:4px;height:16px;border-radius:2px;background:var(--ink)}
+  h2 .h2-count{
+    padding:3px 8px;
+    border-radius:999px;
+    background:var(--green-soft);
+    color:var(--green);
+    font-size:11.5px;
+    font-weight:800;
+  }
+
+  /* ── 안내 카드 ── */
+  .note{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:16px 16px 14px;
+    font-size:14px;
+    line-height:1.65;
+    color:#39424c;
+    word-break:keep-all;
+  }
+  .note b{color:var(--ink);font-weight:800}
+  .note .em{
+    display:inline-block;
+    padding:1px 5px;
+    border-radius:5px;
+    background:#f1f4f7;
+    border:1px solid #e2e7ec;
+    font-size:13px;
+    font-weight:700;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    letter-spacing:0;
+  }
+
+  /* ── 3단계 ── */
+  ol.steps{display:grid;gap:10px;counter-reset:step}
+  ol.steps li{
+    counter-increment:step;
+    position:relative;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:13px 15px 13px 48px;
+    font-size:14.5px;
+    line-height:1.55;
+    color:#39424c;
+    word-break:keep-all;
+  }
+  ol.steps li::before{
+    content:counter(step);
+    position:absolute;
+    left:14px;top:12px;
+    width:22px;height:22px;
+    border-radius:50%;
+    background:var(--ink);
+    color:#fff;
+    font-size:12px;
+    font-weight:800;
+    line-height:22px;
+    text-align:center;
+  }
+  ol.steps li b{color:var(--ink)}
+
+  .copy-line{
+    margin-top:10px;
+    background:var(--card);
+    border:1px solid #cfe3da;
+    border-radius:14px;
+    padding:14px 15px;
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+  }
+  .copy-line .txt{flex:1 1 auto;min-width:0;font-size:14px;line-height:1.6;color:#25313a;word-break:keep-all}
+  .copy-btn{
+    flex:0 0 auto;
+    padding:9px 13px;
+    border:1px solid var(--line);
+    border-radius:999px;
+    background:#fbfcfd;
+    color:var(--ink);
+    font-family:inherit;
+    font-size:12.5px;
+    font-weight:800;
+    letter-spacing:-0.02em;
+    cursor:pointer;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .copy-btn:active{background:#eef2f5}
+  .copy-btn.done{border-color:#9ed8c2;background:#e9f6f0;color:var(--green)}
+
+  /* ── 스킬 목록 ── */
+  .group{margin-top:22px}
+  .group:first-of-type{margin-top:0}
+  .group-head{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin:0 0 9px 2px;
+    font-size:13.5px;
+    font-weight:800;
+    letter-spacing:-0.025em;
+    color:#2b333b;
+  }
+  .group-head .n{color:#93a0ad;font-weight:700;font-size:12px}
+  .skills{display:grid;gap:9px}
+  .skill{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:13px 14px;
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+  }
+  .skill .num{
+    flex:0 0 auto;
+    width:22px;height:22px;
+    margin-top:1px;
+    border-radius:7px;
+    background:#f1f4f7;
+    color:#66717c;
+    font-size:11.5px;
+    font-weight:800;
+    line-height:22px;
+    text-align:center;
+    font-variant-numeric:tabular-nums;
+  }
+  .skill .body{flex:1 1 auto;min-width:0}
+  .skill .name{
+    display:inline-block;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:13.5px;
+    font-weight:700;
+    letter-spacing:-0.01em;
+    color:#0f5c44;
+    background:#eef7f2;
+    border:1px solid #d9ece3;
+    border-radius:6px;
+    padding:1px 6px;
+    word-break:break-all;
+  }
+  .skill .desc{
+    display:block;
+    margin-top:5px;
+    color:#4a545e;
+    font-size:13.5px;
+    line-height:1.5;
+    word-break:keep-all;
+  }
+  .skill .copy-btn{margin-top:1px}
+
+  /* ── 푸터 ── */
+  .foot{
+    margin-top:32px;
+    padding-top:18px;
+    border-top:1px solid var(--line);
+    color:#7b8792;
+    font-size:12.5px;
+    line-height:1.7;
+    word-break:keep-all;
+  }
+  .foot a{color:#4c5761;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+  .foot .brand{margin-top:10px;font-weight:800;color:#39424c;font-size:13px}
+  .toast{
+    position:fixed;
+    left:50%;
+    bottom:22px;
+    transform:translate(-50%,14px);
+    padding:11px 18px;
+    border-radius:999px;
+    background:#12171c;
+    color:#fff;
+    font-size:13px;
+    font-weight:700;
+    opacity:0;
+    pointer-events:none;
+    transition:opacity .18s ease, transform .18s ease;
+    z-index:50;
+    box-shadow:0 10px 24px rgba(0,0,0,.28);
+  }
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="inner">
+    <span class="badge">설치 없이 복붙으로 쓰는 스킬</span>
+    <h1>
+      메타 뮤즈 실전 스킬 20선
+      <span class="dim">3,461개 중 쓸 만한 것만 골랐습니다</span>
+    </h1>
+    <p class="sub">글·영상·문서·일상까지, 한국 직장인과 블로거가 바로 쓰는 20개. 이름·용도·붙여넣는 3단계를 한 장에 정리했습니다.</p>
+
+    <div class="stats">
+      <div class="stat"><b>3,461</b><span>전체 스킬</span></div>
+      <div class="stat"><b>31</b><span>카테고리</span></div>
+      <div class="stat"><b>100%</b><span>무료</span></div>
+    </div>
+
+    <a class="cta" href="https://aicodedecode.github.io/awesome-muse-skills/" target="_blank" rel="noopener noreferrer">
+      전체 카탈로그 열기 <span aria-hidden="true">→</span>
+    </a>
+    <p class="hero-meta">원본: awesome-muse-skills · 901 originals + 2,560 curated</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2><span class="bar"></span>먼저 알아둘 것</h2>
+    <div class="note">
+      뮤즈 앱에는 아직 <b>공식 스킬 설치 버튼이 없습니다.</b> 대신 스킬 페이지의 <span class="em">SKILL.md</span> 원문을 통째로 복사해 채팅에 붙여넣고, 마지막에 한 줄만 덧붙이면 그 스킬대로 답합니다. 계정 가입도, 다운로드도 필요 없습니다.
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="bar"></span>붙여넣는 3단계 <span class="h2-count">3 STEP</span></h2>
+    <ol class="steps">
+      <li><b>카탈로그에서 스킬 하나 고르기</b> — 아래 20선에 있는 이름을 카탈로그에서 검색하면 됩니다.</li>
+      <li><b>스킬 페이지의 <span class="em">SKILL.md</span> 원문 전체 복사</b> — 일부만 복사하면 지시가 끊깁니다.</li>
+      <li><b>뮤즈 채팅에 붙여넣고, 마지막에 이 한 줄 덧붙이기</b></li>
+    </ol>
+    <div class="copy-line">
+      <div class="txt">“앞으로 내가 이 주제로 물어보면 이 스킬대로 처리해줘. 기억해둬.”</div>
+      <button class="copy-btn" type="button" data-copy="앞으로 내가 이 주제로 물어보면 이 스킬대로 처리해줘. 기억해둬.">복사</button>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="bar"></span>20선 목록 <span class="h2-count">20</span></h2>
+
+    <div class="group">
+      <div class="group-head">글·콘텐츠 <span class="n">6</span></div>
+      <div class="skills">
+        <div class="skill">
+          <div class="num">1</div>
+          <div class="body">
+            <code class="name">humanizer</code>
+            <span class="desc">AI가 쓴 티 나는 문장을 사람 말투로 되돌림. 블로그·스레드 초안 마무리용</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="humanizer">복사</button>
+        </div>
+        <div class="skill">
+          <div class="num">2</div>
+          <div class="body">
+            <code class="name">better-writing</code>
+            <span class="desc">메일·보고서·공지를 문맥에 맞게 고쳐 씀</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="better-writing">복사</button>
+        </div>
+        <div class="skill">
+          <div class="num">3</div>
+          <div class="body">
+            <code class="name">copywriter</code>
+            <span class="desc">광고·상세페이지·메일의 헤드라인과 후킹 문구 뽑기</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="copywriter">복사</button>
+        </div>
+        <div class="skill">
+          <div class="num">4</div>
+          <div class="body">
+            <code class="name">seo-content-writer</code>
+            <span class="desc">검색에 걸리는 글 구조·개요·본문</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="seo-content-writer">복사</button>
+        </div>
+        <div class="skill">
+          <div class="num">5</div>
+          <div class="body">
+            <code class="name">social-media-designer</code>
+            <span class="desc">카드뉴스·캐러셀 구성과 플랫폼별 규격</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="social-media-designer">복사</button>
+        </div>
+        <div class="skill">
+          <div class="num">6</div>
+          <div class="body">
+            <code class="name">presentation-designer</code>
+            <span class="desc">발표자료 스토리라인과 슬라이드 구성</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="presentation-designer">복사</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="group-head">영상·이미지 <span class="n">4</span></div>
+      <div class="skills">
+        <div class="skill">
+          <div class="num">7</div>
+          <div class="body">
+            <code class="name">ai-video-prompts</code>
+            <span class="desc">바이럴 AI 영상 프롬프트를 모델별(클로드·뮤즈·챗GPT·제미나이)로 복사</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="ai-video-prompts">복사</button>
+        </div>
+        <div class="skill">
+          <div class="num">8</div>
+          <div class="body">
+            <code class="name">thumbnail-maker</code>
+            <span class="desc">클릭률 높은 썸네일 구성</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="thumbnail-maker">복사</button>
+        </div>
+        <div class="skill">
+          <div class="num">9</div>
+          <div class="body">
+            <code class="name">subtitle-pro</code>
+            <span class="desc">자막 파일(SRT·VTT) 만들기와 타이밍 점검</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="subtitle-pro">복사</button>
+        </div>
+        <div class="skill">
+          <div class="num">10</div>
+          <div class="body">
+            <code class="name">video-marketer</code>
+            <span class="desc">유튜브·숏폼 기획과 재활용 전략</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="video-marketer">복사</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="group-head">문서·업무 <span class="n">6</span></div>
+      <div class="skills">
+        <div class="skill">
+          <div class="num">11</div>
+          <div class="body">
+            <code class="name">pdf-to-markdown</code>
+            <span class="desc">PDF를 깔끔한 마크다운으로 (AI에 넣을 때 토큰 절약)</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="pdf-to-markdown">복사</button>
+        </div>
+        <div class="skill">
+          <div class="num">12</div>
+          <div class="body">
+            <code class="name">document-translator</code>
+            <span class="desc">표·서식 살린 채로 번역</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="document-translator">복사</button>
+        </div>
+        <div class="skill">
+          <div class="num">13</div>
+          <div class="body">
+            <code class="name">excel-pro</code>
+            <span class="desc">엑셀 읽기·정리·수식 자동화</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="excel-pro">복사</button>
+        </div>
+        <div class="skill">
+          <div class="num">14</div>
+          <div class="body">
+            <code class="name">ocr-pro</code>
+            <span class="desc">사진·스캔 속 글자 뽑기</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="ocr-pro">복사</button>
+        </div>
+        <div class="skill">
+          <div class="num">15</div>
+          <div class="body">
+            <code class="name">form-filler</code>
+            <span class="desc">반복되는 신청서·서식 자동 채우기</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="form-filler">복사</button>
+        </div>
+        <div class="skill">
+          <div class="num">16</div>
+          <div class="body">
+            <code class="name">ffmpeg-pro</code>
+            <span class="desc">영상 자르기·압축·변환</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="ffmpeg-pro">복사</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="group-head">일상·커리어 <span class="n">4</span></div>
+      <div class="skills">
+        <div class="skill">
+          <div class="num">17</div>
+          <div class="body">
+            <code class="name">daily-briefing</code>
+            <span class="desc">아침 브리핑(오늘 일정·우선순위 3개)</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="daily-briefing">복사</button>
+        </div>
+        <div class="skill">
+          <div class="num">18</div>
+          <div class="body">
+            <code class="name">budget-checkin</code>
+            <span class="desc">월 지출 점검, 새는 돈 찾기</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="budget-checkin">복사</button>
+        </div>
+        <div class="skill">
+          <div class="num">19</div>
+          <div class="body">
+            <code class="name">cover-letter-writer</code>
+            <span class="desc">지원 직무에 맞춘 자기소개서</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="cover-letter-writer">복사</button>
+        </div>
+        <div class="skill">
+          <div class="num">20</div>
+          <div class="body">
+            <code class="name">interview-coach</code>
+            <span class="desc">모의면접과 답변 피드백</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="interview-coach">복사</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="bar"></span>고른 기준</h2>
+    <div class="note">
+      무료일 것 · 설치 없이 바로 될 것 · 한국 직장인·블로그·숏폼에서 실수요가 있을 것 · 3초 안에 용도가 이해될 것. 이름은 카탈로그의 <span class="em">skills.json</span>(원본 901)과 <span class="em">skills-imported.json</span>(2,560)에서 존재를 확인했습니다.
+    </div>
+  </section>
+
+  <div class="foot">
+    전체 3,461개는 <a href="https://aicodedecode.github.io/awesome-muse-skills/" target="_blank" rel="noopener noreferrer">awesome-muse-skills 카탈로그</a>에서 이름으로 검색하면 바로 나옵니다.
+    <div class="brand">삽질하는두더지 · @sapjil.mole</div>
+  </div>
+
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite">복사됐어요</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('on'); }, 1600);
+  }
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    ta.setSelectionRange(0, ta.value.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function copyText(text){
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text).then(function(){ return true; }, function(){
+        return fallbackCopy(text);
+      });
+    }
+    return Promise.resolve(fallbackCopy(text));
+  }
+
+  var buttons = document.querySelectorAll('.copy-btn[data-copy]');
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener('click', function(){
+      var btn = this;
+      var text = btn.getAttribute('data-copy') || '';
+      copyText(text).then(function(ok){
+        if (ok) {
+          var original = btn.getAttribute('data-label') || btn.textContent;
+          btn.setAttribute('data-label', original);
+          btn.textContent = '복사됨';
+          btn.classList.add('done');
+          showToast('복사했어요 · ' + (text.length > 24 ? text.slice(0, 24) + '…' : text));
+          setTimeout(function(){
+            btn.textContent = original;
+            btn.classList.remove('done');
+          }, 1500);
+        } else {
+          showToast('길게 눌러 직접 복사해 주세요');
+        }
+      });
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
