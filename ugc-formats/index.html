@@ -491,12 +491,10 @@
       <b>제미나이·코덱스는?</b> 사이트 첫 화면에는 Gemini도 함께 소개되지만, MCP 화면에 제미나이 전용 단계별 안내는 아직 없습니다. 대신 <b>Agent Skills를 읽는 앱</b>(Codex, Cursor, Gemini CLI 등)은 아래 <b>스킬 파일</b>을 그 앱의 skills 폴더 안 <span class="path">ugc-formats</span> 폴더에 넣는 방식으로 안내하고 있어요. 스킬 없이 서버만 붙여도 핵심 기능은 동작한다고 합니다.
     </div>
 
-    <div class="copy-box">
-      <div>
-        <span class="copy-label">클로드 코드에 스킬까지 한 번에 설치</span>
-        <span class="copy-text mono">mkdir -p ~/.claude/skills/ugc-formats &amp;&amp; curl -fsSL https://www.ugcformats.com/mcp/skill.md -o ~/.claude/skills/ugc-formats/SKILL.md</span>
-      </div>
-      <button class="btn-copy" onclick="copyText('mkdir -p ~/.claude/skills/ugc-formats && curl -fsSL https://www.ugcformats.com/mcp/skill.md -o ~/.claude/skills/ugc-formats/SKILL.md', this)">복사</button>
+    <div class="codebox">
+      <div class="cb-head"><span class="cb-label">클로드 코드에 스킬까지 한 번에 설치 · Terminal</span><button class="btn-copy" onclick="copyBlock(this)">복사</button></div>
+<pre><code>mkdir -p ~/.claude/skills/ugc-formats &amp;&amp; \
+curl -fsSL https://www.ugcformats.com/mcp/skill.md -o ~/.claude/skills/ugc-formats/SKILL.md</code></pre>
     </div>
     <p class="lead" style="margin-top:10px">claude.ai·데스크톱 앱은 <span class="path">Settings → Capabilities → Skills</span>에서 <a href="https://www.ugcformats.com/mcp/ugc-formats-skill.zip" target="_blank" rel="noopener" style="color:var(--cyan);text-decoration:underline;text-underline-offset:2px">스킬 zip 내려받기</a> 후 Upload skill로 올리면 됩니다. 로컬(stdio) 서버만 되는 앱은 <span class="path">npx mcp-remote https://www.ugcformats.com/api/mcp</span>로 연결한다고 안내돼 있어요.</p>
 
