@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12",
-  "updatedLabel": "2026년 12월 12일 업데이트",
+  "updatedAt": "2026-12-13",
+  "updatedLabel": "2026년 12월 13일 업데이트",
   "events": [
     {
       "id": "nfa-sns-survey",
@@ -94,6 +94,19 @@
       "note": "당첨 발표 12월 22일(화). 인스타 팔로우·유튜브 구독하면 당첨 확률 UP."
     },
     {
+      "id": "tfood-history-quiz",
+      "category": "quiz",
+      "title": "식품이력 퀴즈 「이력제품 찾아보자!」",
+      "host": "식품안전정보원",
+      "deadline": "2026-12-14T23:30:00+09:00",
+      "deadlineLabel": "12월 14일(월) 23:30까지",
+      "prize": "아이스 아메리카노 모바일 쿠폰 100명",
+      "summary": "체중조절용조제식 제품의 식품이력추적관리번호를 고르는 1문항. 힌트 링크를 열면 답이 바로 보입니다.",
+      "how": "네이버폼 1문항 · 로그인 없이 · 약 1분",
+      "url": "https://form.naver.com/response/HrPu3fyxJx1",
+      "note": "정답은 ① 948012220271031. 폼 종료가 12월 14일 23:30입니다. 발표 12월 18일(금), 당첨자는 개별 연락."
+    },
+    {
       "id": "gyeyang-tour-survey",
       "category": "quiz",
       "title": "함께 만드는 계양 관광 — 관광 활성화 설문·퀴즈 이벤트",
@@ -146,6 +159,19 @@
       "note": "정답은 ① 에너지 정책소통센터. E2U 카카오톡 채널 추가·알림설정 캡처를 증빙으로 올리고 자유의견을 자세히 쓰면 당첨 확률이 올라갑니다. 발표 12월 18일(금), 중복·부정 참여는 취소."
     },
     {
+      "id": "seoul-topnews-vote",
+      "category": "vote",
+      "title": "「2026 서울시 10대 뉴스」 시민 투표",
+      "host": "서울특별시 (다음 공익캠페인)",
+      "deadline": "2026-12-18T23:59:00+09:00",
+      "deadlineLabel": "12월 18일(금)까지",
+      "prize": "치킨 기프티콘 50명 · 커피 기프티콘 300명 (총 350명)",
+      "summary": "올해 가장 큰 행복을 준 서울시 정책을 최대 3개 고르는 투표. 3분이면 끝나고 350명을 뽑습니다.",
+      "how": "캠페인 페이지에서 정책 선택 → 이름·휴대전화번호 입력 · 로그인 없이 · 약 3분",
+      "url": "https://campaign.daum-kg.net/2026seoulnews/",
+      "note": "서울시민이 아니어도 참여됩니다. 당첨자는 12월 24일(목) 오전 11시 같은 투표 페이지에 게시됩니다. 12월 13일 저녁 기준 참여자 17만 6천 명. 공식 안내: https://news.seoul.go.kr/gov/archives/582305"
+    },
+    {
       "id": "junggu-sunsin-speech",
       "category": "vote",
       "title": "충무로프렌즈 출시 기념 「순신의 동작에 한마디」",
@@ -196,6 +222,19 @@
       "how": "이벤트 페이지에서 O/X 선택 → 개인정보 동의 → 이름·휴대전화번호 입력 · 로그인 없이",
       "url": "https://www.mediastat.or.kr/kor/event/EventPage.html",
       "note": "정답은 O(2024년 수출 6억 1,158만 달러 vs 수입 7,418만 달러). 등수별 인원은 포털 화면에 없고 '상품권·치킨·커피 204명'으로만 안내됩니다. 발표 12월 23일(수) '퀴즈이벤트 > 당첨자 발표' 화면."
+    },
+    {
+      "id": "ekr-webzine-quiz",
+      "category": "quiz",
+      "title": "사보 「흙사랑 물사랑」 11+12월호 독자마당 퀴즈 이벤트",
+      "host": "한국농어촌공사",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineLabel": "12월 31일(목)까지",
+      "prize": "배달의민족 5만원권 2명 · 투썸플레이스 5천원권 20명 (총 22명)",
+      "summary": "공사 사보 11+12월호 독자마당의 4지선다 1문항. 1분이면 끝나는데 1등이 배민 5만원권입니다.",
+      "how": "구글폼 4지선다 1문항 · 로그인 없이 · 약 1분",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdUftMmmyKYg91gt0LIFfMqTEkKqSernbE6g6I6WUxpnVBu0Q/viewform",
+      "note": "정답은 ② 옥구서부수리조합(1908년 12월 8일 전북 옥구 설립, 공사의 뿌리). 정답자 중 랜덤 추첨, 당첨자는 다음 호 웹진에서 발표되고 상품 지급은 익월 초. 공식 안내: https://www.ekr.or.kr/Kkrpub/webzine/2026/11+12/event2.html"
     },
     {
       "id": "visitbusan-winter",
