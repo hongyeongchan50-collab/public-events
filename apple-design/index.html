@@ -58,12 +58,15 @@
   /* ── 상단 유리 바 ── */
   .topbar{
     position:sticky;top:0;z-index:40;
-    display:flex;align-items:center;gap:6px;
-    padding:10px 14px;
     background:rgba(6,8,12,.80);
     backdrop-filter:blur(26px) saturate(180%);
-    -webkit-backdrop-filter:blur(22px) saturate(180%);
+    -webkit-backdrop-filter:blur(26px) saturate(180%);
     border-bottom:1px solid rgba(255,255,255,.07);
+  }
+  .tbinner{
+    max-width:600px;margin:0 auto;
+    display:flex;align-items:center;gap:6px;
+    padding:10px 16px;
   }
   .topbar .who{
     margin-right:auto;
@@ -113,9 +116,11 @@
     word-break:keep-all;
   }
   h1 .grad{
+    display:block;width:-webkit-max-content;width:max-content;max-width:100%;
     background:linear-gradient(96deg,#7bdcff 0%,#5aa7ff 46%,#c3a0ff 100%);
     -webkit-background-clip:text;background-clip:text;color:transparent;
   }
+  h1 .line{display:block}
   h1 .thin{display:block;font-size:.62em;font-weight:800;letter-spacing:-0.04em;color:#9fb0c3;margin-top:6px}
   .sub{margin:14px 0 0;color:var(--sub);font-size:14.6px;line-height:1.66;font-weight:500;word-break:keep-all}
   .sub b{color:#e6eef6;font-weight:750}
@@ -491,17 +496,19 @@
 <body>
 
 <nav class="topbar" aria-label="페이지 바로가기">
-  <a class="who" href="https://litt.ly/sapjil.mole"><i></i>삽질하는두더지</a>
-  <a class="tb-link" href="#install">설치</a>
-  <a class="tb-link" href="#use">쓰는 법</a>
-  <a class="tb-link" href="#rules">원칙</a>
+  <div class="tbinner">
+    <a class="who" href="https://litt.ly/sapjil.mole"><i></i>삽질하는두더지</a>
+    <a class="tb-link" href="#install">설치</a>
+    <a class="tb-link" href="#use">쓰는 법</a>
+    <a class="tb-link" href="#rules">원칙</a>
+  </div>
 </nav>
 
 <header class="hero">
   <div class="inner">
     <span class="badge"><span class="dot"></span>무료 · MIT 라이선스 · GitHub 스타 6.5만+</span>
     <h1>
-      애플식 UI 움직임 스킬
+      <span class="line">애플식 UI 움직임 스킬</span>
       <span class="grad">apple-design</span>
       <span class="thin">한국어 사용법</span>
     </h1>
