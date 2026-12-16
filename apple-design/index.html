@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070b">
+<title>apple-design 사용법 · 애플식 UI 움직임 스킬 · 삽질하는두더지</title>
+<meta name="description" content="전직 Vercel·Linear 디자이너 Emil Kowalski가 애플 WWDC 디자인 강연을 웹용으로 정리한 무료 스킬 apple-design. 설치 명령어와 Claude Code·Cursor·Codex 적용법, 핵심 원칙과 예시 프롬프트를 한 장에 담았습니다. MIT 라이선스, 애플 공식 도구 아님.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="apple-design 사용법 · 애플식 UI 움직임 스킬">
+<meta property="og:description" content="WWDC 디자인 강연을 웹용으로 옮긴 무료 에이전트 스킬. 설치 1줄 + Claude Code·Cursor·Codex 적용법 + 핵심 원칙.">
+<meta property="og:url" content="https://hongyeongchan50-collab.github.io/public-events/apple-design/">
+<meta property="og:site_name" content="삽질하는두더지">
+<meta property="og:image" content="https://hongyeongchan50-collab.github.io/public-events/apple-design/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="apple-design 사용법 · 애플식 UI 움직임 스킬">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hongyeongchan50-collab.github.io/public-events/apple-design/og-image.png">
+<style>
+  :root{
+    --bg:#05070b;
+    --glass:rgba(255,255,255,.055);
+    --glass-2:rgba(255,255,255,.085);
+    --line:rgba(255,255,255,.10);
+    --line-2:rgba(255,255,255,.17);
+    --ink:#f5f7fa;
+    --body:#c9d4e0;
+    --sub:#a0adbc;
+    --sub2:#7c8896;
+    --blue:#0a84ff;
+    --cyan:#64d2ff;
+    --green:#30d158;
+    --purple:#bf5af2;
+    --orange:#ff9f0a;
+    --radius:22px;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","Noto Sans Mono CJK KR",monospace;
+    --spring:cubic-bezier(.34,1.56,.64,1);
+    --out:cubic-bezier(.22,1,.36,1);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic","맑은 고딕","SF Pro Text",Roboto,sans-serif;
+    font-size:16px;
+    line-height:1.65;
+    letter-spacing:-0.012em;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit}
+  code{font-family:var(--mono)}
+
+  /* ── 상단 유리 바 ── */
+  .topbar{
+    position:sticky;top:0;z-index:40;
+    display:flex;align-items:center;gap:6px;
+    padding:10px 14px;
+    background:rgba(6,8,12,.80);
+    backdrop-filter:blur(26px) saturate(180%);
+    -webkit-backdrop-filter:blur(22px) saturate(180%);
+    border-bottom:1px solid rgba(255,255,255,.07);
+  }
+  .topbar .who{
+    margin-right:auto;
+    display:flex;align-items:center;gap:7px;
+    font-size:13px;font-weight:750;letter-spacing:-0.02em;color:#e3e9f0;
+    white-space:nowrap;
+  }
+  .topbar .who i{width:8px;height:8px;border-radius:50%;display:inline-block;background:linear-gradient(135deg,var(--cyan),var(--purple));box-shadow:0 0 10px rgba(100,210,255,.65)}
+  .tb-link{
+    padding:6px 11px;border-radius:999px;
+    font-size:12.2px;font-weight:700;color:#c7d2de;
+    border:1px solid rgba(255,255,255,.09);
+    background:rgba(255,255,255,.045);
+    transition:transform .45s var(--spring), background .2s;
+    white-space:nowrap;
+  }
+  .tb-link:active{transform:scale(.94);transition:transform .08s ease-out;background:rgba(255,255,255,.12)}
+
+  .inner{max-width:600px;margin:0 auto}
+
+  /* ── 히어로 ── */
+  .hero{
+    position:relative;
+    padding:42px 20px 32px;
+    overflow:hidden;
+    background:
+      radial-gradient(72% 52% at 12% 0%, rgba(10,132,255,.30) 0%, rgba(10,132,255,0) 62%),
+      radial-gradient(62% 50% at 96% 4%, rgba(191,90,242,.24) 0%, rgba(191,90,242,0) 64%),
+      radial-gradient(70% 46% at 50% 100%, rgba(100,210,255,.09) 0%, rgba(100,210,255,0) 70%),
+      linear-gradient(180deg,#0a1019 0%, #05070b 88%);
+    border-bottom:1px solid rgba(255,255,255,.06);
+  }
+  .badge{
+    display:inline-flex;align-items:center;gap:7px;
+    padding:6px 12px;border-radius:999px;
+    background:rgba(100,210,255,.09);
+    border:1px solid rgba(100,210,255,.26);
+    color:#c8efff;font-size:12.3px;font-weight:700;letter-spacing:-0.01em;
+  }
+  .badge .dot{width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px rgba(100,210,255,.8)}
+  h1{
+    margin:16px 0 0;
+    font-size:clamp(29px,8.2vw,42px);
+    line-height:1.17;
+    font-weight:800;
+    letter-spacing:-0.05em;
+    word-break:keep-all;
+  }
+  h1 .grad{
+    background:linear-gradient(96deg,#7bdcff 0%,#5aa7ff 46%,#c3a0ff 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  h1 .thin{display:block;font-size:.62em;font-weight:800;letter-spacing:-0.04em;color:#9fb0c3;margin-top:6px}
+  .sub{margin:14px 0 0;color:var(--sub);font-size:14.6px;line-height:1.66;font-weight:500;word-break:keep-all}
+  .sub b{color:#e6eef6;font-weight:750}
+
+  .official{
+    display:flex;gap:9px;
+    margin-top:15px;padding:11px 13px;border-radius:14px;
+    background:rgba(255,159,10,.08);
+    border:1px solid rgba(255,159,10,.25);
+    color:#ffd9a3;font-size:12.6px;line-height:1.55;font-weight:600;
+    word-break:keep-all;
+  }
+  .official b{color:#ffe9c7;font-weight:800}
+  .official .mark{
+    flex:0 0 auto;width:18px;height:18px;margin-top:1px;border-radius:50%;
+    background:rgba(255,159,10,.2);color:#ffca7a;
+    font-size:12px;font-weight:900;line-height:18px;text-align:center;
+  }
+
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+  .stat{
+    padding:11px 12px;border-radius:15px;
+    background:rgba(255,255,255,.05);
+    border:1px solid var(--line);
+    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  }
+  .stat b{display:block;font-size:19px;font-weight:800;letter-spacing:-0.035em;line-height:1.25}
+  .stat span{display:block;margin-top:2px;color:var(--sub2);font-size:11.3px;font-weight:650}
+
+  /* ── 명령어 박스 (히어로) ── */
+  .cmd-hero{
+    margin-top:18px;border-radius:18px;overflow:hidden;
+    background:rgba(10,15,22,.78);
+    border:1px solid var(--line-2);
+    box-shadow:0 18px 42px rgba(0,0,0,.46), inset 0 1px 0 rgba(255,255,255,.07);
+    backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);
+  }
+  .cmd-hero .bar{
+    display:flex;align-items:center;gap:9px;
+    padding:8px 8px 8px 13px;border-bottom:1px solid var(--line);
+    font-size:11px;color:var(--sub2);font-weight:700;letter-spacing:.01em;
+  }
+  .cmd-hero .bar-title{margin-right:auto}
+  .dots{display:flex;gap:5px}
+  .dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.16);display:block}
+  .dots i:nth-child(1){background:rgba(255,95,87,.7)}
+  .dots i:nth-child(2){background:rgba(255,189,46,.7)}
+  .dots i:nth-child(3){background:rgba(40,200,64,.7)}
+  .cmd-hero .body{padding:13px 15px 14px}
+  .cmd-hero code{
+    display:block;
+    font-size:12.8px;line-height:1.62;color:#e6f1ff;letter-spacing:0;
+    overflow-wrap:anywhere;
+  }
+  .cmd-hero code .dollar{color:var(--cyan);margin-right:6px;user-select:none;-webkit-user-select:none}
+
+  .copy-btn{
+    flex:0 0 auto;
+    padding:7px 13px;border-radius:999px;
+    border:1px solid rgba(100,210,255,.36);
+    background:rgba(10,132,255,.2);
+    color:#d3eaff;font-size:12.5px;font-weight:800;letter-spacing:-0.02em;
+    cursor:pointer;-webkit-tap-highlight-color:transparent;
+    transition:transform .5s var(--spring), background .2s, border-color .2s, color .2s;
+  }
+  .copy-btn:active{transform:scale(.93);transition:transform .07s ease-out}
+  .copy-btn.done{background:rgba(48,209,88,.2);border-color:rgba(48,209,88,.5);color:#b9f5c8}
+
+  .jump{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+  .jump a{
+    padding:7px 12px;border-radius:999px;
+    background:rgba(255,255,255,.055);border:1px solid var(--line);
+    font-size:12.4px;font-weight:700;color:#cbd5e1;
+    transition:transform .5s var(--spring), background .2s;
+  }
+  .jump a:active{transform:scale(.94);transition:transform .07s ease-out;background:rgba(255,255,255,.12)}
+
+  /* ── 본문 ── */
+  .wrap{max-width:600px;margin:0 auto;padding:2px 18px 56px}
+  section{margin-top:36px;scroll-margin-top:70px}
+  h2{
+    margin:0 0 12px;
+    font-size:20px;font-weight:800;letter-spacing:-0.04em;line-height:1.3;
+    display:flex;align-items:center;gap:9px;word-break:keep-all;
+  }
+  h2 .bar{flex:0 0 auto;display:inline-block;width:4px;height:19px;border-radius:2px;background:linear-gradient(180deg,var(--cyan),var(--blue))}
+  h2 .count{
+    padding:3px 8px;border-radius:999px;
+    background:rgba(100,210,255,.1);color:#b9e8ff;
+    font-size:11px;font-weight:800;letter-spacing:0;
+  }
+  .lead{margin:0 0 12px;color:var(--body);font-size:14.2px;line-height:1.68;word-break:keep-all}
+  .lead b{color:#fff;font-weight:750}
+  .k{
+    display:inline-block;padding:1px 6px;border-radius:6px;
+    background:#0d131b;border:1px solid var(--line);
+    font-family:var(--mono);font-size:12.2px;font-weight:650;letter-spacing:0;color:#dbe7f3;
+    vertical-align:baseline;
+  }
+
+  .card{
+    padding:17px;border-radius:var(--radius);
+    background:var(--glass);border:1px solid var(--line);
+    backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.07), 0 10px 30px rgba(0,0,0,.22);
+  }
+  .card + .card{margin-top:10px}
+  .card p{margin:0;color:var(--body);font-size:14px;line-height:1.7;word-break:keep-all}
+  .card p + p{margin-top:9px}
+  .card b{color:#fff;font-weight:750}
+
+  /* 한눈에 */
+  .glance{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}
+  .g{
+    padding:13px 13px 12px;border-radius:17px;
+    background:rgba(255,255,255,.045);border:1px solid var(--line);
+  }
+  .g b{display:flex;align-items:center;gap:7px;font-size:13.3px;font-weight:800;letter-spacing:-0.025em;color:#f2f6fa}
+  .g b i{width:7px;height:7px;border-radius:50%;display:inline-block;background:var(--c,var(--cyan));box-shadow:0 0 9px var(--c,var(--cyan))}
+  .g span{display:block;margin-top:4px;color:var(--sub);font-size:12.1px;line-height:1.55;word-break:keep-all}
+  .demo-quote{
+    margin-top:12px;padding:13px 15px;border-radius:16px;
+    background:linear-gradient(180deg,rgba(100,210,255,.08),rgba(100,210,255,.02));
+    border:1px solid rgba(100,210,255,.2);
+    color:#cfe6f5;font-size:13.2px;line-height:1.65;word-break:keep-all;
+  }
+  .demo-quote b{color:#fff;font-weight:750}
+
+  /* ── 직접 만져보기 ── */
+  .stage{
+    position:relative;height:188px;border-radius:20px;overflow:hidden;
+    background:
+      radial-gradient(80% 90% at 50% 0%, rgba(90,167,255,.12), rgba(90,167,255,0) 62%),
+      linear-gradient(180deg,#0c121b,#080c12);
+    border:1px solid var(--line-2);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.07), 0 14px 34px rgba(0,0,0,.34);
+    touch-action:none;user-select:none;-webkit-user-select:none;
+  }
+  .stage .corner{
+    position:absolute;width:18px;height:18px;
+    border-color:rgba(255,255,255,.16);border-style:solid;border-width:0;
+  }
+  .stage .corner.tl{left:12px;top:12px;border-left-width:1.5px;border-top-width:1.5px;border-top-left-radius:7px}
+  .stage .corner.tr{right:12px;top:12px;border-right-width:1.5px;border-top-width:1.5px;border-top-right-radius:7px}
+  .stage .corner.bl{left:12px;bottom:12px;border-left-width:1.5px;border-bottom-width:1.5px;border-bottom-left-radius:7px}
+  .stage .corner.br{right:12px;bottom:12px;border-right-width:1.5px;border-bottom-width:1.5px;border-bottom-right-radius:7px}
+  .chip{
+    position:absolute;left:0;top:0;
+    display:flex;align-items:center;gap:7px;
+    padding:9px 14px;border-radius:14px;
+    background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.07));
+    border:1px solid rgba(255,255,255,.26);
+    box-shadow:0 10px 26px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.28);
+    backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160%);
+    color:#fff;font-size:13px;font-weight:800;letter-spacing:-0.02em;
+    white-space:nowrap;cursor:grab;touch-action:none;
+    will-change:transform;
+  }
+  .chip .led{width:7px;height:7px;border-radius:50%;background:linear-gradient(135deg,var(--cyan),var(--purple));box-shadow:0 0 9px rgba(100,210,255,.8)}
+  .chip.grabbing{cursor:grabbing;box-shadow:0 16px 34px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.3)}
+  .demo-hint{margin:9px 2px 0;color:var(--sub2);font-size:12px;text-align:center}
+
+  /* ── 공통 코드 블록 ── */
+  .code{
+    position:relative;margin-top:9px;
+    border-radius:16px;overflow:hidden;
+    background:#0a0f16;border:1px solid var(--line);
+  }
+  .code .top{
+    display:flex;align-items:center;justify-content:space-between;gap:8px;
+    padding:7px 8px 7px 13px;border-bottom:1px solid var(--line);
+    font-size:11px;color:var(--sub2);font-weight:700;letter-spacing:.01em;
+  }
+  .code pre{
+    margin:0;padding:12px 13px 13px;overflow-x:auto;
+    font-family:var(--mono);font-size:12.4px;line-height:1.62;color:#e3edf7;letter-spacing:0;
+  }
+  .code pre code{white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere;font-family:inherit}
+  .code pre .c{color:#75879b}
+  .code pre .kw{color:#8fc7ff}
+  .code pre .st{color:#a7e8c4}
+  .mini{
+    flex:0 0 auto;padding:5px 11px;border-radius:999px;
+    border:1px solid var(--line);background:rgba(255,255,255,.06);
+    color:#dbe4ee;font-size:11.4px;font-weight:800;letter-spacing:-0.01em;
+    cursor:pointer;-webkit-tap-highlight-color:transparent;
+    transition:transform .5s var(--spring), background .2s, border-color .2s, color .2s;
+  }
+  .mini:active{transform:scale(.93);transition:transform .07s ease-out}
+  .mini.done{border-color:rgba(48,209,88,.5);background:rgba(48,209,88,.2);color:#b9f5c8}
+
+  /* ── 설치 안내 ── */
+  .agents{display:grid;gap:10px;margin-top:12px}
+  .agent{padding:14px 14px 13px}
+  .agent-head{display:flex;align-items:center;gap:9px}
+  .agent-head .ic{
+    flex:0 0 auto;width:28px;height:28px;border-radius:9px;
+    display:flex;align-items:center;justify-content:center;
+    background:rgba(255,255,255,.07);border:1px solid var(--line-2);
+    color:var(--c,var(--cyan));font-size:12.5px;font-weight:900;letter-spacing:0;
+  }
+  .agent-head h3{margin:0;font-size:15.3px;font-weight:800;letter-spacing:-0.03em}
+  .agent-head .path{margin-left:auto;font-family:var(--mono);font-size:10.8px;font-weight:600;color:var(--sub2);letter-spacing:0;white-space:nowrap}
+  .agent p{margin:8px 0 0;color:var(--sub);font-size:13px;line-height:1.58;word-break:keep-all}
+  .agent p b{color:#dce6f0;font-weight:700}
+  .subhead{margin:18px 0 0;font-size:14.5px;font-weight:800;letter-spacing:-0.03em;display:flex;align-items:center;gap:7px}
+  .subhead .pill{padding:2px 8px;border-radius:999px;background:rgba(191,90,242,.14);border:1px solid rgba(191,90,242,.3);color:#e2c8ff;font-size:10.5px;font-weight:800;letter-spacing:0}
+  .note-list{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:7px}
+  .note-list li{
+    position:relative;padding:10px 13px 10px 30px;
+    border-radius:13px;background:rgba(255,255,255,.04);border:1px solid var(--line);
+    color:var(--sub);font-size:12.8px;line-height:1.58;word-break:keep-all;
+  }
+  .note-list li::before{content:"";position:absolute;left:13px;top:17px;width:6px;height:6px;border-radius:50%;background:var(--cyan);opacity:.8}
+  .note-list b{color:#dce6f0;font-weight:750}
+
+  /* ── 쓰는 법 ── */
+  .invoke{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .invoke-item{
+    display:flex;align-items:center;gap:8px;
+    padding:8px 8px 8px 13px;border-radius:999px;
+    background:rgba(10,132,255,.14);border:1px solid rgba(100,210,255,.3);
+  }
+  .invoke-item code{font-size:13px;font-weight:750;color:#d6ecff;letter-spacing:0}
+  .invoke-item small{color:var(--sub2);font-size:11px;font-weight:650}
+  .prompts{display:grid;gap:9px;margin-top:12px}
+  .prompt{
+    display:flex;align-items:flex-start;gap:10px;
+    padding:12px 12px 12px 14px;border-radius:16px;
+    background:var(--glass);border:1px solid var(--line);
+    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  }
+  .prompt .pbody{flex:1 1 auto;min-width:0}
+  .prompt code{display:block;font-family:var(--mono);font-size:12.4px;line-height:1.56;color:#e6f1ff;letter-spacing:0;word-break:break-word;overflow-wrap:anywhere}
+  .prompt .ko{display:block;margin-top:5px;color:var(--sub);font-size:12.4px;line-height:1.5;word-break:keep-all}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .chip-tag{
+    padding:6px 10px;border-radius:999px;
+    background:rgba(255,255,255,.045);border:1px solid var(--line);
+    color:#c3d0dd;font-size:12.1px;font-weight:650;letter-spacing:-0.01em;
+  }
+
+  /* ── 원칙 카드 ── */
+  .rules{display:grid;gap:10px;margin-top:12px}
+  .rule{
+    display:flex;gap:12px;padding:15px 15px 14px;border-radius:20px;
+    background:var(--glass);border:1px solid var(--line);
+    backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.06);
+  }
+  .rule.top{border-color:rgba(100,210,255,.3);background:linear-gradient(180deg,rgba(100,210,255,.07),rgba(100,210,255,.01)),var(--glass)}
+  .rule .rn{
+    flex:0 0 auto;width:30px;height:30px;border-radius:10px;
+    display:flex;align-items:center;justify-content:center;
+    background:#0c121a;border:1px solid var(--line-2);
+    color:#9fd8ff;font-size:11.5px;font-weight:800;letter-spacing:0;
+    font-variant-numeric:tabular-nums;
+  }
+  .rule.top .rn{background:linear-gradient(180deg,#7bdcff,#5aa7ff);border-color:transparent;color:#06131f}
+  .rule .rb{flex:1 1 auto;min-width:0}
+  .rule h3{margin:0;font-size:15px;font-weight:800;letter-spacing:-0.03em;line-height:1.42;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+  .rule h3 small{font-size:11px;font-weight:800;color:#06131f;background:var(--cyan);padding:2px 7px;border-radius:999px;letter-spacing:0}
+  .rule p{margin:5px 0 0;color:var(--body);font-size:13.4px;line-height:1.66;word-break:keep-all}
+  .rule p b{color:#fff;font-weight:750}
+  .rule .code{margin-top:10px}
+  .rule .code pre{font-size:11.8px}
+  .rule .code .top{padding:6px 8px 6px 12px}
+
+  /* 스프링 표 */
+  .tbl-wrap{margin-top:10px;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--glass)}
+  table{width:100%;border-collapse:collapse;font-size:13.2px}
+  th,td{padding:11px 13px;text-align:left;border-bottom:1px solid var(--line)}
+  tr:last-child td{border-bottom:0}
+  th{font-size:11.2px;color:var(--sub2);font-weight:750;letter-spacing:.01em;background:rgba(255,255,255,.045)}
+  td:first-child{color:#e8eef5;font-weight:650}
+  td.num{font-family:var(--mono);font-variant-numeric:tabular-nums;color:#cfe8ff;letter-spacing:0;white-space:nowrap}
+
+  /* 같이 쓰는 스킬 */
+  .skills{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}
+  .skill{padding:12px 13px;border-radius:16px;background:rgba(255,255,255,.045);border:1px solid var(--line)}
+  .skill code{display:block;font-family:var(--mono);font-size:12.2px;font-weight:750;color:#e8f1fa;letter-spacing:0;word-break:break-word}
+  .skill span{display:block;margin-top:3px;font-size:12px;color:var(--sub);line-height:1.5;word-break:keep-all}
+
+  /* 주의 */
+  .warns{display:grid;gap:9px;margin-top:12px}
+  .warns li{
+    list-style:none;position:relative;
+    padding:13px 15px 13px 40px;border-radius:15px;
+    background:var(--glass);border:1px solid var(--line);
+    color:var(--body);font-size:13.4px;line-height:1.62;word-break:keep-all;
+  }
+  .warns li::before{
+    content:"!";position:absolute;left:14px;top:14px;
+    width:18px;height:18px;border-radius:50%;
+    background:rgba(255,159,10,.16);color:#ffc56b;
+    font-size:11.5px;font-weight:900;line-height:18px;text-align:center;
+  }
+  .warns b{color:#fff;font-weight:750}
+
+  /* 링크 */
+  .links{display:grid;gap:9px;margin-top:12px}
+  .big-link{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    padding:15px 16px;border-radius:17px;
+    background:rgba(255,255,255,.065);border:1px solid var(--line-2);
+    transition:transform .5s var(--spring), background .2s;
+  }
+  .big-link:active{transform:scale(.975);transition:transform .08s ease-out;background:rgba(255,255,255,.1)}
+  .big-link .lbl{font-size:14.6px;font-weight:800;letter-spacing:-0.03em;color:#f2f6fa}
+  .big-link small{display:block;margin-top:2px;font-size:11.4px;font-weight:600;color:var(--sub2);letter-spacing:0}
+  .big-link .arr{font-size:16px;font-weight:800;color:#9fd8ff;flex:0 0 auto}
+  .big-link.primary{background:linear-gradient(180deg,#f6f8fb,#d9e2ec);border-color:transparent}
+  .big-link.primary .lbl{color:#0a0e14}
+  .big-link.primary small{color:#5b6773}
+  .big-link.primary .arr{color:#0a0e14}
+
+  /* 푸터 */
+  .foot{
+    margin-top:38px;padding-top:18px;border-top:1px solid var(--line);
+    color:var(--sub2);font-size:12.4px;line-height:1.72;word-break:keep-all;
+  }
+  .foot .back{
+    display:inline-flex;align-items:center;gap:7px;
+    margin-bottom:14px;padding:11px 16px;border-radius:999px;
+    background:rgba(255,255,255,.06);border:1px solid var(--line-2);
+    color:#e3ebf3;font-size:13.2px;font-weight:750;letter-spacing:-0.02em;
+    transition:transform .5s var(--spring);
+  }
+  .foot .back:active{transform:scale(.95);transition:transform .08s ease-out}
+  .foot .brand{margin-top:12px;font-weight:800;color:#c3ceda;font-size:13px}
+  .foot a.u{color:#a9b7c5;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+
+  /* 토스트 */
+  .toast{
+    position:fixed;left:50%;bottom:22px;z-index:60;
+    transform:translate(-50%,14px);
+    padding:11px 18px;border-radius:999px;
+    background:rgba(245,247,250,.96);color:#0a0e14;
+    font-size:13px;font-weight:750;letter-spacing:-0.02em;
+    opacity:0;pointer-events:none;
+    transition:opacity .2s ease, transform .45s var(--spring);
+    box-shadow:0 12px 28px rgba(0,0,0,.45);
+    white-space:nowrap;
+  }
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+
+  /* 스크롤 등장 */
+  .rv{opacity:0;transform:translateY(16px);transition:opacity .55s var(--out), transform .6s var(--out)}
+  .rv.in{opacity:1;transform:none}
+
+  @media (max-width:430px){
+    .glance{grid-template-columns:1fr}
+    .skills{grid-template-columns:1fr}
+    .agent-head .path{display:none}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important}
+    .rv{opacity:1 !important;transform:none !important}
+  }
+  @media (prefers-reduced-transparency: reduce){
+    .topbar{background:#0a0e14}
+    .card,.rule,.prompt,.stage,.chip,.stat,.cmd-hero{backdrop-filter:none !important;-webkit-backdrop-filter:none !important}
+    .card,.rule,.prompt{background:#111822}
+    .topbar{backdrop-filter:none !important;-webkit-backdrop-filter:none !important}
+  }
+  @media (prefers-contrast: more){
+    :root{--line:rgba(255,255,255,.32);--line-2:rgba(255,255,255,.5);--sub:#c3cedb;--body:#e4ebf2}
+    .card,.rule,.prompt,.warns li{background:#0e141c}
+  }
+</style>
+</head>
+<body>
+
+<nav class="topbar" aria-label="페이지 바로가기">
+  <a class="who" href="https://litt.ly/sapjil.mole"><i></i>삽질하는두더지</a>
+  <a class="tb-link" href="#install">설치</a>
+  <a class="tb-link" href="#use">쓰는 법</a>
+  <a class="tb-link" href="#rules">원칙</a>
+</nav>
+
+<header class="hero">
+  <div class="inner">
+    <span class="badge"><span class="dot"></span>무료 · MIT 라이선스 · GitHub 스타 6.5만+</span>
+    <h1>
+      애플식 UI 움직임 스킬
+      <span class="grad">apple-design</span>
+      <span class="thin">한국어 사용법</span>
+    </h1>
+    <p class="sub">전직 Vercel·Linear 디자이너 <b>Emil Kowalski</b>가 애플 WWDC 디자인 강연을 웹용으로 풀어낸 무료 에이전트 스킬. 버튼 반응부터 스프링 애니메이션까지, AI가 ‘애플 같은 결’로 UI를 짜도록 도와줍니다.</p>
+
+    <div class="official" role="note">
+      <span class="mark">!</span>
+      <span><b>애플 공식 도구가 아닙니다.</b> 애플이 WWDC 디자인 강연에서 설명한 원칙을 개인이 웹(CSS·Pointer Events·스프링)용으로 정리한 오픈소스 스킬(MIT)입니다.</span>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>6.5만+</b><span>GitHub 스타</span></div>
+      <div class="stat"><b>MIT</b><span>무료 라이선스</span></div>
+      <div class="stat"><b>22개</b><span>같은 저장소 스킬</span></div>
+    </div>
+
+    <div class="cmd-hero">
+      <div class="bar">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="bar-title">터미널에 붙여넣기</span>
+        <button class="copy-btn" type="button" data-copy="npx skills@latest add emilkowalski/skills --skill apple-design">복사</button>
+      </div>
+      <div class="body">
+        <code><span class="dollar">$</span>npx skills@latest add emilkowalski/skills --skill apple-design</code>
+      </div>
+    </div>
+
+    <div class="jump">
+      <a href="#what">뭐 하는 스킬</a>
+      <a href="#demo">직접 만져보기</a>
+      <a href="#install">설치 방법</a>
+      <a href="#use">쓰는 법</a>
+      <a href="#rules">핵심 원칙</a>
+      <a href="#before">받기 전에</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ── 이게 뭔가요 ── -->
+  <section id="what">
+    <h2><span class="bar"></span>이게 뭔가요?</h2>
+    <div class="card" data-rv>
+      <p>AI 코딩 에이전트(Claude Code, Cursor, Codex 등)가 UI를 만들 때 읽는 <b>지침서(SKILL.md)</b> 한 장입니다. 버튼을 누르는 순간의 반응, 손가락을 따라오는 드래그, 튕기면 모멘텀을 예측해 안착하는 스프링, 반투명 유리 재질, 타이포그래피까지 — 애플이 WWDC 강연에서 설명한 원칙을 <b>웹의 언어</b>로 옮겨 적었습니다.</p>
+      <p>바탕이 된 강연은 <b>Designing Fluid Interfaces</b>(WWDC 2018), <b>The Details of UI Typography</b>(WWDC 2020), <b>Principles of Great Design</b>(WWDC 2026) 등입니다.</p>
+      <div class="glance">
+        <div class="g"><b><i style="--c:#64d2ff"></i>반응·제스처</b><span>pointer-down 즉시 반응, 손가락 1:1 추적, 속도 이어받기</span></div>
+        <div class="g"><b><i style="--c:#bf9af2"></i>스프링·모멘텀</b><span>튕긴 방향을 예측해 안착, 언제 잡아도 끊기지 않는 전환</span></div>
+        <div class="g"><b><i style="--c:#30d158"></i>재질·깊이</b><span>backdrop-filter 반투명 레이어, 스크롤 가장자리 페이드</span></div>
+        <div class="g"><b><i style="--c:#ff9f0a"></i>타이포·원칙</b><span>크기별 자간·행간, 디자인 원칙 8가지, 접근성 설정 대응</span></div>
+      </div>
+    </div>
+
+    <div class="demo-quote" data-rv>
+      <b>공식 데모가 보여 주는 것</b> — 창을 오른쪽 위로 톡 튕겼을 때, 스킬이 없으면 놓은 자리에서 가장 가까운 모서리로 돌아갑니다. 스킬이 있으면 손을 떼는 순간의 속도를 앞으로 예측해 <b>던진 방향의 모서리</b>로 날아가 착 감깁니다. 물건을 던지면 그 방향으로 계속 가는 게 자연스러운 것처럼요.
+    </div>
+  </section>
+
+  <!-- ── 직접 만져보기 ── -->
+  <section id="demo">
+    <h2><span class="bar"></span>직접 만져보기 <span class="count">spring</span></h2>
+    <p class="lead" data-rv>아래 카드를 누르거나 잡고 아무 모서리 쪽으로 <b>튕겨 보세요</b>. 누르는 순간 눌리고, 손을 떼는 속도를 그대로 이어받아 스프링처럼 안착합니다.</p>
+    <div class="stage" id="stage" data-rv aria-label="스프링 드래그 체험 영역">
+      <span class="corner tl" aria-hidden="true"></span>
+      <span class="corner tr" aria-hidden="true"></span>
+      <span class="corner bl" aria-hidden="true"></span>
+      <span class="corner br" aria-hidden="true"></span>
+      <div class="chip" id="chip" role="button" tabindex="0" aria-label="apple-design 카드. 잡고 튕겨 보세요"><span class="led" aria-hidden="true"></span>apple-design</div>
+    </div>
+    <p class="demo-hint" id="demoHint">카드를 잡고 모서리 쪽으로 튕기면 속도를 예측해 날아갑니다</p>
+  </section>
+
+  <!-- ── 설치 ── -->
+  <section id="install">
+    <h2><span class="bar"></span>설치하기 <span class="count">1줄</span></h2>
+    <p class="lead" data-rv>터미널에서 아래 명령을 실행하면 <b>apple-design 스킬 하나만</b> 받습니다. 설치할 에이전트를 묻는 화면이 뜨고, 설치된 에이전트를 자동으로 찾습니다.</p>
+
+    <div class="code" data-rv>
+      <div class="top"><span>terminal · apple-design만 설치</span><button class="mini" type="button" data-copy="npx skills@latest add emilkowalski/skills --skill apple-design">복사</button></div>
+      <pre><code>npx skills@latest add emilkowalski/skills --skill apple-design</code></pre>
+    </div>
+
+    <h3 class="subhead">에이전트별로 바로 넣기</h3>
+    <div class="agents">
+
+      <div class="agent card" data-rv>
+        <div class="agent-head">
+          <span class="ic" style="--c:#e39a7b">C</span>
+          <h3>Claude Code</h3>
+          <span class="path">.claude/skills/</span>
+        </div>
+        <p>명령 끝에 <b>-a claude-code</b>를 붙이면 에이전트 선택 없이 Claude Code에만 설치됩니다.</p>
+        <div class="code">
+          <div class="top"><span>terminal</span><button class="mini" type="button" data-copy="npx skills@latest add emilkowalski/skills --skill apple-design -a claude-code">복사</button></div>
+          <pre><code>npx skills@latest add emilkowalski/skills --skill apple-design -a claude-code</code></pre>
+        </div>
+      </div>
+
+      <div class="agent card" data-rv>
+        <div class="agent-head">
+          <span class="ic" style="--c:#8fd3ff">◆</span>
+          <h3>Cursor</h3>
+          <span class="path">.agents/skills/</span>
+        </div>
+        <p><b>-a cursor</b>를 붙입니다. 프로젝트 안 <span class="k">.agents/skills/</span>에 들어갑니다.</p>
+        <div class="code">
+          <div class="top"><span>terminal</span><button class="mini" type="button" data-copy="npx skills@latest add emilkowalski/skills --skill apple-design -a cursor">복사</button></div>
+          <pre><code>npx skills@latest add emilkowalski/skills --skill apple-design -a cursor</code></pre>
+        </div>
+      </div>
+
+      <div class="agent card" data-rv>
+        <div class="agent-head">
+          <span class="ic" style="--c:#6fe3b4">◇</span>
+          <h3>Codex</h3>
+          <span class="path">.agents/skills/</span>
+        </div>
+        <p><b>-a codex</b>를 붙입니다. 프로젝트 안 <span class="k">.agents/skills/</span>에 들어갑니다.</p>
+        <div class="code">
+          <div class="top"><span>terminal</span><button class="mini" type="button" data-copy="npx skills@latest add emilkowalski/skills --skill apple-design -a codex">복사</button></div>
+          <pre><code>npx skills@latest add emilkowalski/skills --skill apple-design -a codex</code></pre>
+        </div>
+      </div>
+
+    </div>
+
+    <h3 class="subhead">Claude Code는 플러그인으로도 <span class="pill">plugin</span></h3>
+    <div class="code" data-rv>
+      <div class="top"><span>Claude Code 안에서 입력</span><button class="mini" type="button" data-copy="/plugin marketplace add emilkowalski/skills&#10;/plugin install emil@emilkowalski">복사</button></div>
+      <pre><code>/plugin marketplace add emilkowalski/skills
+/plugin install emil@emilkowalski</code></pre>
+    </div>
+    <p class="lead" style="margin-top:9px;font-size:13.2px">플러그인으로 깔면 스킬 이름 앞에 <span class="k">emil:</span>이 붙습니다. <span class="k">/emil:apple-design</span>처럼 부르면 됩니다.</p>
+
+    <ul class="note-list">
+      <li><b>모든 프로젝트에서 쓰려면 맨 뒤에 <span class="k">-g</span></b> — 기본은 지금 프로젝트에만 설치됩니다. <span class="k">-g</span>를 붙이면 내 계정 폴더(예: Claude Code는 <span class="k">~/.claude/skills/</span>, Cursor는 <span class="k">~/.cursor/skills/</span>, Codex는 <span class="k">~/.agents/skills/</span>)에 들어갑니다.</li>
+      <li><b>여러 에이전트에 한 번에</b> — <span class="k">-a claude-code -a codex</span>처럼 <span class="k">-a</span>를 이어 붙이면 됩니다.</li>
+      <li><b>저장소 스킬 전부 받기</b> — <span class="k">--skill apple-design</span>을 빼면 <span class="k">npx skills@latest add emilkowalski/skills</span>로 저장소의 스킬을 전부 설치합니다.</li>
+      <li><b>Node.js 22.20 이상 필요</b> — <span class="k">npx skills</span> 도구의 요구 버전입니다.</li>
+    </ul>
+  </section>
+
+  <!-- ── 쓰는 법 ── -->
+  <section id="use">
+    <h2><span class="bar"></span>쓰는 법과 예시 프롬프트</h2>
+    <p class="lead" data-rv>설치한 뒤 에이전트에게 <span class="k">/apple-design</span>이라고 부르면 됩니다. <b>특별한 문구는 필요 없습니다.</b> 공식 페이지 말대로 “동료에게 말하듯 문제를 설명”하면 됩니다.</p>
+
+    <div class="invoke" data-rv>
+      <span class="invoke-item"><code>/apple-design</code><button class="mini" type="button" data-copy="/apple-design">복사</button></span>
+      <span class="invoke-item"><code>/emil:apple-design</code><small>플러그인 설치 시</small><button class="mini" type="button" data-copy="/emil:apple-design">복사</button></span>
+    </div>
+
+    <h3 class="subhead">공식 예시 프롬프트</h3>
+    <div class="prompts">
+      <div class="prompt" data-rv>
+        <div class="pbody">
+          <code>/apple-design make this picture-in-picture video snap to the corners like on iOS</code>
+          <span class="ko">“이 PIP 영상이 iOS처럼 모서리에 착 붙게 해줘”</span>
+        </div>
+        <button class="mini" type="button" data-copy="/apple-design make this picture-in-picture video snap to the corners like on iOS">복사</button>
+      </div>
+      <div class="prompt" data-rv>
+        <div class="pbody">
+          <code>/apple-design the sheet feels dead when I let go of it</code>
+          <span class="ko">“시트를 놓으면 죽은 느낌이야”</span>
+        </div>
+        <button class="mini" type="button" data-copy="/apple-design the sheet feels dead when I let go of it">복사</button>
+      </div>
+      <div class="prompt" data-rv>
+        <div class="pbody">
+          <code>/apple-design what spring should I use for this drawer</code>
+          <span class="ko">“이 드로어엔 무슨 스프링을 써야 해?”</span>
+        </div>
+        <button class="mini" type="button" data-copy="/apple-design what spring should I use for this drawer">복사</button>
+      </div>
+    </div>
+
+    <h3 class="subhead">이런 식으로도 물어보세요</h3>
+    <div class="chips" data-rv>
+      <span class="chip-tag">버튼 누르는 순간 바로 반응하게</span>
+      <span class="chip-tag">드래그하다 놔도 끊기지 않게</span>
+      <span class="chip-tag">모달 배경 유리를 backdrop-filter로</span>
+      <span class="chip-tag">큰 제목 자간·행간을 크기별로</span>
+      <span class="chip-tag">reduced-motion에서도 피드백 남게</span>
+    </div>
+  </section>
+
+  <!-- ── 핵심 원칙 ── -->
+  <section id="rules">
+    <h2><span class="bar"></span>스킬이 챙기는 것 <span class="count">8</span></h2>
+    <p class="lead" data-rv>SKILL.md에 담긴 내용을 한국어로 줄였습니다. 전체 원문 코드는 <a class="u" href="https://github.com/emilkowalski/skills/blob/main/skills/apple-design/SKILL.md" target="_blank" rel="noopener noreferrer" style="color:#9fd8ff;font-weight:700;text-decoration:underline;text-underline-offset:2px">GitHub의 SKILL.md</a>에서 볼 수 있습니다.</p>
+
+    <div class="rules">
+
+      <article class="rule" data-rv>
+        <div class="rn">01</div>
+        <div class="rb">
+          <h3>반응 — 손가락이 닿는 순간</h3>
+          <p>클릭(손을 뗄 때)이 아니라 <b>pointer-down 즉시</b> 피드백을 줍니다. 반응이 늦어지면 “직접 만지는 느낌”이 절벽처럼 떨어집니다. 약 300ms 탭 지연, 불필요한 디바운스·타이머·전환 대기도 감지합니다.</p>
+          <div class="code">
+            <div class="top"><span>css</span><button class="mini" type="button" data-copy=".button:active {&#10;  transform: scale(0.97);&#10;  transition: transform 100ms ease-out;&#10;}">복사</button></div>
+            <pre><code>.button:active {
+  transform: scale(0.97);
+  transition: transform 100ms ease-out;
+}</code></pre>
+          </div>
+        </div>
+      </article>
+
+      <article class="rule" data-rv>
+        <div class="rn">02</div>
+        <div class="rb">
+          <h3>1:1 직접 조작 — 손가락과 내용은 같이 움직인다</h3>
+          <p>드래그하는 동안 내용이 손가락에 붙어 따라오고, <b>어디를 잡았는지(오프셋)</b>를 지킵니다. Pointer Events와 <span class="k">setPointerCapture</span>로 요소 밖으로 나가도 추적을 이어가고, 속도 계산용으로 최근 몇 번의 pointermove 기록을 남깁니다.</p>
+        </div>
+      </article>
+
+      <article class="rule top" data-rv>
+        <div class="rn">03</div>
+        <div class="rb">
+          <h3>중단 가능한 전환 <small>가장 중요한 원칙</small></h3>
+          <p>움직이는 중에 잡고 되돌려도 기다리지 않고 <b>화면에 보이는 현재 값에서</b> 다시 시작합니다. 목표값에서 시작하면 화면이 툭 튑니다. 제스처가 끼는 UI에는 CSS 트랜지션·<span class="k">@keyframes</span> 대신 스프링을 씁니다.</p>
+        </div>
+      </article>
+
+      <article class="rule" data-rv>
+        <div class="rn">04</div>
+        <div class="rb">
+          <h3>애니메이션보다 스프링 — damping과 response</h3>
+          <p>Apple은 질량·강성·감쇠 대신 <b>damping ratio</b>(1.0이면 튐 없음, 0.8이면 살짝 튐)와 <b>response</b>(목표에 도달하는 빠르기, 초) 두 가지로 생각합니다. 기본은 <b>damping 1.0</b>, 튕기거나 던진 제스처에만 <b>0.8</b>을 씁니다. 스프링은 고정 길이가 없어 언제든 입력을 받을 수 있습니다.</p>
+        </div>
+      </article>
+
+      <article class="rule" data-rv>
+        <div class="rn">05</div>
+        <div class="rb">
+          <h3>속도 이어받기 &amp; 모멘텀 예측</h3>
+          <p>손을 뗀 순간의 속도를 스프링의 <b>초기 속도</b>로 넘겨 드래그와 애니메이션 사이에 이음새를 없앱니다. 튕겼을 때는 감속 예측 함수로 <b>도착할 지점</b>을 구한 뒤, 그 지점에 가장 가까운 스냅 위치로 안착시킵니다.</p>
+          <div class="code">
+            <div class="top"><span>js · Apple 모멘텀 예측</span><button class="mini" type="button" data-copy="function project(v, d = 0.998) {&#10;  return (v / 1000) * d / (1 - d);&#10;}&#10;const endpoint = current + project(releaseVelocity);&#10;const target = nearestSnapPoint(endpoint);">복사</button></div>
+            <pre><code>function project(v, d = 0.998) {
+  return (v / 1000) * d / (1 - d);
+}
+const endpoint = current + project(releaseVelocity);
+const target = nearestSnapPoint(endpoint);</code></pre>
+          </div>
+          <p style="margin-top:7px;font-size:12.4px;color:var(--sub2)">decelerationRate는 보통 0.998, 더 빠릿하게는 0.99. 공식 예시 기준입니다.</p>
+        </div>
+      </article>
+
+      <article class="rule" data-rv>
+        <div class="rn">06</div>
+        <div class="rb">
+          <h3>공간 일관성 &amp; 러버밴딩</h3>
+          <p>들어온 방향으로 나가야 합니다(오른쪽에서 들어온 패널은 오른쪽으로). 메뉴·팝오버·시트는 <b>트리거가 된 요소에서</b> 시작합니다(<span class="k">transform-origin</span>). 경계를 넘으면 딱 멈추지 않고 넘친 만큼 <b>저항이 커지는</b> 러버밴딩을 씁니다.</p>
+        </div>
+      </article>
+
+      <article class="rule" data-rv>
+        <div class="rn">07</div>
+        <div class="rb">
+          <h3>재질·깊이·타이포그래피</h3>
+          <p>툴바·시트는 <span class="k">backdrop-filter: blur()</span>와 반투명 배경으로 만들고 콘텐츠는 그 밑으로 흐르게 합니다. 모달은 어둡게 누르고 뒤로 밀며, 병렬 패널은 흐림 없이 오프셋만 줍니다. 글자는 <b>큰 글씨일수록 자간을 좁게</b>(예: -0.02em) 행간도 타이트하게, 본문은 자간 0 근처에 여유 있게.</p>
+        </div>
+      </article>
+
+      <article class="rule" data-rv>
+        <div class="rn">08</div>
+        <div class="rb">
+          <h3>접근성 &amp; 디자인 원칙 8가지</h3>
+          <p>reduced-motion이면 슬라이드·스프링 대신 짧은 <b>크로스페이드</b>로, reduced-transparency면 반투명을 불투명하게, prefers-contrast면 테두리를 또렷하게 바꿉니다. 바탕에 깔린 원칙은 Purpose · Agency · Responsibility · Familiarity · Flexibility · Simplicity · Craft · Delight.</p>
+        </div>
+      </article>
+
+    </div>
+
+    <h3 class="subhead">Apple이 쓰는 스프링 값</h3>
+    <div class="tbl-wrap" data-rv>
+      <table>
+        <thead>
+          <tr><th>움직임</th><th>damping</th><th>response</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>이동·위치 변경 (PiP 등)</td><td class="num">1.0</td><td class="num">0.4</td></tr>
+          <tr><td>회전</td><td class="num">0.8</td><td class="num">0.4</td></tr>
+          <tr><td>드로어·시트</td><td class="num">0.8</td><td class="num">0.3</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="subhead">웹에서는 이렇게 (Motion)</h3>
+    <div class="code" data-rv>
+      <div class="top"><span>js · motion / framer-motion</span><button class="mini" type="button" data-copy="import { animate } from 'motion';&#10;&#10;// 기본: 튐 없이 차분하게 (damping 1.0 · response 0.4)&#10;animate(el, { y: 0 }, { type: 'spring', bounce: 0, duration: 0.4 });&#10;&#10;// 튕긴 제스처 뒤: 살짝 바운스 (damping 0.8)&#10;animate(el, { y: target }, { type: 'spring', bounce: 0.2, duration: 0.4 });">복사</button></div>
+      <pre><code>import { animate } from 'motion';
+
+// 기본: 튐 없이 차분하게 (damping 1.0 · response 0.4)
+animate(el, { y: 0 }, { type: 'spring', bounce: 0, duration: 0.4 });
+
+// 튕긴 제스처 뒤: 살짝 바운스 (damping 0.8)
+animate(el, { y: target }, { type: 'spring', bounce: 0.2, duration: 0.4 });</code></pre>
+    </div>
+    <p class="lead" style="margin-top:9px;font-size:12.8px">Motion(Framer Motion)에서는 <span class="k">bounce</span> + <span class="k">duration</span>이 Apple의 damping + response에 대응합니다. 기본은 <span class="k">bounce: 0</span>, 바운스는 손가락이 튕긴 제스처에만.</p>
+  </section>
+
+  <!-- ── 같은 저장소의 다른 스킬 ── -->
+  <section id="more">
+    <h2><span class="bar"></span>같이 쓰면 좋은 스킬 <span class="count">같은 저장소</span></h2>
+    <p class="lead" data-rv>저장소에는 apple-design을 포함해 <b>22개 스킬</b>이 들어 있습니다. 같은 명령에서 <span class="k">--skill</span> 이름만 바꾸면 됩니다.</p>
+    <div class="skills">
+      <div class="skill" data-rv><code>emil-design-eng</code><span>메인 스킬. 애니메이션 중심 + 디자인 조언</span></div>
+      <div class="skill" data-rv><code>animate</code><span>커브·시간·속성까지 골라 애니메이션을 처음부터</span></div>
+      <div class="skill" data-rv><code>review-animations</code><span>규칙에 따라 엄격하게 애니메이션 리뷰</span></div>
+      <div class="skill" data-rv><code>gestures</code><span>1:1 드래그·스와이프·시트, 손가락 속도 이어받기</span></div>
+      <div class="skill" data-rv><code>animation-performance</code><span>프레임 드랍·끊기는 애니메이션 고치기</span></div>
+      <div class="skill" data-rv><code>mobile-native</code><span>모바일 웹을 네이티브 앱처럼 (sticky hover, 100vh 버그, 입력 확대 등)</span></div>
+    </div>
+  </section>
+
+  <!-- ── 받기 전에 ── -->
+  <section id="before">
+    <h2><span class="bar"></span>받기 전에</h2>
+    <ul class="warns">
+      <li data-rv><b>애플 공식 도구가 아닙니다.</b> Emil Kowalski가 개인적으로 공개한 MIT 라이선스 오픈소스 스킬입니다. WWDC 강연 내용을 웹용으로 정리한 것이고, 애플의 보증이나 후원과는 관계없습니다.</li>
+      <li data-rv><b>수치는 2026년 12월 17일 확인 기준입니다.</b> GitHub 스타 6.5만+(65,935), 저장소 스킬 22개. 스킬 이름과 설치 명령은 원문 저장소가 바뀌면 달라질 수 있습니다.</li>
+      <li data-rv><b>설치는 내 컴퓨터에서 npx 명령으로 실행됩니다.</b> Node.js 22.20 이상이 필요하고, MIT 라이선스라 상업 프로젝트에도 쓸 수 있습니다. 회사·중요 프로젝트라면 README와 SKILL.md를 한 번 훑고 넣으세요.</li>
+      <li data-rv><b>스킬은 에이전트가 읽는 지침 문서입니다.</b> 코드를 자동으로 적용하는 플러그인이 아니라, 에이전트가 그 원칙대로 UI 코드를 짜도록 돕는 것입니다.</li>
+    </ul>
+  </section>
+
+  <!-- ── 링크 ── -->
+  <section id="links">
+    <h2><span class="bar"></span>원문과 공식 페이지</h2>
+    <div class="links">
+      <a class="big-link primary" href="https://github.com/emilkowalski/skills" target="_blank" rel="noopener noreferrer" data-rv>
+        <span><span class="lbl">GitHub 원문 보기</span><small>github.com/emilkowalski/skills</small></span>
+        <span class="arr" aria-hidden="true">→</span>
+      </a>
+      <a class="big-link" href="https://aiforui.dev/skills/apple-design" target="_blank" rel="noopener noreferrer" data-rv>
+        <span><span class="lbl">공식 스킬 페이지·데모</span><small>aiforui.dev/skills/apple-design</small></span>
+        <span class="arr" aria-hidden="true">→</span>
+      </a>
+      <a class="big-link" href="https://aiforui.dev/skills" target="_blank" rel="noopener noreferrer" data-rv>
+        <span><span class="lbl">스킬 전체 목록</span><small>aiforui.dev/skills</small></span>
+        <span class="arr" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <a class="back" href="https://litt.ly/sapjil.mole">🔗 두더지 리틀리 전체 보기</a>
+    <div>원문: <a class="u" href="https://github.com/emilkowalski/skills" target="_blank" rel="noopener noreferrer">emilkowalski/skills</a> (MIT) · <a class="u" href="https://aiforui.dev/skills/apple-design" target="_blank" rel="noopener noreferrer">aiforui.dev/skills/apple-design</a></div>
+    <div>SKILL.md·README·공식 페이지를 2026년 12월 17일 직접 확인해 정리했습니다. 업데이트에 따라 내용이 달라질 수 있습니다.</div>
+    <div class="brand">삽질하는두더지 · @sapjil.mole</div>
+  </footer>
+
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ── 토스트 ── */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('on'); }, 1600);
+  }
+
+  /* ── 클립보드 ── */
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    ta.setSelectionRange(0, ta.value.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch(e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyText(text){
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text).then(function(){ return true; }, function(){ return fallbackCopy(text); });
+    }
+    return Promise.resolve(fallbackCopy(text));
+  }
+
+  var copyBtns = document.querySelectorAll('[data-copy]');
+  for (var i = 0; i < copyBtns.length; i++){
+    (function(btn){
+      var idle = btn.textContent;
+      btn.addEventListener('click', function(){
+        var text = btn.getAttribute('data-copy') || '';
+        copyText(text).then(function(ok){
+          if (ok){
+            btn.textContent = '복사됨';
+            btn.classList.add('done');
+            showToast('복사했어요');
+            if (navigator.vibrate) { try { navigator.vibrate(8); } catch(e){} }
+            setTimeout(function(){ btn.textContent = idle; btn.classList.remove('done'); }, 1500);
+          } else {
+            showToast('길게 눌러 직접 복사해 주세요');
+          }
+        });
+      });
+    })(copyBtns[i]);
+  }
+
+  /* ── 스크롤 등장 (JS가 있을 때만) ── */
+  var rvEls = document.querySelectorAll('[data-rv]');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if ('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(entries){
+      for (var k = 0; k < entries.length; k++){
+        if (entries[k].isIntersecting){
+          entries[k].target.classList.add('in');
+          io.unobserve(entries[k].target);
+        }
+      }
+    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.05 });
+    for (var r = 0; r < rvEls.length; r++){
+      rvEls[r].classList.add('rv');
+      io.observe(rvEls[r]);
+    }
+  }
+
+  /* ── 직접 만져보기: 1:1 드래그 + 모멘텀 예측 + 스프링 ── */
+  var stage = document.getElementById('stage');
+  var chip = document.getElementById('chip');
+  if (stage && chip){
+    var PAD = 14;
+    var w = 0, h = 0, cw = 0, ch = 0;
+    var x = PAD, y = PAD;
+    var animId = null, animState = null;
+    var drag = null;
+    var samples = [];
+    var pressed = false;
+
+    function measure(){
+      w = stage.clientWidth;
+      h = stage.clientHeight;
+      cw = chip.offsetWidth;
+      ch = chip.offsetHeight;
+      x = Math.min(Math.max(x, PAD), Math.max(PAD, w - cw - PAD));
+      y = Math.min(Math.max(y, PAD), Math.max(PAD, h - ch - PAD));
+      paint();
+    }
+    function paint(){
+      chip.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0) scale(' + (pressed ? 0.96 : 1) + ')';
+    }
+    function corners(){
+      var maxX = Math.max(PAD, w - cw - PAD);
+      var maxY = Math.max(PAD, h - ch - PAD);
+      return [[PAD,PAD],[maxX,PAD],[PAD,maxY],[maxX,maxY]];
+    }
+    function project(v, d){
+      d = d || 0.998;
+      return (v / 1000) * d / (1 - d);
+    }
+    function clamp(v, a, b){ return Math.min(Math.max(v, a), b); }
+
+    function stopAnim(){
+      if (animId){ cancelAnimationFrame(animId); animId = null; }
+    }
+
+    // 두 축을 독립적으로 굴리는 감쇠 스프링 (damping ratio, response)
+    function springTo(tx, ty, vx, vy, damping, response){
+      stopAnim();
+      var w0 = 2 * Math.PI / response;
+      var k = w0 * w0;
+      var c = 2 * damping * w0;
+      animState = { tx: tx, ty: ty, vx: vx, vy: vy };
+      var last = performance.now();
+      function step(now){
+        var dt = Math.min((now - last) / 1000, 1 / 30);
+        last = now;
+        var steps = Math.max(1, Math.ceil(dt / (1 / 240)));
+        var hdt = dt / steps;
+        for (var s = 0; s < steps; s++){
+          var ax = -k * (x - tx) - c * animState.vx;
+          var ay = -k * (y - ty) - c * animState.vy;
+          animState.vx += ax * hdt;
+          animState.vy += ay * hdt;
+          x += animState.vx * hdt;
+          y += animState.vy * hdt;
+        }
+        paint();
+        var doneX = Math.abs(x - tx) < 0.15 && Math.abs(animState.vx) < 1;
+        var doneY = Math.abs(y - ty) < 0.15 && Math.abs(animState.vy) < 1;
+        if (!doneX || !doneY){
+          animId = requestAnimationFrame(step);
+        } else {
+          x = tx; y = ty; paint();
+          animId = null;
+        }
+      }
+      animId = requestAnimationFrame(step);
+    }
+
+    function onDown(e){
+      if (e.button !== undefined && e.button !== 0) return;
+      e.preventDefault();
+      stopAnim();
+      pressed = true;
+      chip.classList.add('grabbing');
+      paint();
+      try { chip.setPointerCapture(e.pointerId); } catch(err){}
+      var rect = chip.getBoundingClientRect();
+      drag = {
+        id: e.pointerId,
+        offX: e.clientX - rect.left,
+        offY: e.clientY - rect.top,
+        lastX: e.clientX,
+        lastY: e.clientY,
+        lastT: performance.now(),
+        moved: false
+      };
+      samples = [{ x: e.clientX, y: e.clientY, t: performance.now() }];
+    }
+
+    function onMove(e){
+      if (!drag || e.pointerId !== drag.id) return;
+      e.preventDefault();
+      var stageRect = stage.getBoundingClientRect();
+      var nx = e.clientX - stageRect.left - drag.offX;
+      var ny = e.clientY - stageRect.top - drag.offY;
+      var maxX = Math.max(PAD, w - cw - PAD);
+      var maxY = Math.max(PAD, h - ch - PAD);
+      // 경계에서 딱 멈추지 않고 넘친 만큼 저항이 커지는 러버밴딩
+      if (nx < PAD) nx = PAD - rubber(PAD - nx, w);
+      else if (nx > maxX) nx = maxX + rubber(nx - maxX, w);
+      if (ny < PAD) ny = PAD - rubber(PAD - ny, h);
+      else if (ny > maxY) ny = maxY + rubber(ny - maxY, h);
+      x = nx; y = ny;
+      paint();
+      var now = performance.now();
+      samples.push({ x: e.clientX, y: e.clientY, t: now });
+      if (samples.length > 8) samples.shift();
+      drag.moved = true;
+    }
+    function rubber(overshoot, dimension){
+      var constant = 0.55;
+      return (overshoot * dimension * constant) / (dimension + constant * Math.abs(overshoot));
+    }
+
+    function onUp(e){
+      if (!drag || e.pointerId !== drag.id) return;
+      pressed = false;
+      chip.classList.remove('grabbing');
+      paint();
+      var d = drag; drag = null;
+      var maxX = Math.max(PAD, w - cw - PAD);
+      var maxY = Math.max(PAD, h - ch - PAD);
+
+      // 손을 떼는 순간의 속도 계산 (최근 샘플 기준)
+      var vx = 0, vy = 0;
+      var now = performance.now();
+      var ref = null;
+      for (var k = samples.length - 1; k >= 0; k--){
+        if (now - samples[k].t > 90 && ref){ break; }
+        ref = samples[k];
+      }
+      var last = samples[samples.length - 1];
+      if (ref && last && last.t - ref.t > 4){
+        vx = (last.x - ref.x) / ((last.t - ref.t) / 1000);
+        vy = (last.y - ref.y) / ((last.t - ref.t) / 1000);
+      }
+      var speed = Math.sqrt(vx * vx + vy * vy);
+
+      if (!d.moved){
+        // 탭: 누른 반응만 보여 주고 제자리
+        springTo(clamp(x, PAD, maxX), clamp(y, PAD, maxY), 0, 0, 1.0, 0.4);
+        return;
+      }
+
+      // 놓은 지점 + 속도 예측 지점
+      var endX = x + project(vx);
+      var endY = y + project(vy);
+      var cs = corners();
+      var best = cs[0], bestD = Infinity;
+      for (var c = 0; c < cs.length; c++){
+        var dx = cs[c][0] - endX, dy = cs[c][1] - endY;
+        var dist = dx * dx + dy * dy;
+        if (dist < bestD){ bestD = dist; best = cs[c]; }
+      }
+      // 손잡고 튕긴 제스처엔 살짝 바운스(0.8), 그 외엔 차분하게(1.0)
+      var damping = speed > 260 ? 0.8 : 1.0;
+      springTo(best[0], best[1], vx, vy, damping, 0.4);
+    }
+
+    chip.addEventListener('pointerdown', onDown);
+    chip.addEventListener('pointermove', onMove);
+    chip.addEventListener('pointerup', onUp);
+    chip.addEventListener('pointercancel', onUp);
+
+    // 키보드: Enter/Space로 다음 모서리로
+    var cornerIdx = 0;
+    chip.addEventListener('keydown', function(e){
+      if (e.key !== 'Enter' && e.key !== ' ' && e.key !== 'Spacebar') return;
+      e.preventDefault();
+      cornerIdx = (cornerIdx + 1) % 4;
+      var cs = corners();
+      springTo(cs[cornerIdx][0], cs[cornerIdx][1], 0, 0, 0.8, 0.4);
+    });
+
+    window.addEventListener('resize', measure);
+    // 첫 위치: 왼쪽 위
+    requestAnimationFrame(measure);
+  }
+})();
+</script>
+</body>
+</html>
