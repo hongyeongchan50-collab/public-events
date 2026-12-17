@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>메타 뮤즈 필수 스킬 3종 (무료 복붙)</title>
+  <meta name="description" content="뮤즈에게 복붙 3번이면 끝 — 인터넷 수집·X 읽기·스스로 학습까지 시켜 주는 무료 스킬 3종" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="🧩 메타 뮤즈 필수 스킬 3종 (무료 복붙)" />
+  <meta property="og:description" content="Agent Reach · muse-xkit · muse-active-learning — 복붙 문구, 주요 기능, 초대코드 WJX7U7까지 한 번에 정리" />
+  <meta property="og:url" content="https://hongyeongchan50-collab.github.io/public-events/muse-skills-3/" />
+  <meta property="og:image" content="https://hongyeongchan50-collab.github.io/public-events/muse-skills-3/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="메타 뮤즈 필수 스킬 3종 (무료 복붙) 가이드" />
+  <meta property="og:site_name" content="삽질하는두더지" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://hongyeongchan50-collab.github.io/public-events/muse-skills-3/og-image.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <style>
+    :root {
+      --bg: #F6F8FB;
+      --card: #FFFFFF;
+      --ink: #0F172A;
+      --muted: #64748B;
+      --line: #E2E8F0;
+      --blue: #2563EB;
+      --blue-soft: #EFF6FF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      padding: 20px 16px 48px;
+    }
+    .wrap {
+      max-width: 560px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 22px 20px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+    .pill {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--blue);
+      background: var(--blue-soft);
+      padding: 5px 11px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.3;
+    }
+    .sub {
+      margin-top: 8px;
+      font-size: 15px;
+      color: var(--muted);
+    }
+    .sec-title {
+      font-size: 16px;
+      font-weight: 800;
+      margin-bottom: 12px;
+      color: var(--ink);
+    }
+    .skill-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 18px 0 10px;
+    }
+    .skill-head:first-of-type { margin-top: 0; }
+    .num {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--blue);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .num.violet { background: #4F46E5; }
+    .num.amber { background: #D97706; }
+    .skill-name {
+      font-size: 16.5px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+    .skill-tag {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .copy-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: #F8FAFC;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 13px 14px;
+      margin-bottom: 10px;
+    }
+    .copy-box:last-of-type { margin-bottom: 0; }
+    .copy-text {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      word-break: break-word;
+      line-height: 1.45;
+    }
+    .copy-text.mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+    }
+    .copy-label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--blue);
+      margin-bottom: 4px;
+    }
+    .btn-copy {
+      flex-shrink: 0;
+      border: 0;
+      background: var(--ink);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 13px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .btn-copy:active { opacity: 0.8; }
+    .btn-link {
+      display: block;
+      width: 100%;
+      margin-top: 10px;
+      text-align: center;
+      text-decoration: none;
+      background: #FFFFFF;
+      border: 1px solid var(--line);
+      color: var(--ink);
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 11px 12px;
+      border-radius: 12px;
+    }
+    .btn-link:active { opacity: 0.8; }
+    .btn-primary {
+      display: block;
+      width: 100%;
+      margin-top: 14px;
+      text-align: center;
+      text-decoration: none;
+      background: var(--blue);
+      color: #FFFFFF;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 14px;
+      border-radius: 14px;
+    }
+    .cat {
+      margin-bottom: 16px;
+    }
+    .cat:last-child { margin-bottom: 0; }
+    .cat-head {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .feat {
+      background: #F8FAFC;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .feat strong {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+    .feat span {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+    .note {
+      margin-top: 10px;
+      background: #FFFBEB;
+      border: 1px solid #FDE68A;
+      border-radius: 12px;
+      padding: 11px 13px;
+      font-size: 12.5px;
+      color: #92400E;
+      line-height: 1.5;
+    }
+    .promo {
+      background: linear-gradient(135deg, #EFF6FF 0%, #F8FAFC 100%);
+      border: 1px solid #BFDBFE;
+    }
+    .promo-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--blue);
+    }
+    .foot {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.6;
+      padding: 4px 6px 0;
+    }
+    .foot a { color: var(--blue); font-weight: 600; text-decoration: none; }
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--ink);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: 999px;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      max-width: 90vw;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+    @media (max-width: 420px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <span class="pill">무료 · 복붙 3종 · 메타 뮤즈</span>
+      <h1>🧩 메타 뮤즈 필수 스킬<br>3종 (무료 복붙)</h1>
+      <p class="sub">뮤즈가 못 하던 일을 해 주는 무료 스킬 3종이에요. 인터넷 수집, X 읽기, 모르는 일 스스로 배우기 — 아래 문구를 그대로 복사해서 뮤즈에게 붙여넣기만 하면 돼요.</p>
+    </div>
+
+    <div class="card">
+      <div class="sec-title">설치 &amp; 실행 (그대로 복사해서 쓰세요)</div>
+
+      <div class="skill-head">
+        <span class="num">1</span>
+        <div>
+          <span class="skill-name">Agent Reach</span>
+          <span class="skill-tag">유튜브 자막·음성, 레딧, X(트위터), 샤오홍슈 등 무료 수집기</span>
+        </div>
+      </div>
+
+      <div class="copy-box">
+        <div>
+          <span class="copy-label">뮤즈한테 복붙하기 (추천)</span>
+          <span class="copy-text">이 주소 보고 Agent Reach 설치해 줘: https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md</span>
+        </div>
+        <button class="btn-copy" data-copy="이 주소 보고 Agent Reach 설치해 줘: https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md">복사</button>
+      </div>
+      <a class="btn-link" href="https://github.com/Panniantong/Agent-Reach" target="_blank" rel="noopener">Agent Reach 깃허브 열기 →</a>
+
+      <div class="skill-head">
+        <span class="num violet">2</span>
+        <div>
+          <span class="skill-name">muse-xkit</span>
+          <span class="skill-tag">API 키·쿠키·로그인 없이 X 게시글·댓글·트렌드 읽기</span>
+        </div>
+      </div>
+
+      <div class="copy-box">
+        <div>
+          <span class="copy-label">터미널에 한 줄 설치</span>
+          <span class="copy-text mono">git clone https://github.com/Jonnyhlkw/muse-xkit.git ~/workspace/custom-skills/muse-xkit</span>
+        </div>
+        <button class="btn-copy" data-copy="git clone https://github.com/Jonnyhlkw/muse-xkit.git ~/workspace/custom-skills/muse-xkit">복사</button>
+      </div>
+
+      <div class="copy-box">
+        <div>
+          <span class="copy-label">설치 확인 (한 줄)</span>
+          <span class="copy-text mono">python3 ~/workspace/custom-skills/muse-xkit/scripts/xkit.py status</span>
+        </div>
+        <button class="btn-copy" data-copy="python3 ~/workspace/custom-skills/muse-xkit/scripts/xkit.py status">복사</button>
+      </div>
+      <a class="btn-link" href="https://github.com/Jonnyhlkw/muse-xkit" target="_blank" rel="noopener">muse-xkit 깃허브 열기 →</a>
+
+      <div class="skill-head">
+        <span class="num amber">3</span>
+        <div>
+          <span class="skill-name">muse-active-learning</span>
+          <span class="skill-tag">모르는 작업이 나오면 깃허브를 뒤져 스스로 배우고 기억에 저장</span>
+        </div>
+      </div>
+
+      <div class="copy-box">
+        <div>
+          <span class="copy-label">뮤즈한테 복붙하기</span>
+          <span class="copy-text">이 스킬 설치하고 AGENTS-snippet.md 규칙을 적용해 줘: https://github.com/shuo4476-ship-it/muse-active-learning</span>
+        </div>
+        <button class="btn-copy" data-copy="이 스킬 설치하고 AGENTS-snippet.md 규칙을 적용해 줘: https://github.com/shuo4476-ship-it/muse-active-learning">복사</button>
+      </div>
+      <a class="btn-link" href="https://github.com/shuo4476-ship-it/muse-active-learning" target="_blank" rel="noopener">muse-active-learning 깃허브 열기 →</a>
+    </div>
+
+    <div class="card">
+      <div class="sec-title">3종 한눈에 보기</div>
+
+      <div class="cat">
+        <div class="cat-head">🌐 1 · Agent Reach — 뮤즈에게 인터넷 눈 달아 주기</div>
+        <div class="grid">
+          <div class="feat">
+            <strong>유튜브 자막·음성</strong>
+            <span>영상 자막 뽑기, 음성을 글로 바꾸기</span>
+          </div>
+          <div class="feat">
+            <strong>레딧·X(트위터)</strong>
+            <span>검색·게시글·댓글·스레드 읽기</span>
+          </div>
+          <div class="feat">
+            <strong>샤오홍슈·빌리빌리</strong>
+            <span>중국 플랫폼 검색·본문·댓글</span>
+          </div>
+          <div class="feat">
+            <strong>GitHub·웹 검색</strong>
+            <span>저장소·이슈·PR 읽기, 일반 웹 검색</span>
+          </div>
+          <div class="feat">
+            <strong>그 밖의 채널</strong>
+            <span>쉐어구·BOSS·샤오위저우·LinkedIn·Facebook·Instagram</span>
+          </div>
+          <div class="feat">
+            <strong>API 키·요금 0원</strong>
+            <span>한 줄 명령으로 채널을 골라 쓰는 CLI</span>
+          </div>
+        </div>
+        <div class="note">
+          기본 채널(빌리빌리·V2EX·GitHub·YouTube·웹)은 설치하면 바로 쓸 수 있고, 샤오홍슈·레딧·X 같은 채널은 “추가해 줘” 한마디로 붙여요. 로그인이 필요한 곳은 뮤즈 전용 브라우저가 내 크롬 로그인을 복사해서 쓰고(비밀번호는 안 읽음), 유튜브 음성 → 글자는 Groq·OpenAI 키가 필요해요. ⚠️ PyPI의 <b>agent-reach</b>는 다른 패키지라 위 install.md 주소로만 설치하세요.
+        </div>
+      </div>
+
+      <div class="cat">
+        <div class="cat-head">⚡ 2 · muse-xkit — 로그인 없이 X 읽기</div>
+        <div class="grid">
+          <div class="feat">
+            <strong>게시글·댓글 읽기</strong>
+            <span>링크 하나로 본문 전체와 댓글 전부</span>
+          </div>
+          <div class="feat">
+            <strong>키워드 검색</strong>
+            <span>5개 언어 검색, 무료 채널 여러 개 병렬 합치기</span>
+          </div>
+          <div class="feat">
+            <strong>트렌드·급상승</strong>
+            <span>지역별 트렌드 순위와 키워드 상승 속도</span>
+          </div>
+          <div class="feat">
+            <strong>계정 분석</strong>
+            <span>타임라인·프로필·팔로워·팔로잉</span>
+          </div>
+          <div class="feat">
+            <strong>스레드·미디어</strong>
+            <span>작성자 글 이어 읽기, 사진·영상 내려받기</span>
+          </div>
+          <div class="feat">
+            <strong>중국 핫리스트</strong>
+            <span>웨이보·즈후·더우인 등 인기 목록</span>
+          </div>
+        </div>
+        <div class="note">
+          Python 3 표준 라이브러리만 써서 따로 설치할 게 없고, X API 키·로그인 쿠키 없이 <b>읽기 전용</b>으로 동작해요. 명령은 15개, 무료 채널 하나가 죽으면 다음 채널로 자동으로 넘어가요. Claude Code·Codex·Cursor처럼 MCP를 쓰는 에이전트에서도 붙여 쓸 수 있어요.
+        </div>
+      </div>
+
+      <div class="cat">
+        <div class="cat-head">🧠 3 · muse-active-learning — 스스로 배우고 기억하기</div>
+        <div class="grid">
+          <div class="feat">
+            <strong>먼저 기억부터 확인</strong>
+            <span>막히면 전에 해 본 방법이 있나 메모리부터 뒤짐</span>
+          </div>
+          <div class="feat">
+            <strong>없으면 스스로 찾기</strong>
+            <span>필요할 때 검색해서 방법을 정리</span>
+          </div>
+          <div class="feat">
+            <strong>확인 후 시도</strong>
+            <span>추천 이유와 한계를 먼저 설명하고 승인받아 사용</span>
+          </div>
+          <div class="feat">
+            <strong>방법은 기억에 저장</strong>
+            <span>마음에 든 방법은 <b>memory/방법.md</b>에 기록</span>
+          </div>
+          <div class="feat">
+            <strong>쓰고 고칠수록 승격</strong>
+            <span>같은 방법 5번 사용·2번 개선하면 독립 스킬로 제안</span>
+          </div>
+          <div class="feat">
+            <strong>설치도 복붙 한 번</strong>
+            <span>스킬 폴더 복사 + AGENTS-snippet.md를 전역 AGENTS.md에 적용</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="sec-title">설치 후 뮤즈한테 시키는 예시</div>
+
+      <div class="copy-box">
+        <div>
+          <span class="copy-label">Agent Reach</span>
+          <span class="copy-text">이 유튜브 영상 자막 뽑아서 핵심만 요약해 줘: (영상 주소)</span>
+        </div>
+        <button class="btn-copy" data-copy="이 유튜브 영상 자막 뽑아서 핵심만 요약해 줘: ">복사</button>
+      </div>
+
+      <div class="copy-box">
+        <div>
+          <span class="copy-label">muse-xkit</span>
+          <span class="copy-text">X에서 'AI 수익화' 관련 최근 인기 글 찾아서 정리해 줘.</span>
+        </div>
+        <button class="btn-copy" data-copy="X에서 'AI 수익화' 관련 최근 인기 글 찾아서 정리해 줘.">복사</button>
+      </div>
+
+      <div class="copy-box">
+        <div>
+          <span class="copy-label">muse-active-learning</span>
+          <span class="copy-text">이거 모르는 방법이면 스스로 찾아서 배우고, 잘 되면 기억에 저장해 둬.</span>
+        </div>
+        <button class="btn-copy" data-copy="이거 모르는 방법이면 스스로 찾아서 배우고, 잘 되면 기억에 저장해 둬.">복사</button>
+      </div>
+    </div>
+
+    <div class="card promo">
+      <div class="sec-title">🎁 메타 뮤즈 10억 토큰 초대코드</div>
+      <p class="sub" style="margin-top:0; margin-bottom:12px;">가입 후 48시간 안에 <b>설정 → 일반</b>에서 입력하면 10억 토큰 지급</p>
+      <div class="copy-box" style="background:#FFFFFF;">
+        <span class="promo-code">WJX7U7</span>
+        <button class="btn-copy" data-copy="WJX7U7">코드 복사</button>
+      </div>
+    </div>
+
+    <p class="foot">
+      세 스킬 모두 원 저자들이 공개한 오픈소스(MIT)이고, 내용은 각 공식 GitHub README를 기준으로 정리했어요.<br>
+      <a href="https://www.threads.com/@sapjil.mole" target="_blank" rel="noopener">스레드 @sapjil.mole</a> · 삽질하는두더지
+    </p>
+  </div>
+
+  <div class="toast" id="toast">복사했어요!</div>
+
+  <script>
+    function showToast(text) {
+      const t = document.getElementById('toast');
+      t.textContent = '복사했어요 · ' + (text.length > 20 ? text.slice(0, 20) + '…' : text);
+      t.classList.add('show');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => t.classList.remove('show'), 1800);
+    }
+
+    async function copyText(text) {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(text);
+      } catch (e) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast(text); } catch (_) {}
+        document.body.removeChild(ta);
+      }
+    }
+
+    document.querySelectorAll('[data-copy]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        copyText(btn.getAttribute('data-copy'));
+      });
+    });
+  </script>
+</body>
+</html>
