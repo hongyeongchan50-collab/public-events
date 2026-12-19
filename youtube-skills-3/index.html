@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>유튜브·쇼츠 오픈소스 깃허브 스킬 3종</title>
+  <meta name="description" content="대본·훅부터 바이럴 리메이크, 코드 설명 영상까지 — 한국 실사용 주의점 총정리" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="🎬 유튜브·쇼츠 오픈소스 깃허브 스킬 3종" />
+  <meta property="og:description" content="youtube-agent-skill · Popost · explainer-video — 쉬운 설명과 한국에서 쓸 때 주의점까지 한 번에 정리" />
+  <meta property="og:url" content="https://hongyeongchan50-collab.github.io/public-events/youtube-skills-3/" />
+  <meta property="og:image" content="https://hongyeongchan50-collab.github.io/public-events/youtube-skills-3/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="유튜브·쇼츠 오픈소스 깃허브 스킬 3종 가이드" />
+  <meta property="og:site_name" content="삽질하는두더지" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://hongyeongchan50-collab.github.io/public-events/youtube-skills-3/og-image.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <style>
+    :root {
+      --bg: #F6F8FB;
+      --card: #FFFFFF;
+      --ink: #0F172A;
+      --muted: #64748B;
+      --line: #E2E8F0;
+      --blue: #2563EB;
+      --blue-soft: #EFF6FF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      padding: 20px 16px 48px;
+    }
+    .wrap {
+      max-width: 560px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 22px 20px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+    .pill {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--blue);
+      background: var(--blue-soft);
+      padding: 5px 11px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.3;
+      word-break: keep-all;
+    }
+    .sub {
+      margin-top: 8px;
+      font-size: 15px;
+      color: var(--muted);
+      word-break: keep-all;
+    }
+    .hero-img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin-top: 16px;
+      border-radius: 16px;
+      border: 1px solid var(--line);
+      background: #F1F5FF;
+    }
+    .skill-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .num {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--blue);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .num.violet { background: #4F46E5; }
+    .num.amber { background: #D97706; }
+    .skill-name {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      line-height: 1.3;
+    }
+    .skill-name.mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 16px;
+    }
+    .skill-tag {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .desc {
+      font-size: 14.5px;
+      color: var(--ink);
+      line-height: 1.62;
+      word-break: keep-all;
+    }
+    .note {
+      margin-top: 12px;
+      background: #FFFBEB;
+      border: 1px solid #FDE68A;
+      border-radius: 12px;
+      padding: 11px 13px;
+      font-size: 12.5px;
+      color: #92400E;
+      line-height: 1.55;
+      word-break: keep-all;
+    }
+    .note strong {
+      display: block;
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 2px;
+      color: #78350F;
+    }
+    .btn-primary {
+      display: block;
+      width: 100%;
+      margin-top: 14px;
+      text-align: center;
+      text-decoration: none;
+      background: var(--blue);
+      color: #FFFFFF;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 14px;
+      border-radius: 14px;
+    }
+    .btn-primary:active { opacity: 0.8; }
+    .btn-gh {
+      display: block;
+      width: 100%;
+      margin-top: 12px;
+      text-align: center;
+      text-decoration: none;
+      background: var(--ink);
+      color: #FFFFFF;
+      font-size: 14.5px;
+      font-weight: 700;
+      padding: 13px 12px;
+      border-radius: 12px;
+    }
+    .btn-gh:active { opacity: 0.8; }
+    .back-card {
+      background: transparent;
+      border: 0;
+      box-shadow: none;
+      padding: 0;
+    }
+    .btn-back {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      background: #FFFFFF;
+      border: 1px solid var(--line);
+      color: var(--ink);
+      font-size: 14.5px;
+      font-weight: 700;
+      padding: 14px;
+      border-radius: 14px;
+    }
+    .btn-back:active { opacity: 0.8; }
+    .notice-room {
+      background: #FFFDF4;
+      border: 1px solid #FDE68A;
+    }
+    .notice-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #3C1E1E;
+      background: #FEE500;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .sec-title {
+      font-size: 16px;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: var(--ink);
+      word-break: keep-all;
+    }
+    .notice-desc {
+      font-size: 13.5px;
+      color: #57534E;
+      line-height: 1.55;
+      margin-bottom: 14px;
+      word-break: keep-all;
+    }
+    .btn-notice {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      background: var(--ink);
+      color: #FFFFFF;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 14px;
+      border-radius: 14px;
+    }
+    .btn-notice:active { opacity: 0.8; }
+    .foot {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.6;
+      padding: 4px 6px 0;
+      word-break: keep-all;
+    }
+    .foot a { color: var(--blue); font-weight: 600; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <span class="pill">무료 오픈소스 · 유튜브·쇼츠 · 3종</span>
+      <h1>🎬 유튜브·쇼츠<br>오픈소스 깃허브 스킬 3종</h1>
+      <p class="sub">대본·훅부터 바이럴 리메이크, 코드 설명 영상까지 — 한국 실사용 주의점 총정리</p>
+      <img class="hero-img" src="hero.png" width="1024" height="1024" alt="유튜브·쇼츠 오픈소스 깃허브 스킬 3종 요약 카드: 첫 3초 훅·대본 작성, 터진 영상 링크 복제, 코드로 1080p 설명 영상" />
+    </div>
+
+    <div class="card">
+      <div class="skill-head">
+        <span class="num">1</span>
+        <div>
+          <div class="skill-name mono">youtube-agent-skill</div>
+          <span class="skill-tag">첫 3초 훅 21공식 &amp; 대본·제목·썸네일</span>
+        </div>
+      </div>
+      <p class="desc">
+        검증된 첫 3초 훅 공식 21개로 대본, 제목, 썸네일까지 완전 무료로 짜줌. API 키 0개.
+      </p>
+      <div class="note">
+        <strong>🇰🇷 한국에서 쓸 때 주의점</strong>
+        기본 파이썬 채점기는 영어 기준이라, 한글 대본은 AI 채팅/프롬프트에 바로 물려서 쓰는 게 편함.
+      </div>
+      <a class="btn-gh" href="https://github.com/Jakeschincariol/youtube-agent-skill" target="_blank" rel="noopener">깃허브 저장소 바로가기 →</a>
+    </div>
+
+    <div class="card">
+      <div class="skill-head">
+        <span class="num violet">2</span>
+        <div>
+          <div class="skill-name">Popost</div>
+          <span class="skill-tag">터진 영상 링크 → 편집 가능한 프로젝트</span>
+        </div>
+      </div>
+      <p class="desc">
+        틱톡·인스타·유튜브 바이럴 영상 링크를 넣으면 같은 구성으로 내 영상을 만들어 줌. 글자·사진·자막이 분리돼 PPT 고치듯 수정 가능하고 캡컷 내보내기 지원.
+      </p>
+      <div class="note">
+        <strong>🇰🇷 한국에서 쓸 때 주의점</strong>
+        로컬 편집은 무료지만, 이미지·영상·음성(TTS) 생성 모델 API/호스팅 비용은 별도. 일반 뮤즈 채팅이 아니라 코딩 에이전트(Claude Code·Codex·Cursor 등) 환경용.
+      </div>
+      <a class="btn-gh" href="https://github.com/PopostAI/popost" target="_blank" rel="noopener">깃허브 저장소 바로가기 →</a>
+    </div>
+
+    <div class="card">
+      <div class="skill-head">
+        <span class="num amber">3</span>
+        <div>
+          <div class="skill-name mono">explainer-video</div>
+          <span class="skill-tag">AI 영상비 0원, 코드로 1080p 설명 영상</span>
+        </div>
+      </div>
+      <p class="desc">
+        Vox·Kurzgesagt·3Blue1Brown 등 해외 100개+ 설명 채널 스타일 영감 132개 템플릿을 코드만으로 1080p MP4 렌더. AI 영상 생성비 $0.
+      </p>
+      <div class="note">
+        <strong>🇰🇷 한국에서 쓸 때 주의점</strong>
+        설명/모션그래픽 영상 전용(실사·인물 연기 X). 기본이 영·중 기준이라 한글 폰트와 한국어 TTS는 따로 세팅해야 함. 코딩 에이전트 환경 필요.
+      </div>
+      <a class="btn-gh" href="https://github.com/doorlessai/explainer-video" target="_blank" rel="noopener">깃허브 저장소 바로가기 →</a>
+    </div>
+
+    <div class="card notice-room">
+      <span class="notice-tag">💬 카카오톡 오픈채팅 · 조용한 공지방</span>
+      <div class="sec-title">📢 이런 무료 AI·지원금 소식, 놓치지 않고 받으려면</div>
+      <p class="notice-desc">직접 해보고 괜찮았던 무료 AI 툴·공공 지원금·이벤트 소식만 뜰 때 가볍게 올려드리는 조용한 공지방이에요. (잡담·수다 없음)</p>
+      <a class="btn-notice" href="https://open.kakao.com/o/gLQ27X1i" target="_blank" rel="noopener">조용한 공지방 들어가기 →</a>
+    </div>
+
+    <div class="back-card">
+      <a class="btn-back" href="https://litt.ly/sapjil.mole">← 리틀리 전체 목록으로</a>
+    </div>
+
+    <p class="foot">
+      세 스킬 모두 원 저자들이 공개한 오픈소스이고, 내용은 각 공식 GitHub README를 기준으로 정리했어요.<br>
+      <a href="https://www.threads.com/@sapjil.mole" target="_blank" rel="noopener">스레드 @sapjil.mole</a> · 삽질하는두더지
+    </p>
+  </div>
+</body>
+</html>
