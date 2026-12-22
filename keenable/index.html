@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Keenable — AI·뮤즈용 월 10만 회 무료 검색기 가이드</title>
+  <meta name="description" content="카드 등록 없이 일반 메일 가입만 하면 매달 10만 번 무료 — 뮤즈·피클에 복붙 한 번으로 진짜 검색 달기" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="🔍 Keenable — AI·뮤즈용 월 10만 회 무료 검색기" />
+  <meta property="og:description" content="카드 등록 X · 일반 메일 가입만 하면 매달 10만 번 무료 · 복붙 프롬프트 한 번이면 끝" />
+  <meta property="og:url" content="https://hongyeongchan50-collab.github.io/public-events/keenable/" />
+  <meta property="og:image" content="https://hongyeongchan50-collab.github.io/public-events/keenable/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Keenable — AI·뮤즈용 월 10만 회 무료 검색기 가이드" />
+  <meta property="og:site_name" content="삽질하는두더지" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://hongyeongchan50-collab.github.io/public-events/keenable/og-image.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <style>
+    :root {
+      --bg: #F6F8FB;
+      --card: #FFFFFF;
+      --ink: #0F172A;
+      --muted: #64748B;
+      --line: #E2E8F0;
+      --blue: #2563EB;
+      --blue-soft: #EFF6FF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      padding: 20px 16px 48px;
+    }
+    .wrap {
+      max-width: 560px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 22px 20px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+    .pill {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--blue);
+      background: var(--blue-soft);
+      padding: 5px 11px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.3;
+    }
+    .sub {
+      margin-top: 8px;
+      font-size: 15px;
+      color: var(--muted);
+    }
+    .sec-title {
+      font-size: 16px;
+      font-weight: 800;
+      margin-bottom: 12px;
+      color: var(--ink);
+    }
+    .lead {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .core {
+      list-style: none;
+      margin-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .core li {
+      position: relative;
+      padding: 11px 13px 11px 36px;
+      background: #F8FAFC;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+    .core li::before {
+      content: "";
+      position: absolute;
+      left: 14px;
+      top: 16px;
+      width: 12px;
+      height: 7px;
+      border-left: 2.5px solid var(--blue);
+      border-bottom: 2.5px solid var(--blue);
+      transform: rotate(-45deg);
+    }
+    .core b { font-weight: 800; }
+    .copy-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: #F8FAFC;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 10px;
+    }
+    .copy-box:last-of-type { margin-bottom: 0; }
+    .copy-text {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      word-break: break-word;
+      line-height: 1.5;
+      white-space: pre-line;
+    }
+    .copy-text.mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+    }
+    .copy-label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--blue);
+      margin-bottom: 4px;
+    }
+    .btn-copy {
+      flex-shrink: 0;
+      border: 0;
+      background: var(--ink);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 10px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      align-self: flex-start;
+    }
+    .btn-copy:active { opacity: 0.8; }
+    .btn-link {
+      display: block;
+      width: 100%;
+      margin-top: 10px;
+      text-align: center;
+      text-decoration: none;
+      background: #FFFFFF;
+      border: 1px solid var(--line);
+      color: var(--ink);
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 11px 12px;
+      border-radius: 12px;
+    }
+    .btn-link:active { opacity: 0.8; }
+    .btn-primary {
+      display: block;
+      width: 100%;
+      margin-top: 14px;
+      text-align: center;
+      text-decoration: none;
+      background: var(--blue);
+      color: #FFFFFF;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 14px;
+      border-radius: 14px;
+    }
+    .btn-primary:active { opacity: 0.8; }
+    .hint {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 8px;
+      line-height: 1.5;
+    }
+    .mini {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 12px;
+      text-align: center;
+      line-height: 1.6;
+    }
+    .mini a { color: var(--blue); font-weight: 600; text-decoration: none; }
+    .note {
+      margin-top: 10px;
+      background: #FFFBEB;
+      border: 1px solid #FDE68A;
+      border-radius: 12px;
+      padding: 11px 13px;
+      font-size: 12.5px;
+      color: #92400E;
+      line-height: 1.5;
+    }
+    .small-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 4px;
+    }
+    .small-list li {
+      position: relative;
+      padding-left: 14px;
+      font-size: 13px;
+      color: #334155;
+      line-height: 1.5;
+    }
+    .small-list li::before {
+      content: "·";
+      position: absolute;
+      left: 2px;
+      font-weight: 800;
+      color: var(--muted);
+    }
+    .shot {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin-top: 14px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+    .steps {
+      list-style: none;
+      counter-reset: step;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .steps li {
+      position: relative;
+      counter-increment: step;
+      padding: 12px 14px 12px 46px;
+      background: #F8FAFC;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .steps li::before {
+      content: counter(step);
+      position: absolute;
+      left: 13px;
+      top: 12px;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--blue);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .notice-room {
+      background: #FFFDF4;
+      border: 1px solid #FDE68A;
+    }
+    .notice-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #3C1E1E;
+      background: #FEE500;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .notice-room .sec-title { margin-bottom: 8px; }
+    .notice-desc {
+      font-size: 13.5px;
+      color: #57534E;
+      line-height: 1.55;
+      margin-bottom: 14px;
+    }
+    .btn-notice {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      background: var(--ink);
+      color: #FFFFFF;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 14px;
+      border-radius: 14px;
+    }
+    .btn-notice:active { opacity: 0.8; }
+    .foot {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.6;
+      padding: 4px 6px 0;
+    }
+    .foot a { color: var(--blue); font-weight: 600; text-decoration: none; }
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--ink);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: 999px;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      max-width: 90vw;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <span class="pill">무료 · 카드 등록 X · 월 10만 회</span>
+      <h1>🔍 Keenable — AI·뮤즈용<br>월 10만 회 무료 검색기</h1>
+      <p class="sub">AI가 진짜 인터넷을 검색하게 만들어 주는 검색기예요. 일반 이메일로 가입만 하면 매달 10만 번 공짜예요.</p>
+
+      <ul class="core">
+        <li>카드 등록 없이 <b>일반 메일</b>로 가입하면 <b>매달 10만 번 무료</b></li>
+        <li><b>프로톤·투타·일회용 메일</b>만 피하기 — 월 1,000번으로 줄어요</li>
+        <li>한도 다 쓰면 자동 충전 안 켠 이상 <b>그냥 멈춤</b> — 돈 나갈 일 없어요</li>
+      </ul>
+      <div class="note">검색 1번, 본문 가져오기 1번이 각각 1회씩 차감돼요.</div>
+    </div>
+
+    <div class="card">
+      <div class="sec-title">📋 뮤즈·피클한테 그대로 복붙하세요</div>
+      <p class="lead">한 번 붙여넣으면 알아서 검색해서 결과와 출처 링크까지 가져와요.</p>
+
+      <div class="copy-box">
+        <div>
+          <span class="copy-label">뮤즈·피클에 붙여넣기</span>
+          <span class="copy-text">Keenable을 내 검색 도구로 써 줘. API 키 없이 아래 주소로 POST 검색하면 돼.
+주소: https://api.keenable.ai/v1/search/public
+헤더: Content-Type: application/json, X-Keenable-Title: Muse
+지금 "2026년 12월 무료 AI 툴"을 이 주소로 실제 검색해서 3줄로 요약하고 출처 링크도 붙여 줘. 앞으로 최신 AI 소식·무료 리소스·이벤트 찾을 때 이 검색을 먼저 쓰고, 자동 충전은 절대 켜지 마. HTTP 상태 코드도 보여 줘.</span>
+        </div>
+        <button class="btn-copy" data-copy="Keenable을 내 검색 도구로 써 줘. API 키 없이 아래 주소로 POST 검색하면 돼.
+주소: https://api.keenable.ai/v1/search/public
+헤더: Content-Type: application/json, X-Keenable-Title: Muse
+지금 &quot;2026년 12월 무료 AI 툴&quot;을 이 주소로 실제 검색해서 3줄로 요약하고 출처 링크도 붙여 줘. 앞으로 최신 AI 소식·무료 리소스·이벤트 찾을 때 이 검색을 먼저 쓰고, 자동 충전은 절대 켜지 마. HTTP 상태 코드도 보여 줘.">복사</button>
+      </div>
+
+      <p class="hint">뮤즈가 “허용할까요?” 창을 띄우면 <b>[한 번만 허용]</b>만 누르면 돼요.</p>
+
+      <a class="btn-primary" href="https://keenable.ai" target="_blank" rel="noopener">Keenable 바로가기 →</a>
+      <p class="mini">공식 문서 <a href="https://docs.keenable.ai" target="_blank" rel="noopener">docs.keenable.ai</a> · 연결 주소 <a href="https://api.keenable.ai/mcp" target="_blank" rel="noopener">api.keenable.ai/mcp</a></p>
+    </div>
+
+    <div class="card">
+      <div class="sec-title">✅ 뮤즈에서 실제로 해봤어요</div>
+      <p class="lead">위 문구를 그대로 붙여넣었더니 <b>한 번에 HTTP 200 · 결과 10건</b>이 왔고, 한국어 3줄 요약과 출처 링크까지 받았어요. (2026-12-23 실측)</p>
+      <ul class="small-list">
+        <li>뮤즈가 명령을 실행하기 전에 <b>[한 번만 허용]</b> 창을 한 번 띄워요.</li>
+        <li>계정이나 환경에 따라 안 될 수도 있어요. 그때는 아래 3단계로 직접 하면 돼요.</li>
+      </ul>
+      <img class="shot" src="muse-test.png" alt="뮤즈에서 Keenable 검색으로 HTTP 200과 결과 10건을 받은 화면">
+    </div>
+
+    <div class="card">
+      <div class="sec-title">🛠️ 직접 할 때 — 초간단 3단계</div>
+      <ol class="steps">
+        <li><b>keenable.ai</b>에 접속해서 일반 이메일로 가입해요. (카드 등록 없어요)</li>
+        <li>메일로 온 숫자 코드를 넣으면 끝이에요.</li>
+        <li>가입하면 나오는 내 코드를 복사해서 뮤즈·피클한테 <b>“이 코드로 Keenable 검색을 써 줘”</b>라고 말하면 돼요.</li>
+      </ol>
+      <a class="btn-link" href="https://keenable.ai" target="_blank" rel="noopener">keenable.ai 열기 →</a>
+      <div class="note">프로톤·투타·일회용 메일은 월 1,000번으로 시작해요. 일반 메일을 쓰세요.</div>
+    </div>
+
+    <div class="card notice-room">
+      <span class="notice-tag">💬 카카오톡 오픈채팅 · 조용한 공지방</span>
+      <div class="sec-title">📢 이런 무료 AI·지원금 소식, 놓치지 않고 받으려면</div>
+      <p class="notice-desc">직접 해보고 괜찮았던 무료 AI 툴·공공 지원금·이벤트 소식만 뜰 때 가볍게 올려드리는 조용한 공지방이에요. (잡담·수다 없음)</p>
+      <a class="btn-notice" href="https://open.kakao.com/o/gLQ27X1i" target="_blank" rel="noopener">조용한 공지방 들어가기 →</a>
+    </div>
+
+    <p class="foot">
+      Keenable 공식 문서와 2026-12-23 뮤즈 실측 기준으로 정리했어요.<br>
+      <a href="https://www.threads.com/@sapjil.mole" target="_blank" rel="noopener">스레드 @sapjil.mole</a> · 삽질하는두더지
+    </p>
+  </div>
+
+  <div class="toast" id="toast">복사했어요!</div>
+
+  <script>
+    function showToast(text) {
+      const t = document.getElementById('toast');
+      t.textContent = '복사했어요 · ' + (text.length > 20 ? text.slice(0, 20) + '…' : text);
+      t.classList.add('show');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => t.classList.remove('show'), 1800);
+    }
+
+    async function copyText(text) {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(text);
+      } catch (e) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast(text); } catch (_) {}
+        document.body.removeChild(ta);
+      }
+    }
+
+    document.querySelectorAll('[data-copy]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        copyText(btn.getAttribute('data-copy'));
+      });
+    });
+  </script>
+</body>
+</html>
