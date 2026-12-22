@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>지난 자료 전체 모음 · 삽질하는두더지</title>
+<meta name="description" content="터진 무료 AI·뮤즈 스킬, 검증된 부업·AI 평가, 숨은 내 돈 5가지 공식 조회, 지난 AI 툴·설치 가이드를 한 곳에 모았습니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="지난 자료 전체 모음 · 삽질하는두더지">
+<meta property="og:description" content="터진 무료 AI·뮤즈 스킬, 검증된 부업·AI 평가, 숨은 내 돈 5가지 공식 조회, 지난 AI 툴·설치 가이드를 한 곳에 모았습니다.">
+<meta property="og:url" content="https://hongyeongchan50-collab.github.io/public-events/archive/">
+<meta property="og:site_name" content="삽질하는두더지">
+<meta name="twitter:card" content="summary">
+<style>
+  :root{
+    --ink:#16212b;
+    --sub:#5d6a75;
+    --line:#e6ebee;
+    --green:#1d7a4c;
+    --green-deep:#155f3b;
+    --green-soft:#edf7f1;
+    --blue:#255fa8;
+    --blue-soft:#eef4fb;
+    --gray-soft:#f2f4f5;
+    --amber:#a8650b;
+    --amber-soft:#fdf3e3;
+    --bg:#ffffff;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕","Noto Sans KR",sans-serif;
+    font-size:16px;
+    line-height:1.55;
+    letter-spacing:-0.01em;
+  }
+  a{color:inherit}
+  .wrap{max-width:720px;margin:0 auto;padding:0 16px}
+
+  header.top{padding:28px 0 20px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#f6fbf8 0%,#ffffff 100%)}
+  .brand{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:var(--green);letter-spacing:0}
+  .brand .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block}
+  h1{margin:10px 0 8px;font-size:24px;line-height:1.3;font-weight:800;letter-spacing:-0.03em}
+  .lead{margin:0;color:var(--sub);font-size:14.5px;line-height:1.6;word-break:keep-all}
+  .stats{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px;font-size:13px}
+  .stat{background:var(--green-soft);color:var(--green-deep);border-radius:999px;padding:5px 11px;font-weight:700}
+  .stat.plain{background:var(--gray-soft);color:var(--sub);font-weight:600}
+
+  nav.toc{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  .chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{
+    flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--sub);
+    border-radius:999px;padding:8px 14px;font-size:13.5px;font-weight:600;cursor:pointer;
+    text-decoration:none;line-height:1;white-space:nowrap;
+  }
+  .chip:active{background:var(--green-soft);color:var(--green-deep);border-color:#cfe6d9}
+
+  main{padding:6px 0 8px}
+  .sec{padding:22px 0 6px;scroll-margin-top:64px}
+  .sec-head{margin:0 0 12px}
+  .sec-head h2{margin:0 0 4px;font-size:19px;font-weight:800;letter-spacing:-0.02em;line-height:1.35}
+  .sec-head p{margin:0;font-size:13px;color:var(--sub);line-height:1.5}
+
+  .item{
+    display:flex;align-items:center;gap:12px;
+    border:1px solid var(--line);border-radius:14px;padding:14px 15px;
+    margin-bottom:10px;background:#fff;text-decoration:none;
+    box-shadow:0 1px 2px rgba(22,33,43,.03);
+  }
+  .item:active{background:#f7fbf9}
+  .item .body{min-width:0;flex:1 1 auto}
+  .item h3{margin:0 0 3px;font-size:15.5px;font-weight:800;line-height:1.4;letter-spacing:-0.02em;word-break:keep-all}
+  .item p{margin:0;font-size:13px;color:var(--sub);line-height:1.5;word-break:keep-all}
+  .item .arrow{flex:0 0 auto;color:var(--green);font-weight:800;font-size:18px;line-height:1;padding-left:2px}
+  .item.feature{border-color:#cfe6d9;background:linear-gradient(180deg,#f8fcf9 0%,#ffffff 100%);padding:16px 15px}
+  .item.feature h3{font-size:16.5px}
+
+  .tag{display:inline-block;font-size:11px;font-weight:700;border-radius:6px;padding:3px 8px;letter-spacing:0;margin-bottom:6px;line-height:1.2}
+  .tag.green{background:var(--green-soft);color:var(--green-deep)}
+  .tag.blue{background:var(--blue-soft);color:var(--blue)}
+  .tag.gray{background:var(--gray-soft);color:#55626c}
+  .tag.amber{background:var(--amber-soft);color:var(--amber)}
+
+  .group{
+    border:1px solid var(--line);border-radius:14px;padding:14px 15px;margin-bottom:10px;background:#fff;
+    box-shadow:0 1px 2px rgba(22,33,43,.03);
+  }
+  .group h3{margin:0 0 3px;font-size:15.5px;font-weight:800;line-height:1.4;letter-spacing:-0.02em;word-break:keep-all}
+  .group > p{margin:0 0 9px;font-size:13px;color:var(--sub);line-height:1.5;word-break:keep-all}
+  .sublinks{display:flex;flex-direction:column;gap:7px}
+  .subitem{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    border:1px solid #eef2f4;background:#fafcfb;border-radius:10px;
+    padding:10px 12px;text-decoration:none;font-size:13.5px;font-weight:600;line-height:1.45;
+    word-break:keep-all;
+  }
+  .subitem:active{background:var(--green-soft)}
+  .subitem .arrow{flex:0 0 auto;color:var(--green);font-weight:800;font-size:15px}
+  .subitem .k{color:var(--ink);font-weight:800}
+  .subitem .d{color:var(--sub);font-weight:500}
+
+  .notice{
+    display:block;text-decoration:none;
+    border:1px solid #cfe6d9;border-radius:18px;padding:18px 16px 16px;
+    background:linear-gradient(180deg,#f3faf6 0%,#ffffff 100%);
+    box-shadow:0 1px 2px rgba(22,33,43,.03);
+  }
+  .notice .notice-tag{display:inline-block;font-size:11.5px;font-weight:700;color:var(--green-deep);background:#dff1e7;border-radius:999px;padding:4px 10px;margin-bottom:9px}
+  .notice strong{display:block;font-size:16px;font-weight:800;line-height:1.4;letter-spacing:-0.02em;margin-bottom:5px;word-break:keep-all}
+  .notice p{margin:0 0 12px;font-size:13.5px;color:var(--sub);line-height:1.55;word-break:keep-all}
+  .notice-btn{display:flex;align-items:center;justify-content:center;min-height:48px;background:var(--green);color:#fff;border-radius:12px;font-size:15px;font-weight:800}
+  .notice:active .notice-btn{background:var(--green-deep)}
+
+  footer{border-top:1px solid var(--line);margin-top:26px;padding:22px 0 40px;color:var(--sub);font-size:12.5px;line-height:1.7}
+  footer p{margin:0 0 8px}
+  footer .who{color:var(--ink);font-weight:700;font-size:13.5px}
+  footer a{color:var(--green);font-weight:600;text-decoration:none;border-bottom:1px solid #cfe6d9}
+
+  @media (min-width:640px){
+    h1{font-size:29px}
+    .sec-head h2{font-size:21px}
+    .item{padding:16px 18px}
+    .group{padding:16px 18px}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><span class="dot"></span>삽질하는두더지</div>
+    <h1>지난 자료 전체 모음</h1>
+    <p class="lead">터진 무료 AI·뮤즈 스킬, 검증된 부업·AI 평가, 숨은 내 돈 조회, 지난 가이드까지 한 곳에 정리했습니다. 필요한 것만 골라 눌러 보세요.</p>
+    <div class="stats">
+      <span class="stat">무료 스킬 3</span>
+      <span class="stat">부업·AI 평가 3</span>
+      <span class="stat">숨은 돈 5</span>
+      <span class="stat plain">지난 가이드 전체</span>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="목차">
+  <div class="wrap">
+    <div class="chips">
+      <a class="chip" href="#top-skills">무료 스킬</a>
+      <a class="chip" href="#side-hustle">부업·AI 평가</a>
+      <a class="chip" href="#hidden-money">숨은 내 돈</a>
+      <a class="chip" href="#guides">지난 가이드</a>
+      <a class="chip" href="#more">함께 보기</a>
+      <a class="chip" href="#openchat">공지방</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section class="sec" id="top-skills">
+    <div class="sec-head">
+      <h2>🧩 터진 무료 AI·뮤즈 스킬</h2>
+      <p>가장 많이 본 무료 스킬부터. 복붙하거나 링크만 열면 바로 씁니다.</p>
+    </div>
+
+    <a class="item feature" href="https://hongyeongchan50-collab.github.io/public-events/muse-skills-3/" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag green">무료 복붙</span>
+        <h3>🧩 메타 뮤즈 필수 스킬 3종 (무료 복붙)</h3>
+        <p>무료로 바로 붙여 넣어 쓰는 메타 뮤즈 필수 스킬 3종</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="item feature" href="https://hongyeongchan50-collab.github.io/public-events/ffmpeg-skill/" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag green">무료</span>
+        <h3>🎬 뮤즈 영상 편집 스킬 (ffmpeg-skill)</h3>
+        <p>뮤즈에서 영상 편집할 때 쓰는 ffmpeg 스킬</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="item feature" href="https://hongyeongchan50-collab.github.io/public-events/youtube-skills-3/" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag green">오픈소스</span>
+        <h3>🎬 유튜브·쇼츠 오픈소스 깃허브 스킬 3종</h3>
+        <p>대본·훅부터 바이럴 리메이크, 코드 설명 영상까지 정리한 가이드</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+  </section>
+
+  <section class="sec" id="side-hustle">
+    <div class="sec-head">
+      <h2>💸 검증된 부업·AI 평가</h2>
+      <p>직접 해보고 확인한 부업·유료 평가만 모았습니다.</p>
+    </div>
+
+    <a class="item" href="https://work.mercor.com/explore?listingId=list_AAABoKOPMUFnRCU8QMZBH634" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag blue">시급 $35~50</span>
+        <h3>머코(Mercor) 한국어 AI 평가</h3>
+        <p>한국어 AI 평가 작업 · 시급 $35~50</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="item" href="https://ondunetwork.com/creators" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag blue">1천 뷰당 $1</span>
+        <h3>🎵 릴스·쇼츠 음원 깔고 1천 뷰당 $1 받기 (온두)</h3>
+        <p>온두(Ondu) 크리에이터 · 릴스·쇼츠에 음원 올리기</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="item" href="https://qk-voice.com/panel" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag blue">1시간 4만 원+</span>
+        <h3>🎙️ QK Voice (1시간 4만 원+ 유료 인터뷰)</h3>
+        <p>패널로 참여하는 유료 인터뷰</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+  </section>
+
+  <section class="sec" id="hidden-money">
+    <div class="sec-head">
+      <h2>💰 숨은 내 돈 5가지 공식 조회</h2>
+      <p>정부·공공기관 공식 조회처 5곳입니다.</p>
+    </div>
+
+    <a class="item" href="https://www.gov.kr/portal/service/serviceInfo/174100000054" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag amber">공식 조회</span>
+        <h3>정부24 미환급금</h3>
+        <p>국세·건보·통신 환급금 조회</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="item" href="https://www.cardpoint.or.kr/" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag amber">공식 조회</span>
+        <h3>카드포인트 통합조회</h3>
+        <p>카드 포인트 한 번에 조회 · 포인트 계좌입금</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="item" href="https://cont.insure.or.kr/" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag amber">공식 조회</span>
+        <h3>내보험찾아줌</h3>
+        <p>잊고 있던 숨은 보험금 조회</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="item" href="https://sleepmoney.kinfa.or.kr/" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag amber">공식 조회</span>
+        <h3>휴면예금 찾아줌</h3>
+        <p>5년 넘게 잠든 휴면예금 조회</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="item" href="https://www.payinfo.or.kr/" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag amber">공식 조회</span>
+        <h3>어카운트인포</h3>
+        <p>내 계좌·자동이체 한눈에 조회</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+  </section>
+
+  <section class="sec" id="guides">
+    <div class="sec-head">
+      <h2>📚 지난 AI·스킬 가이드 전체</h2>
+      <p>지난번에 올린 AI 툴·설치 가이드·디자인 스킬을 한곳에 모았습니다.</p>
+    </div>
+
+    <a class="item" href="https://hongyeongchan50-collab.github.io/public-events/droidpod/" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag gray">설치 가이드</span>
+        <h3>📱 DroidPod 공기계 AI 원격제어</h3>
+        <p>공기계를 AI 원격제어로 쓰는 무료 연결 가이드</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="item" href="https://hongyeongchan50-collab.github.io/public-events/claude-watch-video/" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag gray">설치 가이드</span>
+        <h3>🎬 claude-watch-video · 유튜브·영상 요약 AI</h3>
+        <p>유튜브·영상 요약 AI 무료 설치 가이드</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="item" href="https://hongyeongchan50-collab.github.io/public-events/apple-design/" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag gray">디자인 스킬</span>
+        <h3>🍎 애플식 UI 움직임 스킬 (apple-design)</h3>
+        <p>애플식 UI 움직임 스킬 무료 사용법</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="item" href="https://github.com/saadkamal/opensky" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag gray">GitHub</span>
+        <h3>🖥️ OpenSky · 윈도우용 스카이다이브 대안</h3>
+        <p>윈도우용 스카이다이브 대안 · 사용법은 GitHub에서</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="item" href="https://hongyeongchan50-collab.github.io/public-events/ugc-formats/" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag gray">무료 DB</span>
+        <h3>🔥 UGC Formats · 해외 터진 숏폼·광고 대본 16,969개</h3>
+        <p>해외 터진 숏폼·광고 대본 16,969개 무료 DB &amp; 가이드</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="item" href="https://hongyeongchan50-collab.github.io/public-events/web-design-4/" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag gray">디자인</span>
+        <h3>🎨 AI 웹디자인 무료 사이트 4선</h3>
+        <p>유료 잠금 빼고 무료로 쓸 수 있는 웹디자인 사이트 4선</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="item" href="https://hongyeongchan50-collab.github.io/public-events/muse-skills/" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag gray">뮤즈</span>
+        <h3>🧩 메타 뮤즈 실전 스킬 20선 (복붙 가이드)</h3>
+        <p>바로 붙여 넣어 쓰는 메타 뮤즈 실전 스킬 20선</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="item" href="https://hongyeongchan50-collab.github.io/public-events/muse-guide/" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag gray">뮤즈</span>
+        <h3>✨ 메타 뮤즈 실사 영상 프롬프트 &amp; 10억 토큰</h3>
+        <p>실사 영상 프롬프트와 무료 토큰 가이드</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="item" href="https://impeccable.style/" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag gray">디자인 스킬</span>
+        <h3>🎨 AI 티 제거 디자인 스킬 (impeccable)</h3>
+        <p>AI가 만든 티를 걷어내는 디자인 스킬</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="item" href="https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag gray">GitHub</span>
+        <h3>🔍 블로그·자사몰 SEO 스킬 모음</h3>
+        <p>클로드 MCP 기반 블로그·자사몰 SEO 스킬 모음</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <div class="group">
+      <h3>🎬 AI 숏폼·영상 제작 스킬 121선</h3>
+      <p>121개 AI 숏폼·영상 제작 스킬과 관련 오픈소스 스킬 2종</p>
+      <div class="sublinks">
+        <a class="subitem" href="https://shortdramaskills.com/en/" target="_blank" rel="noopener">
+          <span><span class="k">shortdramaskills.com</span> <span class="d">· AI 숏폼·영상 제작 스킬 121선 전체</span></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="subitem" href="https://github.com/zenstory-ai/drama-skills" target="_blank" rel="noopener">
+          <span><span class="k">drama-skills</span> <span class="d">· 영상 제작 올인원</span></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="subitem" href="https://github.com/jtydhr88/screenwriting-skills" target="_blank" rel="noopener">
+          <span><span class="k">screenwriting-skills</span> <span class="d">· 대본·연출 코칭</span></span>
+          <span class="arrow">↗</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="group">
+      <h3>🎨 무료 웹 디자인 꿀사이트 4곳</h3>
+      <p>스타일 레퍼런스·UI 컴포넌트·네비·그라데이션 배경까지</p>
+      <div class="sublinks">
+        <a class="subitem" href="https://styles.refero.design/" target="_blank" rel="noopener">
+          <span><span class="k">Refero Styles</span> <span class="d">· 실무 사이트 스타일 레퍼런스</span></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="subitem" href="https://beui.dev/" target="_blank" rel="noopener">
+          <span><span class="k">beUI</span> <span class="d">· 무료 애니메이션 UI 컴포넌트</span></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="subitem" href="https://navbar.gallery/" target="_blank" rel="noopener">
+          <span><span class="k">Navbar Gallery</span> <span class="d">· 네비 디자인 레퍼런스</span></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="subitem" href="https://backgrounds.supply/gradient-lab" target="_blank" rel="noopener">
+          <span><span class="k">Gradient Lab</span> <span class="d">· 무료 그라데이션 배경 생성기</span></span>
+          <span class="arrow">↗</span>
+        </a>
+      </div>
+    </div>
+
+    <a class="item" href="https://ebsai.co.kr/" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag gray">무료 강의</span>
+        <h3>🎓 EBS AI이솦 (챗GPT·클로드·제미나이 무료)</h3>
+        <p>EBS AI이솦에서 챗GPT·클로드·제미나이 무료로 쓰기</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="item" href="https://github.com/oil-oil/oil-ui" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag gray">GitHub</span>
+        <h3>🎨 Oil UI · 무료 AI 디자인 스킬</h3>
+        <p>Oil UI 무료 AI 디자인 스킬 (GitHub)</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="item" href="https://hongyeongchan50-collab.github.io/public-events/grok-builders/" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag gray">모음</span>
+        <h3>🛠️ Grok Builders 모음</h3>
+        <p>Grok Builders 관련 자료 모음</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+  </section>
+
+  <section class="sec" id="more">
+    <div class="sec-head">
+      <h2>🔗 함께 보기</h2>
+      <p>오늘 올라온 것들과 AI 비서.</p>
+    </div>
+
+    <a class="item" href="https://hongyeongchan50-collab.github.io/public-events/" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag green">매일 갱신</span>
+        <h3>💰 오늘 참여할 공공 이벤트 모음</h3>
+        <p>공공기관·지자체·공기업 퀴즈·투표·설문을 마감 임박순으로</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+
+    <a class="item" href="https://pickle.com/i/GZQWKX3X2HCY" target="_blank" rel="noopener">
+      <div class="body">
+        <span class="tag green">AI 비서</span>
+        <h3>🦫 두더지랑 같이 자료 찾는 AI 비서 써보기</h3>
+        <p>필요한 자료를 같이 찾아주는 피클 AI 비서 초대 링크</p>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+  </section>
+
+  <section class="sec" id="openchat">
+    <a class="notice" href="https://open.kakao.com/o/gLQ27X1i" target="_blank" rel="noopener">
+      <span class="notice-tag">💬 카카오톡 오픈채팅 · 조용한 공지방</span>
+      <strong>📢 돈 되는 지원금·무료AI 소식 먼저 받기 (조용한 공지방)</strong>
+      <p>직접 해보고 괜찮았던 무료 AI 툴·공공 지원금·이벤트 소식만 뜰 때 가볍게 올려드려요. (잡담·수다 없음)</p>
+      <span class="notice-btn">조용한 공지방 들어가기 →</span>
+    </a>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p>링크는 기관·사이트 사정으로 바뀔 수 있으니 열리지 않으면 스레드로 알려 주세요.</p>
+  <p class="who">매일 직접 열어 보고 올립니다 · 삽질하는두더지</p>
+  <p><a href="https://www.threads.com/@sapjil.mole" target="_blank" rel="noopener">스레드 @sapjil.mole</a> · <a href="https://hongyeongchan50-collab.github.io/public-events/">공공 이벤트 모음</a></p>
+</footer>
+
+</body>
+</html>
