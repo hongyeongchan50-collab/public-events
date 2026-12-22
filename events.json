@@ -1,20 +1,7 @@
 {
-  "updatedAt": "2026-12-21",
-  "updatedLabel": "2026년 12월 21일 업데이트",
+  "updatedAt": "2026-12-22",
+  "updatedLabel": "2026년 12월 22일 업데이트",
   "events": [
-    {
-      "id": "mediastat-ox-quiz",
-      "category": "quiz",
-      "title": "방송통계 OX 퀴즈 이벤트 (12월)",
-      "host": "방송미디어통신위원회 · 정보통신정책연구원",
-      "deadline": "2026-12-21T23:59:00+09:00",
-      "deadlineLabel": "12월 21일(월)까지",
-      "prize": "온라인 상품권 3만원 1명 · 치킨 세트 3명 · 커피 쿠폰 200명 (총 204명)",
-      "summary": "'2024년 우리나라 방송 프로그램 수출액은 수입액보다 많다' 한 문항에 O/X만 고르면 끝. 1분이면 응모됩니다.",
-      "how": "이벤트 페이지에서 O/X 선택 → 개인정보 동의 → 이름·휴대전화번호 입력 · 로그인 없이",
-      "url": "https://www.mediastat.or.kr/kor/event/EventPage.html",
-      "note": "정답은 O(2024년 수출 6억 1,158만 달러 vs 수입 7,418만 달러). 등수별 인원은 포털 화면에 없고 '상품권·치킨·커피 204명'으로만 안내됩니다. 발표 12월 23일(수) '퀴즈이벤트 > 당첨자 발표' 화면."
-    },
     {
       "id": "suncheon-sns-survey",
       "category": "survey",
