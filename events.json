@@ -1,20 +1,7 @@
 {
-  "updatedAt": "2026-12-22",
-  "updatedLabel": "2026년 12월 22일 업데이트",
+  "updatedAt": "2026-12-23",
+  "updatedLabel": "2026년 12월 23일 업데이트",
   "events": [
-    {
-      "id": "suncheon-sns-survey",
-      "category": "survey",
-      "title": "2026년 순천시 SNS 공식채널 만족도 조사",
-      "host": "순천시",
-      "deadline": "2026-12-22T23:59:00+09:00",
-      "deadlineLabel": "12월 22일(화)까지",
-      "prize": "네이버페이 포인트 1만원권 250명 (추첨)",
-      "summary": "순천시 유튜브·인스타·블로그 등 공식 SNS 채널을 어떻게 보고 있는지 묻는 6쪽 설문. 4~5분이면 끝나고 250명을 뽑습니다.",
-      "how": "구글폼 6쪽 · 약 4~5분 · 로그인 없이",
-      "url": "https://forms.gle/rxn5N5CRskAs9Ld86",
-      "note": "설문 기간 12월 9일~22일. 경품은 순천시 SNS 구독자 대상이라, 구독 채널이 없으면 '구독 중인 채널 없음'을 고르고 설문은 그대로 제출할 수 있습니다. 1인 1회만 인정되며 당첨자는 휴대전화 문자로 개별 안내됩니다."
-    },
     {
       "id": "sh-integrity-factchecker",
       "category": "quiz",
@@ -183,6 +170,19 @@
       "how": "네이버폼 11쪽 · 분야·정책과제 선택 + 주관식 의견 · 약 5분 · 로그인 없이",
       "url": "https://form.naver.com/response/Gd9NxO7tNxg",
       "note": "공고 기간 12월 18일~31일(폼 종료 2027년 1월 1일 0시). 12월 20일 17시 기준 약 2만 6천 건이 접수됐습니다. 선택한 과제에 대한 보완 의견, 직접 겪은 격차 사례, 새 정책 아이디어를 주관식으로 받고 당첨자는 개별 안내합니다."
+    },
+    {
+      "id": "ekr-webzine-quiz-1112",
+      "category": "quiz",
+      "title": "웹진 《흙사랑 물사랑》 11+12월호 독자 퀴즈",
+      "host": "한국농어촌공사",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineLabel": "12월 31일(목)까지",
+      "prize": "배달의민족 5만원권 2명 · 투썸플레이스 5천원권 20명 (총 22명)",
+      "summary": "한국농어촌공사의 출발점이 된 수리조합을 맞히는 4지선다 1문항 퀴즈. 구글 계정 비공개로 이름·연락처·정답만 제출하면 1분 만에 끝납니다.",
+      "how": "구글폼 1문항 · 약 1분 · 로그인 없이",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdUftMmmyKYg91gt0LIFfMqTEkKqSernbE6g6I6WUxpnVBu0Q/viewform",
+      "note": "정답은 ② 옥구서부수리조합(1908년 12월 8일 전북 옥구 설립). 참여 기간 12월 4일~31일. 이메일·Google 계정은 응답에 포함되지 않으며, 개인정보는 제출일로부터 1개월 보관 후 파기됩니다."
     },
     {
       "id": "visitbusan-winter",
