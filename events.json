@@ -1,20 +1,7 @@
 {
-  "updatedAt": "2026-12-23",
-  "updatedLabel": "2026년 12월 23일 업데이트",
+  "updatedAt": "2026-12-24",
+  "updatedLabel": "2026년 12월 24일 업데이트",
   "events": [
-    {
-      "id": "sh-integrity-factchecker",
-      "category": "quiz",
-      "title": "SH 청렴일보 「도전! 시민 팩트체커」 퀴즈",
-      "host": "서울주택도시개발공사(SH)",
-      "deadline": "2026-12-24T18:00:00+09:00",
-      "deadlineLabel": "12월 24일(목) 18:00",
-      "prize": "메가MGC커피 카페라떼 기프티콘 100명 (추첨)",
-      "summary": "SH 청렴활동에 관한 3문항 퀴즈와 청렴 시책 투표 한 문항을 고르면 끝. 3분이면 응모됩니다.",
-      "how": "네이버폼 3쪽 · 퀴즈 3문항 + 청렴 시책 투표 1문항 · 약 3분 · 로그인 없이",
-      "url": "https://form.naver.com/response/IMG7wP92VsG",
-      "note": "정답은 ① 부패방지 및 규범준수 국제표준 통합인증, ② 모바일 청렴 클린콜, ③ SH 퇴직자의 윤리적 행동지침. 청렴 시책 투표는 필수 선택, 2027년 의견은 선택입니다. 당첨자는 별도 공지 없이 개별 연락하고, 마감이 12월 24일 오후 6시라 조금 이릅니다."
-    },
     {
       "id": "mpb-policy-mvp",
       "category": "vote",
@@ -183,6 +170,19 @@
       "how": "구글폼 1문항 · 약 1분 · 로그인 없이",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdUftMmmyKYg91gt0LIFfMqTEkKqSernbE6g6I6WUxpnVBu0Q/viewform",
       "note": "정답은 ② 옥구서부수리조합(1908년 12월 8일 전북 옥구 설립). 참여 기간 12월 4일~31일. 이메일·Google 계정은 응답에 포함되지 않으며, 개인정보는 제출일로부터 1개월 보관 후 파기됩니다."
+    },
+    {
+      "id": "mofa-public-data-survey-2026",
+      "category": "survey",
+      "title": "2026년 외교부 공공데이터 대국민 수요조사",
+      "host": "외교부",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineLabel": "12월 31일(목)까지",
+      "prize": "모바일 기프티콘 1만원권 50명 (추첨)",
+      "summary": "외교부가 어떤 공공데이터를 더 개방하면 좋을지 의견을 남기는 전 국민 수요조사. 구글폼이라 로그인 없이 참여할 수 있습니다.",
+      "how": "구글폼 설문 · 약 3~5분 · 로그인 없이",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScQ2TeN1-daJUhCVi9Ss4c9gDHqPTRHJ9nSBr27vkIeovv18g/viewform",
+      "note": "조사기간 12월 8일~31일. 결과 발표 2027년 1월 11일(월). 성실 응답자 중 50명 추첨으로 모바일 기프티콘 1만원권을 증정합니다. 국민생각함에서도 참여할 수 있습니다."
     },
     {
       "id": "visitbusan-winter",
