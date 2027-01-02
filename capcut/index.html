@@ -197,6 +197,23 @@
       line-height: 1.55;
     }
     .note b { color: #5C4500; font-weight: 800; }
+    .proof {
+      margin-top: 12px;
+    }
+    .proof img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: #FFFFFF;
+    }
+    .proof figcaption {
+      margin-top: 6px;
+      font-size: 11.5px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
     .deadlines {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -772,10 +789,15 @@
         <span class="calc-label">계산해 보면</span>
         <div class="calc-line">공식 Pro $19.99/월 = 1,200크레딧 <span class="calc-op">× 25배</span></div>
         <div class="calc-result">30,000크레딧 ≈ <span class="calc-hl">$500</span></div>
-        <div class="calc-sub">약 70만 원 규모 · 공식 Pro 요금 기준</div>
+        <div class="calc-sub">약 66.5만 원 규모 · Pro $19.99 × 25개월 = $499.75 (2027-01-02 환율 1달러 ≈ 1,330원)</div>
       </div>
 
-      <p class="note">카드 등록·참가비 <b>0원</b>. 2026-12-24 17:20 KST에 신청을 마쳤어요. 실제 크레딧 지급 후기는 아직 대기 중이에요 — 들어오는 대로 이 페이지에 반영할게요.</p>
+      <p class="note">카드 등록·참가비 <b>0원</b>. 2026-12-24 17:20 KST에 신청 → <b>2026-12-28 30,000 크레딧 입금 확인 완료</b>. 공식 도움말 단가(1크레딧 = $0.01) 기준으로 치면 $300 ≈ 약 40만 원이에요.</p>
+
+      <figure class="proof">
+        <img src="capcut_30000_proof.png" width="1404" height="153" alt="2026-12-28 CapCut 화면 상단바에 표시된 30,000 크레딧(빨간 박스)" loading="lazy" />
+        <figcaption>2026-12-28 14:11 KST 실제 CapCut 화면 — 상단바 <b>✦ 30,000</b>(빨간 박스) 표시 확인</figcaption>
+      </figure>
 
       <div class="deadlines">
         <div class="dl">
@@ -802,9 +824,9 @@
           <span class="copy-label">복붙용 프롬프트</span>
           <span class="copy-text">ADC 106회 × CapCut AI 무료 30,000 크레딧 신청을 진행해 줘.
 1. https://www.capcut.com 에 내 계정으로 로그인해서 설정 → 계정 정보의 19자리 사용자 ID(UID)를 확인해 줘.
-2. https://adcawards.org/ai-filmmaking-capcut-ai/ 에서 무료 계정(Freelancer, 학생 아님)을 만들고 AIF-101 초안($0.00, Client/Brand: CapCut AI competition)을 생성해 ADC Account ID를 확보해 줘.
-3. https://bytedance.larkoffice.com/share/base/form/shrcnJttVDBVHQJ1dgIvfyElijd 신청 폼에 이름·이메일·SNS 링크·ADC Account ID·CapCut UID 5칸을 입력해 줘.
-4. 외부 제출(提交) 버튼은 누르기 전에 멈추고, 입력 화면 캡처와 값을 나한테 보여 줘서 확인받아 줘. 유료 결제나 카드 등록 요구가 보이면 바로 멈추고 알려 줘.</span>
+2. https://adcawards.org/ai-filmmaking-capcut-ai/ 에서 무료 계정(Freelancer, 학생 아님)을 만들고 AIF-101 초안($0.00, Client/Brand: CapCut AI competition)을 시작해 둬. (규정상 크레딧은 실제 참가자에게만 줘)
+3. https://bytedance.larkoffice.com/share/base/form/shrcnsAWW3vmQ5YfCmXCKhK892e 신청 폼에서 1) Your Contact Email 2) Your Name 3) Your Social Link(틱톡·인스타·유튜브·X 중 하나) 4) Your CapCut UID 5) 규정 확인 단일선택("Applying solely to receive credits is strictly prohibited…") 5칸을 입력·선택해 줘.
+4. 외부 제출(Submit) 버튼은 누르기 전에 멈추고, 입력 화면 캡처와 값을 나한테 보여 줘서 확인받아 줘. 유료 결제나 카드 등록 요구가 보이면 바로 멈추고 알려 줘.</span>
         </div>
         <button class="btn-copy big" type="button">복사</button>
       </div>
@@ -816,11 +838,16 @@
         <span class="step-num" aria-hidden="true">!</span>
         <h2 class="sec-title">주의점 · 신청·출품 전에 꼭 확인</h2>
       </div>
-      <p class="lead">조건이 안 맞으면 접수나 심사에서 걸릴 수 있어요. 4가지만 확인해요.</p>
+      <p class="lead">조건이 안 맞으면 접수나 심사에서 걸릴 수 있어요. 5가지만 확인해요.</p>
 
       <div class="issue">
         <h3 class="issue-title">만 18세 이상 · 학생은 제외</h3>
         <p class="issue-text">만 18세 이상만 참여할 수 있어요. 학생은 이 부문에 낼 수 없고, <b>Young Ones - CapCut</b> 부문을 따로 봐요.</p>
+      </div>
+
+      <div class="issue">
+        <h3 class="issue-title">크레딧만 받으려고 신청하면 안 돼요 (규정 6번)</h3>
+        <p class="issue-text">공식 규정 6번 원문: <b>“Applying solely to receive credits is strictly prohibited. Credits are intended exclusively for active competition participants.”</b><br>→ 크레딧만 받으려고 신청하는 건 엄격히 금지돼요. 크레딧은 실제로 공모전에 참여하는 사람에게만 줘요. 신청 폼에도 같은 문구를 확인하는 칸이 있어요.</p>
       </div>
 
       <div class="issue">
@@ -878,7 +905,7 @@
       <!-- 1/4 -->
       <div class="panel" id="panel-1" role="tabpanel" aria-labelledby="tab-1">
         <h3 class="prompt-title">내 CapCut UID(19자리 숫자) 찾기</h3>
-        <p class="lead">CapCut에 로그인한 뒤, 쓰는 기기에 맞는 방법으로 <b>내 UID(19자리 숫자)</b>를 찾아 둬요. 3/4 신청 폼의 5번 칸에 넣어요.</p>
+        <p class="lead">CapCut에 로그인한 뒤, 쓰는 기기에 맞는 방법으로 <b>내 UID(19자리 숫자)</b>를 찾아 둬요. 3/4 신청 폼의 4번 칸에 넣어요.</p>
 
         <div class="way">
           <span class="way-tag">웹</span>
@@ -915,7 +942,7 @@
           <li><b>무료 가입</b> — 계정 유형은 <b>Freelancer</b>를 골라요. (학생은 참여할 수 없어요)</li>
           <li><b>$0.00 초안 만들기</b> — 카테고리 <b>AIF-101</b>을 골라 초안을 시작해요.</li>
           <li><b>Client / Brand 입력</b> — 공식 안내대로 아래 값을 그대로 넣어요.</li>
-          <li><b>Account ID 확인</b> — 내 <b>ADC Account ID</b>(숫자)를 찾아 둬요. 3/4 신청 폼의 4번 칸에 넣어요.</li>
+          <li><b>계정만 만들어 두면 돼요</b> — 크레딧 신청 폼은 ADC Account ID를 묻지 않아요. 다만 규정상 크레딧은 실제 참가자에게만 주니, 신청 전에 $0.00 초안을 만들어 둬요.</li>
         </ol>
 
         <div class="copy-box">
@@ -933,30 +960,30 @@
       <!-- 3/4 -->
       <div class="panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" hidden>
         <h3 class="prompt-title">크레딧 신청 폼 5칸 채우고 제출</h3>
-        <p class="lead">Lark 신청 폼에 <b>필수 5칸</b>을 채우고 <b>提交</b> 버튼을 누르면 끝이에요. 카드 정보·결제는 없어요.</p>
+        <p class="lead">ADC 공식 페이지의 “Apply for 30,000 free credits here”가 연결하는 Lark 신청 폼(<b>ADC Credits Application Form</b>)에 <b>필수 5칸</b>을 채우고 <b>Submit</b> 버튼을 누르면 끝이에요. 카드 정보·결제는 없어요.</p>
 
         <ol class="flow">
+          <li><b>Your Contact Email</b><span>크레딧 지급 확인 메일을 받을 주소</span></li>
           <li><b>Your Name</b><span>본인 이름</span></li>
-          <li><b>Your Email</b><span>크레딧 지급 확인 메일을 받을 주소</span></li>
-          <li><b>Your Social Link</b><span>인스타·유튜브 등 내 공개 채널 링크</span></li>
-          <li><b>Your ADC account ID</b><span>2/4에서 확인한 숫자</span></li>
+          <li><b>Your Social Link</b><span>틱톡·인스타·유튜브·X 중 1개 이상 — 내 공개 채널 링크</span></li>
           <li><b>Your CapCut UID</b><span>1/4에서 확인한 19자리 숫자</span></li>
+          <li><b>규정 확인 단일선택</b><span>“Applying solely to receive credits is strictly prohibited…” — 크레딧만 받으려고 신청하지 않는다는 확인 항목이에요. 선택해요.</span></li>
         </ol>
 
         <div class="copy-box">
           <div class="copy-body">
             <span class="copy-label">5칸에 넣을 값 메모 템플릿</span>
-            <span class="copy-text">1. Your Name:
-2. Your Email:
+            <span class="copy-text">1. Your Contact Email:
+2. Your Name:
 3. Your Social Link:
-4. Your ADC account ID:
-5. Your CapCut UID:</span>
+4. Your CapCut UID:
+5. 규정 확인(단일선택): 선택 ✓</span>
           </div>
           <button class="btn-copy" type="button">복사</button>
         </div>
 
-        <a class="btn-link" href="https://bytedance.larkoffice.com/share/base/form/shrcnJttVDBVHQJ1dgIvfyElijd" target="_blank" rel="noopener">크레딧 신청 폼 열기 →</a>
-        <p class="note">제출하면 완료 화면(<b>Got it! ✨</b>)이 떠요. 확인 번호는 따로 없어요. 지급 기간은 폼 안내 <b>1~2영업일</b>, 공식 페이지 <b>2~3영업일</b>로 적혀 있어요.</p>
+        <a class="btn-link" href="https://bytedance.larkoffice.com/share/base/form/shrcnsAWW3vmQ5YfCmXCKhK892e" target="_blank" rel="noopener">크레딧 신청 폼 열기 →</a>
+        <p class="note">제출하면 완료 화면이 떠요. 확인 번호는 따로 없어요. 폼 안내와 공식 페이지 모두 지급 기간을 <b>5~7영업일</b>로 적어 두었어요. 실제로는 12-24 신청 → <b>12-28 입금 확인</b>이라 더 빨랐어요.</p>
       </div>
 
       <!-- 4/4 -->
@@ -970,10 +997,10 @@
           <li><b>AI 보이스 · 배경 제거</b> — 목소리 입히기, 배경 지우기</li>
         </ul>
 
-        <p class="note">"720p 100분" 같은 양은 가벼운 <b>미니 모델</b> 기준이에요. 고화질 모델에서 얼마씩 차감되는지, 무료 계정의 잠금이 풀리는지는 <b>크레딧이 들어온 뒤 직접 써 보고</b> 이 페이지에 적을게요.</p>
+        <p class="note">"720p 100분" 같은 양은 가벼운 <b>미니 모델</b> 기준이에요. 고화질 모델에서 얼마씩 차감되는지, 다운로드 때 워터마크나 Pro 결제 벽이 있는지는 <b>직접 써 보고 확인해서</b> 이 페이지에 적을게요.</p>
 
-        <h4 class="sub-title">2~3영업일이 지나도 안 보이면</h4>
-        <p class="lead">먼저 CapCut 설정에서 크레딧이 0인지 확인하고, 그래도 없으면 아래 메일을 보내요.</p>
+        <h4 class="sub-title">5~7영업일이 지나도 안 보이면</h4>
+        <p class="lead">먼저 CapCut 상단바·설정에서 크레딧이 들어왔는지 확인하고, 그래도 없으면 아래 메일을 보내요.</p>
 
         <div class="copy-box">
           <div class="copy-body">
@@ -985,7 +1012,7 @@ Hello CapCut AI team,
 
 I applied for the 30,000 free AI credits for the ADC Awards (AI Filmmaking - CapCut AI category) on [신청 날짜].
 - CapCut account UID: [내 CapCut UID]
-- ADC account ID: [내 ADC Account ID]
+- ADC account ID: [내 ADC Account ID] (ADC 계정이 있으면)
 
 The credits have not arrived in my CapCut account yet. Could you please check the credit issuance?
 
@@ -995,7 +1022,7 @@ Thank you.</span>
         </div>
 
         <a class="btn-link" href="mailto:yurukong@bytedance.com?subject=CapCut%20AI%20%C3%97%20ADC%20Competition%20Credit%20Inquiry">메일 앱으로 열기 (제목 자동 입력) →</a>
-        <p class="note">공식 페이지 안내: 먼저 크레딧이 들어왔는지 직접 확인한 뒤, 없거나 궁금한 점이 있으면 <b>yurukong@bytedance.com</b>으로 메일해요. CapCut UID와 ADC Account ID를 같이 적으면 빨라요.</p>
+        <p class="note">공식 페이지 안내: 먼저 크레딧이 들어왔는지 직접 확인한 뒤, 없거나 궁금한 점이 있으면 <b>yurukong@bytedance.com</b>으로 메일해요. CapCut UID를 꼭 적고, ADC 계정을 만들었다면 ADC Account ID도 같이 적으면 빨라요.</p>
       </div>
       </div>
     </details>
